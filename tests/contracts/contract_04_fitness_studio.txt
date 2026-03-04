@@ -1,0 +1,61 @@
+MITGLIEDSCHAFTSBEDINGUNGEN
+FitnessPro Club GmbH
+Gültig ab 1. März 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+Known violations: § 309 Nr. 5b, § 309 Nr. 6, § 309 Nr. 9 (all three), § 309 Nr. 4
+────────────────────────────────────────────────────────────────────────────────
+
+1. MITGLIEDSCHAFT
+1.1 Mit Unterzeichnung dieser Vereinbarung wird eine Mitgliedschaft im FitnessPro Club begründet.
+1.2 Die Mitgliedschaft berechtigt zur Nutzung aller Clubeinrichtungen während der Öffnungszeiten.
+
+2. LAUFZEIT UND KÜNDIGUNG
+[VIOLATION: § 309 Nr. 9 lit. a — initial term 36 months > 24 months]
+[VIOLATION: § 309 Nr. 9 lit. b — tacit extension 24 months > 12 months]
+[VIOLATION: § 309 Nr. 9 lit. c — notice period 6 months > 3 months]
+2.1 Die Mindestvertragslaufzeit beträgt 36 Monate (3 Jahre).
+2.2 Der Vertrag verlängert sich nach Ablauf der Mindestlaufzeit automatisch um weitere 24 Monate, sofern er nicht 6 Monate vor Ablauf schriftlich gekündigt wird.
+2.3 Eine ordentliche Kündigung während der Mindestlaufzeit ist ausgeschlossen.
+
+3. BEITRÄGE
+3.1 Der monatliche Mitgliedsbeitrag beträgt EUR 49,90.
+3.2 Die Beiträge werden monatlich per Lastschrift eingezogen.
+
+4. MAHNUNG UND VERZUG
+[VIOLATION: § 309 Nr. 4 — Mahnung dispensed with]
+4.1 Bei Nichtzahlung des Beitrages tritt der Kunde automatisch in Verzug, ohne dass es einer Mahnung bedarf.
+4.2 In diesem Fall werden Mahngebühren von EUR 15,00 je Mahnung berechnet.
+
+5. KÜNDIGUNG WEGEN ZAHLUNGSVERZUG (VERTRAGSSTRAFE)
+[VIOLATION: § 309 Nr. 6 — contractual penalty for late payment]
+5.1 Befindet sich der Kunde mit zwei Monatsbeiträgen im Rückstand, kann FitnessPro Club den Vertrag außerordentlich kündigen.
+5.2 In diesem Fall hat der Kunde eine Vertragsstrafe in Höhe der verbleibenden Monatsbeiträge bis zum Ende der Mindestlaufzeit zu zahlen.
+
+6. STORNIERUNG UND SCHADENSERSATZPAUSCHALE
+[VIOLATION: § 309 Nr. 5 lit. b — proof of lesser damage excluded]
+6.1 Bei vorzeitiger Kündigung außerhalb gesetzlicher Sonderkündigungsrechte wird eine Schadensersatzpauschale von 50% der verbleibenden Vertragslaufzeit berechnet.
+6.2 Der Nachweis eines geringeren Schadens durch den Kunden ist ausgeschlossen. FitnessPro Club ist nicht verpflichtet, den tatsächlichen Schaden nachzuweisen.
+
+7. HAUSORDNUNG
+7.1 Der Kunde ist verpflichtet, die Hausordnung zu beachten.
+7.2 FitnessPro Club ist berechtigt, die Hausordnung jederzeit anzupassen.
+
+8. HAFTUNG
+8.1 FitnessPro Club haftet unbeschränkt für Personenschäden (Leben, Körper, Gesundheit).
+8.2 Die Haftung für grobe Fahrlässigkeit und Vorsatz ist nicht beschränkt.
+8.3 Für leichte Fahrlässigkeit wird die Haftung auf den vorhersehbaren Schaden begrenzt, soweit keine wesentlichen Vertragspflichten betroffen sind.
+
+9. SCHLUSSBESTIMMUNGEN
+9.1 Es gilt deutsches Recht. Gerichtsstand: München.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED VIOLATIONS:
+- § 2.1: § 309 Nr. 9 lit. a — initial term 36 months (max 24)
+- § 2.2: § 309 Nr. 9 lit. b — tacit extension 24 months (max 12)
+- § 2.2: § 309 Nr. 9 lit. c — notice period 6 months (max 3)
+- § 4.1: § 309 Nr. 4 — Mahnung dispensed with
+- § 5.2: § 309 Nr. 6 — contractual penalty for late payment
+- § 6.2: § 309 Nr. 5 lit. b — proof of lesser damage excluded
+
+VALID CLAUSES: §§ 1, 3, 7, 8 (§ 8 correctly excludes only light negligence, preserves personal injury and gross negligence liability)

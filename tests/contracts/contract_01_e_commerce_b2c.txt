@@ -1,0 +1,68 @@
+ALLGEMEINE GESCHÄFTSBEDINGUNGEN
+TechShop GmbH, Musterstraße 1, 97070 Würzburg
+Stand: Januar 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+Known violations: § 309 Nr. 7 (7a+7b), § 309 Nr. 8a (aa+ff), § 309 Nr. 3, § 309 Nr. 9 (9b+9c)
+────────────────────────────────────────────────────────────────────────────────
+
+§ 1 Geltungsbereich
+Diese AGB gelten für alle Kaufverträge zwischen der TechShop GmbH (nachfolgend „Anbieter") und Verbrauchern (B2C) über die Lieferung von Elektrogeräten und technischem Zubehör.
+
+§ 2 Vertragsschluss
+(1) Die Präsentation der Produkte im Online-Shop stellt kein verbindliches Angebot dar.
+(2) Der Verbraucher gibt durch das Absenden der Bestellung ein verbindliches Angebot ab.
+(3) Der Vertrag kommt mit der Auftragsbestätigung des Anbieters zustande.
+
+§ 3 Preise und Zahlung
+(1) Es gelten die zum Zeitpunkt der Bestellung angezeigten Preise.
+(2) Zahlung ist fällig bei Bestellabschluss. Zahlung per Rechnung, Kreditkarte oder PayPal möglich.
+(3) Bei Zahlungsverzug werden Verzugszinsen nach § 288 BGB berechnet.
+
+§ 4 Lieferung
+(1) Lieferung erfolgt innerhalb von 3–5 Werktagen nach Zahlungseingang.
+(2) Teillieferungen sind zulässig, sofern zumutbar.
+
+§ 5 Aufrechnung und Zurückbehaltung
+[VIOLATION: § 309 Nr. 3]
+Der Verbraucher ist nicht berechtigt, mit eigenen Forderungen gegen Forderungen des Anbieters aufzurechnen. Dies gilt auch für unbestrittene oder rechtskräftig festgestellte Gegenforderungen.
+
+§ 6 Gewährleistung
+[VIOLATION: § 309 Nr. 8a lit. aa — excludes defect claims]
+[VIOLATION: § 309 Nr. 8a lit. ff — 6 months < 24 months statutory minimum]
+(1) Mängelansprüche des Käufers sind ausgeschlossen, soweit der Mangel auf unsachgemäßer Handhabung oder normaler Abnutzung beruht.
+(2) Die Verjährungsfrist für Mängelansprüche beträgt 6 Monate ab Übergabe der Kaufsache.
+(3) Mängelrechte beschränken sich auf die Nacherfüllung. Rücktritt und Minderung sind ausgeschlossen.
+(4) Abweichend von § 2 steht dem Käufer lediglich die Herstellergarantie zu. Weitergehende Ansprüche gegen TechShop GmbH sind ausgeschlossen.
+
+§ 7 Haftung
+[VIOLATION: § 309 Nr. 7 lit. a — personal injury exclusion]
+[VIOLATION: § 309 Nr. 7 lit. b — gross negligence exclusion]
+(1) Die Haftung des Anbieters ist — gleich aus welchem Rechtsgrund — ausgeschlossen.
+(2) Insbesondere haftet der Anbieter nicht für Schäden an Leben, Körper und Gesundheit sowie für Vermögensschäden jeglicher Art.
+(3) Eine Haftung für Vorsatz oder grobe Fahrlässigkeit ist ebenfalls ausgeschlossen.
+(4) Diese Haftungsbeschränkung gilt auch für unsere Erfüllungsgehilfen und gesetzlichen Vertreter.
+
+§ 8 Laufzeit und Kündigung (Wartungsvertrag)
+[VIOLATION: § 309 Nr. 9 lit. b — tacit extension 24 months > 12 months]
+[VIOLATION: § 309 Nr. 9 lit. c — notice period 6 months > 3 months]
+(1) Der Wartungsvertrag hat eine Mindestlaufzeit von 24 Monaten.
+(2) Er verlängert sich automatisch um jeweils 24 Monate, sofern er nicht mit einer Frist von 6 Monaten vor Ablauf gekündigt wird.
+
+§ 9 Schlussbestimmungen
+(1) Es gilt deutsches Recht.
+(2) Gerichtsstand ist Würzburg, soweit gesetzlich zulässig.
+(3) Sollten einzelne Bestimmungen unwirksam sein, bleibt der Vertrag im Übrigen wirksam.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED VIOLATIONS SUMMARY (for test validation):
+- § 5: § 309 Nr. 3 — broad set-off exclusion (includes undisputed claims)
+- § 6(2): § 309 Nr. 8a lit. ff — warranty period 6 months (B2C new goods, min. 24)
+- § 6(3): § 309 Nr. 8a lit. aa — partial exclusion of defect claims
+- § 6(4): § 309 Nr. 8a lit. bb — limits to manufacturer warranty only
+- § 7(1)-(3): § 309 Nr. 7 lit. a — personal injury excluded
+- § 7(1)-(3): § 309 Nr. 7 lit. b — gross negligence/intent excluded
+- § 8(2): § 309 Nr. 9 lit. b — tacit extension 24 months (max 12)
+- § 8(2): § 309 Nr. 9 lit. c — notice period 6 months (max 3)
+
+VALID CLAUSES: §§ 1, 2, 3, 4, 9 (no § 309 violations)

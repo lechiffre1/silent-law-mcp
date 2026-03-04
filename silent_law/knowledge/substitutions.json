@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0.0",
+  "description_en": "Substitution rules for void § 309 BGB clauses. When a clause is void under § 306 BGB, the contract continues in force (§ 306 Abs. 1 BGB) and the void term is replaced by the applicable statutory provision (§ 306 Abs. 2 BGB).",
+  "general_principle": {
+    "statute": "§ 306 BGB",
+    "rule_de": "Ist eine AGB-Klausel unwirksam, bleibt der Vertrag im Übrigen wirksam (§ 306 Abs. 1 BGB). An die Stelle der unwirksamen Klausel tritt das dispositive Gesetzesrecht (§ 306 Abs. 2 BGB).",
+    "rule_en": "If an AGB clause is void, the contract remains effective otherwise (§ 306 Abs. 1 BGB). The void clause is replaced by the applicable statutory default law (§ 306 Abs. 2 BGB).",
+    "exception_de": "Der Vertrag ist nur dann insgesamt unwirksam, wenn das Festhalten an ihm eine unzumutbare Härte für eine Partei darstellen würde (§ 306 Abs. 3 BGB).",
+    "exception_en": "The entire contract is void only if holding it to be effective would represent an unreasonable hardship for one party (§ 306 Abs. 3 BGB)."
+  },
+  "substitutions": [
+    {
+      "prohibition_id": "309_nr_1",
+      "paragraph": "§ 309 Nr. 1 BGB",
+      "substitution_rule": {
+        "statute": "§ 306 Abs. 2 BGB",
+        "rule_de": "Es gilt der ursprünglich vereinbarte Preis. Die Preiserhöhungsklausel entfällt ersatzlos.",
+        "rule_en": "The originally agreed price applies. The price increase clause is void without replacement.",
+        "practical_effect_de": "Der Käufer zahlt den bei Vertragsschluss vereinbarten Preis. Der Verwender kann keine Preiserhöhung durchsetzen, die innerhalb der 4-Monats-Frist wirksam werden sollte.",
+        "practical_effect_en": "The buyer pays the price agreed at contract conclusion. The user cannot enforce a price increase intended to take effect within the 4-month window.",
+        "substituting_statutes": ["§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_2",
+      "paragraph": "§ 309 Nr. 2 BGB",
+      "substitution_rule": {
+        "statute": "§§ 281, 323 BGB",
+        "rule_de": "Es gelten die gesetzlichen Regelungen zur Nachfrist: angemessene Frist, kontextabhängig, typischerweise 2-4 Wochen.",
+        "rule_en": "Statutory rules on Nachfrist apply: reasonable period, context-dependent, typically 2-4 weeks.",
+        "practical_effect_de": "Der Verwender muss dem anderen Teil eine angemessene Frist zur Nacherfüllung setzen, bevor er vom Vertrag zurücktreten oder Schadensersatz verlangen kann.",
+        "practical_effect_en": "The user must grant the counterparty a reasonable period for subsequent performance before exercising withdrawal or damages rights.",
+        "substituting_statutes": ["§ 281 BGB", "§ 323 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_3",
+      "paragraph": "§ 309 Nr. 3 BGB",
+      "substitution_rule": {
+        "statute": "§§ 387 ff. BGB",
+        "rule_de": "Es gelten die gesetzlichen Aufrechnungsvorschriften. Der Vertragspartner kann mit unbestrittenen und rechtskräftig festgestellten Forderungen aufrechnen.",
+        "rule_en": "Statutory set-off rules apply. The counterparty may set off undisputed and legally established claims.",
+        "practical_effect_de": "Der Vertragspartner behält sein Aufrechnungsrecht nach §§ 387 ff. BGB. Die Aufrechnung mit unbestrittenen oder rechtskräftig festgestellten Forderungen ist zulässig.",
+        "practical_effect_en": "The counterparty retains set-off rights under §§ 387 ff. BGB. Set-off with undisputed or legally established claims is permissible.",
+        "substituting_statutes": ["§ 387 BGB", "§ 388 BGB", "§ 389 BGB", "§ 390 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_4",
+      "paragraph": "§ 309 Nr. 4 BGB",
+      "substitution_rule": {
+        "statute": "§ 286 BGB, §§ 281, 323 BGB",
+        "rule_de": "Die gesetzlichen Anforderungen für Mahnung und Fristsetzung gelten. Der Verwender muss mahnen und eine Nachfrist setzen, bevor er Rechte geltend machen kann.",
+        "rule_en": "Statutory requirements for Mahnung and Fristsetzung apply. The user must give a warning and set a deadline before exercising rights.",
+        "practical_effect_de": "Ohne vorangegangene Mahnung tritt kein Verzug ein. Der Gläubiger muss die Mahnung nachweisen.",
+        "practical_effect_en": "Without prior warning, no default (Verzug) occurs. The creditor must prove the Mahnung.",
+        "substituting_statutes": ["§ 286 BGB", "§ 281 BGB", "§ 323 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_5",
+      "paragraph": "§ 309 Nr. 5 BGB",
+      "substitution_rule": {
+        "statute": "§§ 249 ff. BGB",
+        "rule_de": "Es gilt das Recht der Naturalrestitution und des konkreten Schadensersatzes. Der Geschädigte muss den tatsächlichen Schaden nachweisen; der Schädiger kann nachweisen, dass kein oder ein geringerer Schaden entstanden ist.",
+        "rule_en": "General damage rules apply (§§ 249 ff. BGB). The injured party must prove actual damage; the defaulting party may prove no damage or lesser damage occurred.",
+        "practical_effect_de": "Die Schadensersatzpauschale entfällt. Der tatsächliche Schaden muss bewiesen werden. Kein Schaden = kein Ersatz.",
+        "practical_effect_en": "The lump-sum damage clause is void. Actual damage must be proven. No damage = no recovery.",
+        "substituting_statutes": ["§ 249 BGB", "§ 250 BGB", "§ 251 BGB", "§ 254 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_6",
+      "paragraph": "§ 309 Nr. 6 BGB",
+      "substitution_rule": {
+        "statute": "§§ 280 ff. BGB",
+        "rule_de": "Die Vertragsstrafenklausel entfällt. Der Verwender muss seinen tatsächlichen Schaden nach den allgemeinen Schadensersatzregeln beweisen.",
+        "rule_en": "The contractual penalty clause is void. The user must prove actual damage under general damage rules.",
+        "practical_effect_de": "Kein automatischer Strafbetrag. Der Verwender kann nur den nachgewiesenen tatsächlichen Schaden ersetzt verlangen.",
+        "practical_effect_en": "No automatic penalty sum. The user can only claim proven actual damage.",
+        "substituting_statutes": ["§ 280 BGB", "§ 281 BGB", "§ 286 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_7",
+      "paragraph": "§ 309 Nr. 7 BGB",
+      "substitution_rule": {
+        "statute": "§§ 276, 278, 823 ff. BGB",
+        "rule_de": "Es gilt die volle gesetzliche Haftung. Für Personenschäden haftet der Verwender unbeschränkt. Für grobe Fahrlässigkeit und Vorsatz gilt ebenfalls volle Haftung.",
+        "rule_en": "Full statutory liability applies. The user is fully liable for personal injury. Full liability also applies for gross negligence and intent.",
+        "practical_effect_de": "Der Haftungsausschluss ist unwirksam. Der Geschädigte kann volle Schadensersatzansprüche geltend machen: Schmerzensgeld, Heilungskosten, entgangener Verdienst, ggf. Hinterbliebenengeld.",
+        "practical_effect_en": "The liability exclusion is void. The injured party can assert full damage claims: pain and suffering, medical costs, lost income, potentially survivor's compensation.",
+        "substituting_statutes": ["§ 276 BGB", "§ 278 BGB", "§ 823 BGB", "§ 824 BGB", "§ 253 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_8a",
+      "paragraph": "§ 309 Nr. 8a BGB",
+      "substitution_rule": {
+        "statute": "§§ 434 ff., 437, 438, 439 BGB",
+        "rule_de": "Es gelten die gesetzlichen Mängelrechte bei Kaufverträgen in vollem Umfang: Nacherfüllung (Nachbesserung oder Nachlieferung), Rücktritt, Minderung, Schadensersatz. Verjährungsfrist: 24 Monate für Neuwaren im B2C (§ 438 Abs. 1 Nr. 3 BGB); 12 Monate minimum für gebrauchte Waren im B2C.",
+        "rule_en": "Full statutory defect rights in sales contracts apply: subsequent performance (repair or replacement), withdrawal, price reduction, damages. Limitation period: 24 months for new goods in B2C (§ 438 Abs. 1 Nr. 3 BGB); minimum 12 months for used goods in B2C.",
+        "practical_effect_de": "Die einschränkende Klausel entfällt. Der Käufer hat das vollständige gesetzliche Mängelgewährleistungsrecht nach §§ 434 ff. BGB.",
+        "practical_effect_en": "The restricting clause is void. The buyer has full statutory defect warranty rights under §§ 434 ff. BGB.",
+        "substituting_statutes": ["§ 434 BGB", "§ 435 BGB", "§ 437 BGB", "§ 438 BGB", "§ 439 BGB", "§ 440 BGB", "§ 441 BGB", "§ 442 BGB", "§ 306 Abs. 2 BGB"],
+        "key_thresholds": {
+          "b2c_new_goods_months": 24,
+          "b2c_used_goods_minimum_months": 12,
+          "b2b_minimum_months": 12
+        }
+      }
+    },
+    {
+      "prohibition_id": "309_nr_8b",
+      "paragraph": "§ 309 Nr. 8b BGB",
+      "substitution_rule": {
+        "statute": "§§ 633 ff., 634, 634a, 635 BGB",
+        "rule_de": "Es gelten die gesetzlichen Mängelrechte bei Werkverträgen: Nacherfüllung, Selbstvornahme, Rücktritt, Minderung, Schadensersatz. Verjährungsfrist: 5 Jahre für Bauwerke, 2 Jahre für sonstige Werke (§ 634a BGB).",
+        "rule_en": "Full statutory defect rights in works contracts apply: subsequent performance, self-remedy, withdrawal, price reduction, damages. Limitation period: 5 years for building works, 2 years for other works (§ 634a BGB).",
+        "practical_effect_de": "Die einschränkende Klausel entfällt. Der Besteller hat alle gesetzlichen Mängelrechte nach §§ 634 ff. BGB.",
+        "practical_effect_en": "The restricting clause is void. The client has all statutory defect rights under §§ 634 ff. BGB.",
+        "substituting_statutes": ["§ 633 BGB", "§ 634 BGB", "§ 634a BGB", "§ 635 BGB", "§ 636 BGB", "§ 637 BGB", "§ 638 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_9",
+      "paragraph": "§ 309 Nr. 9 BGB",
+      "substitution_rule": {
+        "statute": "§ 306 Abs. 2 BGB, § 314 BGB",
+        "rule_de": "Die unwirksame Laufzeitklausel wird durch die gesetzlichen Höchstwerte ersetzt: Laufzeit maximal 2 Jahre; automatische Verlängerung maximal 1 Jahr; Kündigungsfrist maximal 3 Monate.",
+        "rule_en": "The void duration clause is replaced by statutory maximum values: initial term maximum 2 years; tacit extension maximum 1 year; notice period maximum 3 months.",
+        "practical_effect_de": "Überschreitende Klauseln werden auf das gesetzliche Maximum reduziert (geltungserhaltende Reduktion ist hier ausnahmsweise anerkannt). Das Kündigungsrecht des Vertragspartners bleibt erhalten.",
+        "practical_effect_en": "Exceeding clauses are reduced to the statutory maximum (exceptional reduction acknowledged here). The counterparty's right to terminate is preserved.",
+        "substituting_statutes": ["§ 306 Abs. 2 BGB", "§ 314 BGB"],
+        "key_thresholds": {
+          "max_initial_term_months": 24,
+          "max_extension_months": 12,
+          "max_notice_period_months": 3
+        }
+      }
+    },
+    {
+      "prohibition_id": "309_nr_10",
+      "paragraph": "§ 309 Nr. 10 BGB",
+      "substitution_rule": {
+        "statute": "§ 306 Abs. 2 BGB, § 314 BGB",
+        "rule_de": "Die Übertragungsklausel ist unwirksam, soweit sie kein Rücktrittsrecht des anderen Teils vorsieht. Der Vertragspartner behält das Recht, bei Vertragspartnerwechsel vom Vertrag zurückzutreten.",
+        "rule_en": "The substitution clause is void insofar as it does not provide for a right of withdrawal. The counterparty retains the right to withdraw upon party substitution.",
+        "practical_effect_de": "Bei einem Vertragspartnerwechsel kann der andere Vertragsteil vom Vertrag zurücktreten.",
+        "practical_effect_en": "Upon substitution of the contracting party, the other party may withdraw from the contract.",
+        "substituting_statutes": ["§ 306 Abs. 2 BGB", "§ 314 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_11",
+      "paragraph": "§ 309 Nr. 11 BGB",
+      "substitution_rule": {
+        "statute": "§§ 164 ff. BGB",
+        "rule_de": "Es gelten die gesetzlichen Stellvertretungsregeln. Eine über das Gesetz hinausgehende persönliche Haftung des Vertreters entfällt.",
+        "rule_en": "Statutory agency rules apply (§§ 164 ff. BGB). Personal liability of the agent beyond statute is void.",
+        "practical_effect_de": "Der Vertreter haftet nur nach den allgemeinen gesetzlichen Regeln (§ 179 BGB bei fehlendem Nachweis der Vollmacht).",
+        "practical_effect_en": "The agent is liable only under general statutory rules (§ 179 BGB for acting without authority).",
+        "substituting_statutes": ["§ 164 BGB", "§ 167 BGB", "§ 179 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_12",
+      "paragraph": "§ 309 Nr. 12 BGB",
+      "substitution_rule": {
+        "statute": "§ 306 Abs. 2 BGB",
+        "rule_de": "Es gilt die gesetzliche Beweislastverteilung. Derjenige, der aus einem Recht Vorteile zieht, muss die Voraussetzungen des Rechtserwerbs beweisen.",
+        "rule_en": "Statutory burden of proof allocation applies. The party benefiting from a right must prove the conditions for that right.",
+        "practical_effect_de": "Die AGB-Klausel zur Beweislast entfällt. Der Verwender muss die Umstände aus seinem Verantwortungsbereich selbst beweisen.",
+        "practical_effect_en": "The AGB clause on proof burden is void. The user must prove circumstances within their sphere of responsibility.",
+        "substituting_statutes": ["§ 363 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_13",
+      "paragraph": "§ 309 Nr. 13 BGB",
+      "substitution_rule": {
+        "statute": "§ 126 BGB, § 126b BGB",
+        "rule_de": "Als Formerfordernis gilt höchstens die Schriftform (§ 126 BGB) oder Textform (§ 126b BGB). Strengere Formvorschriften sind unwirksam.",
+        "rule_en": "At most written form (Schriftform, § 126 BGB) or text form (Textform, § 126b BGB) applies. Stricter form requirements are void.",
+        "practical_effect_de": "Erklärungen und Anzeigen können in Schriftform oder Textform (z.B. E-Mail) abgegeben werden. Notarielle Form oder eingeschriebener Brief sind nicht erforderlich.",
+        "practical_effect_en": "Notices and declarations may be given in written form or text form (e.g., email). Notarial form or registered mail is not required.",
+        "substituting_statutes": ["§ 126 BGB", "§ 126b BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_14",
+      "paragraph": "§ 309 Nr. 14 BGB",
+      "substitution_rule": {
+        "statute": "§ 130 BGB",
+        "rule_de": "Es gilt das Zugangserfordernis nach § 130 BGB. Eine empfangsbedürftige Willenserklärung wird erst mit dem tatsächlichen Zugang wirksam.",
+        "rule_en": "The actual receipt requirement under § 130 BGB applies. A declaration requiring receipt becomes effective only upon actual receipt.",
+        "practical_effect_de": "Fiktiver Zugang ist ausgeschlossen. Der Absender muss den tatsächlichen Zugang nachweisen (oder der Zugang wird nach § 130 BGB vermutet, wenn der Absender alles Erforderliche getan hat).",
+        "practical_effect_en": "Deemed receipt is excluded. The sender must prove actual receipt (or receipt is presumed under § 130 BGB when the sender has done everything required).",
+        "substituting_statutes": ["§ 130 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_15",
+      "paragraph": "§ 309 Nr. 15 BGB",
+      "substitution_rule": {
+        "statute": "§ 398 BGB",
+        "rule_de": "Es gilt die gesetzliche Abtretungsfreiheit. Der Vertragspartner kann seine Geldforderungen gegen den Verwender frei abtreten.",
+        "rule_en": "Statutory freedom of assignment applies. The counterparty may freely assign their monetary claims against the user.",
+        "practical_effect_de": "Das Abtretungsverbot entfällt. Geldforderungen des Vertragspartners gegen den Verwender können an Dritte abgetreten werden.",
+        "practical_effect_en": "The assignment prohibition is void. Monetary claims of the counterparty against the user may be assigned to third parties.",
+        "substituting_statutes": ["§ 398 BGB", "§ 399 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    },
+    {
+      "prohibition_id": "309_nr_16",
+      "paragraph": "§ 309 Nr. 16 BGB",
+      "substitution_rule": {
+        "statute": "§ 273 BGB, § 320 BGB",
+        "rule_de": "Es gilt das gesetzliche Zurückbehaltungsrecht nach § 273 BGB und das synallagmatische Leistungsverweigerungsrecht nach § 320 BGB.",
+        "rule_en": "The statutory right of retention under § 273 BGB and the synallagmatic right to refuse performance under § 320 BGB apply.",
+        "practical_effect_de": "Der Vertragspartner kann Leistungen zurückhalten, soweit er seinerseits eigene fällige Ansprüche hat. Keine Pflicht zur Vorleistung ohne entsprechende Sicherung.",
+        "practical_effect_en": "The counterparty may withhold performance insofar as they have due claims of their own. No obligation to perform in advance without equivalent security.",
+        "substituting_statutes": ["§ 273 BGB", "§ 320 BGB", "§ 306 Abs. 2 BGB"]
+      }
+    }
+  ]
+}

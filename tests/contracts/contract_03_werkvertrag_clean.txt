@@ -1,0 +1,65 @@
+ALLGEMEINE GESCHÄFTSBEDINGUNGEN
+Bau & Renovierung Mustermann GmbH
+Handwerkerleistungen und Werkverträge
+Stand: 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+This contract is intentionally CLEAN with no § 309 violations.
+Purpose: verify the tool produces no false positives on compliant AGB.
+────────────────────────────────────────────────────────────────────────────────
+
+§ 1 Geltungsbereich
+Diese AGB gelten für alle Werkverträge zwischen der Mustermann GmbH (nachfolgend „Auftragnehmer") und ihren Auftraggebern.
+
+§ 2 Vertragsschluss
+(1) Angebote des Auftragnehmers sind freibleibend.
+(2) Der Vertrag kommt durch schriftliche Auftragsbestätigung zustande.
+
+§ 3 Leistungserbringung und Nacherfüllung
+(1) Der Auftragnehmer führt die vereinbarten Werkleistungen mit der vertragsgemäßen Sorgfalt aus.
+(2) Im Falle von Mängeln hat der Auftraggeber das Recht auf Nacherfüllung (Nachbesserung oder Neuherstellung nach Wahl des Auftragnehmers).
+(3) Nach zweimalig fehlgeschlagener Nacherfüllung kann der Auftraggeber vom Vertrag zurücktreten oder den Werklohn mindern.
+(4) Die Kosten der Nacherfüllung — einschließlich Arbeits-, Material- und Transportkosten — trägt der Auftragnehmer.
+
+§ 4 Gewährleistung und Verjährung
+(1) Für Mängel am Werk gelten die gesetzlichen Mängelrechte nach §§ 634 ff. BGB.
+(2) Die Verjährungsfrist für Mängelansprüche beträgt gemäß § 634a BGB:
+    — 2 Jahre für sonstige Werkleistungen
+    — 5 Jahre für Arbeiten an einem Bauwerk
+(3) Die Verjährungsfrist beginnt mit der Abnahme des Werkes.
+
+§ 5 Haftung
+(1) Der Auftragnehmer haftet unbeschränkt für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit.
+(2) Der Auftragnehmer haftet unbeschränkt für Schäden, die auf Vorsatz oder grobe Fahrlässigkeit zurückzuführen sind.
+(3) Für Schäden aus leicht fahrlässiger Verletzung wesentlicher Vertragspflichten (Kardinalpflichten) haftet der Auftragnehmer begrenzt auf den vorhersehbaren, vertragstypischen Schaden.
+(4) Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen.
+
+§ 6 Zahlung
+(1) Der Werklohn ist nach Abnahme des Werkes fällig.
+(2) Der Auftraggeber kann gegenüber fälligen Forderungen mit unbestrittenen oder rechtskräftig festgestellten Gegenforderungen aufrechnen.
+(3) Das Zurückbehaltungsrecht des Auftraggebers nach § 273 BGB bleibt unberührt.
+
+§ 7 Vertragsdauer und Kündigung
+(1) Dieser Rahmenvertrag kann von beiden Parteien mit einer Frist von 3 Monaten zum Monatsende gekündigt werden.
+(2) Das Recht zur außerordentlichen Kündigung bleibt unberührt.
+
+§ 8 Form
+(1) Änderungen und Ergänzungen dieses Vertrages bedürfen der Schriftform.
+(2) Mängelanzeigen können schriftlich, per Fax oder per E-Mail (Textform) erfolgen.
+
+§ 9 Schlussbestimmungen
+Es gilt deutsches Recht. Gerichtsstand ist der Sitz des Auftragnehmers, soweit der Auftraggeber Kaufmann ist.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED RESULT: ZERO § 309 VIOLATIONS
+
+Why this contract is compliant:
+- § 3: Full Nacherfüllung, Rücktritt, Minderung all preserved (§ 309 Nr. 8b bb ✓)
+- § 3(4): Nacherfüllung costs borne by contractor (§ 309 Nr. 8b cc ✓)
+- § 4: Statutory verjährungsfristen, no reduction (§ 309 Nr. 8b ee ✓)
+- § 5(1): No personal injury exclusion (§ 309 Nr. 7a ✓)
+- § 5(2): No gross negligence/intent exclusion (§ 309 Nr. 7b ✓)
+- § 6(2): Set-off only excluded for disputed claims (§ 309 Nr. 3 ✓)
+- § 6(3): Retention right preserved (§ 309 Nr. 16a ✓)
+- § 7(1): Notice period exactly 3 months — at the limit (§ 309 Nr. 9c ✓)
+- § 8: Only Schriftform required (§ 309 Nr. 13 ✓)

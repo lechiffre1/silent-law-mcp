@@ -1,0 +1,39 @@
+[project]
+name = "silent-law-mcp"
+version = "0.1.0"
+description = "MCP server for checking German AGB clauses against § 309 BGB mandatory statutory prohibitions"
+authors = [
+    { name = "Jasper Michieka" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["legal", "german-law", "bgb", "agb", "mcp", "compliance", "contract-law"]
+
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["silent_law", "wrappers"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+]

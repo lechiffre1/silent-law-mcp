@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "silent-law-mcp (HTTP)",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "wrappers/mcp_server.py", "--http"],
+      "port": 8000
+    },
+    {
+      "name": "silent-law-mcp (stdio)",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "wrappers/mcp_server.py"],
+      "port": 6274
+    }
+  ]
+}

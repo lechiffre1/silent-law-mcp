@@ -1,0 +1,77 @@
+ALLGEMEINE VERTRAGSBEDINGUNGEN
+Wohnbau Süd GmbH — Bauträgerverträge
+Geltungsbereich: B2C (Verbraucher-Bauherren)
+Stand: Februar 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+Purpose: Fill coverage gap for § 309 Nr. 2 (Nachfrist) and § 309 Nr. 11 (agent liability).
+Known violations: § 309 Nr. 2, § 309 Nr. 5a, § 309 Nr. 8b (cc+ee), § 309 Nr. 10, § 309 Nr. 11
+────────────────────────────────────────────────────────────────────────────────
+
+§ 1 Vertragsgegenstand
+(1) Die Wohnbau Süd GmbH (nachfolgend „Bauträger") errichtet auf dem Grundstück
+    Flurnummer 1234, Gemarkung Würzburg, ein Einfamilienhaus nach den vereinbarten Plänen.
+(2) Diese AGB gelten ergänzend zu dem individuell geschlossenen Werkvertrag.
+
+§ 2 Bauzeit und Leistungsverzögerung
+[VIOLATION: § 309 Nr. 2 — Unreasonably long Nachfrist: 16 weeks]
+(1) Der voraussichtliche Fertigstellungstermin ist 18 Monate nach Vertragsschluss.
+(2) Im Falle einer Leistungsverzögerung gewährt der Auftraggeber dem Bauträger eine
+    angemessene Nachfrist von mindestens 16 Wochen zur Nacherfüllung. Vor Ablauf dieser
+    Nachfrist sind Rücktritt und Schadensersatz ausgeschlossen.
+(3) Der Bauträger ist berechtigt, die Leistungsfrist einseitig um bis zu 6 Monate
+    zu verlängern, wenn äußere Umstände (Wetter, Lieferengpässe, Behörden) dies erfordern.
+
+§ 3 Nacherfüllung bei Mängeln
+[VIOLATION: § 309 Nr. 8b lit. cc — costs of Nacherfüllung excluded]
+[VIOLATION: § 309 Nr. 8b lit. ee — limitation period 6 months < 12 months minimum]
+(1) Bei Mängeln am Werk hat der Auftraggeber zunächst Anspruch auf Nacherfüllung.
+(2) Die Kosten der Nacherfüllung — insbesondere Fahrt-, Material- und Arbeitskosten —
+    trägt der Auftraggeber anteilig zu 50%.
+(3) Mängelansprüche verjähren 6 Monate nach Abnahme des Werkes.
+
+§ 4 Schadensersatzpauschale bei Rücktritt
+[VIOLATION: § 309 Nr. 5 lit. a — lump sum 25% exceeds typical damage]
+(1) Tritt der Auftraggeber vom Vertrag zurück, hat er eine Schadensersatzpauschale
+    in Höhe von 25% des vereinbarten Werklohns zu zahlen.
+(2) Dem Auftraggeber bleibt der Nachweis eines geringeren Schadens vorbehalten.
+
+§ 5 Vertragsübertragung
+[VIOLATION: § 309 Nr. 10 — party substitution without withdrawal right]
+(1) Die Wohnbau Süd GmbH ist berechtigt, ihre Rechte und Pflichten aus diesem Vertrag
+    auf ein mit ihr verbundenes Unternehmen zu übertragen.
+(2) Der Auftraggeber hat in diesem Fall kein Sonderkündigungs- oder Rücktrittsrecht.
+
+§ 6 Vollmacht und Vertreterhaftung
+[VIOLATION: § 309 Nr. 11 — agent personal liability]
+(1) Wird der Vertrag durch einen Bevollmächtigten des Auftraggebers unterzeichnet,
+    haftet der Bevollmächtigte persönlich und gesamtschuldnerisch neben dem Auftraggeber
+    für alle Verbindlichkeiten aus diesem Vertrag, einschließlich Zahlungsverpflichtungen,
+    Vertragsstrafen und Schadensersatz.
+(2) Diese Haftung des Bevollmächtigten besteht unabhängig von der Wirksamkeit der
+    Vollmacht und unabhängig davon, ob der Bevollmächtigte im eigenen Namen oder
+    als Vertreter handelt.
+
+§ 7 Haftung
+(1) Der Bauträger haftet unbeschränkt für Schäden an Leben, Körper und Gesundheit.
+(2) Für Vorsatz und grobe Fahrlässigkeit haftet der Bauträger unbeschränkt.
+(3) Für leicht fahrlässige Verletzung wesentlicher Vertragspflichten haftet der
+    Bauträger begrenzt auf den vorhersehbaren, vertragstypischen Schaden.
+
+§ 8 Schlussbestimmungen
+(1) Änderungen bedürfen der Schriftform.
+(2) Es gilt deutsches Recht. Gerichtsstand: Würzburg.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED VIOLATIONS:
+- § 2(2): § 309 Nr. 2 — Nachfrist of 16 weeks is unreasonably long (> 8 weeks threshold)
+- § 3(2): § 309 Nr. 8b lit. cc — costs of Nacherfüllung excluded (50% on client)
+- § 3(3): § 309 Nr. 8b lit. ee — limitation period 6 months < 12 months minimum
+- § 4(1): § 309 Nr. 5 lit. a — lump sum 25% exceeds typical damage (> 10% threshold)
+- § 5:    § 309 Nr. 10 — party substitution without withdrawal right
+- § 6:    § 309 Nr. 11 — agent personal liability exceeding statutory requirements
+
+VALID CLAUSES: §§ 1, 4(2) [proof of lower damage preserved], 7 [compliant], 8
+
+NOTE: This contract fills the coverage gaps for § 309 Nr. 2 and § 309 Nr. 11
+which were not represented in contracts 01–05.

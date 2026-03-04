@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; d=json.load\\(open\\(''src/knowledge/prohibitions.json'',''r'',encoding=''utf-8''\\)\\); subs=[sp for p in d[''prohibitions''] for sp in p[''sub_provisions'']]; print\\(f''{len\\(subs\\)} sub-provisions''\\); types={sp.get\\(''check_type'',''MISSING''\\) for sp in subs}; print\\(f''check_types found: {types}''\\); ids=[sp[''id''] for sp in subs if ''8a'' in sp[''id'']]; print\\(f''8a sub-provision IDs: {ids}''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from src.validation.validators import check_309_nr_8a; print\\(''validators.py imports OK''\\)\")",
+      "Bash(uv --version)",
+      "Bash(uv run pytest tests/ -v)",
+      "Bash(uv run python -c \"from src.server import mcp; print\\(''Server imports OK''\\)\")",
+      "Bash(uv sync --dev)",
+      "Bash(uv run python -c \"from wrappers.mcp_server import mcp; print\\(f''MCP server OK: {mcp.name}''\\)\")",
+      "Bash(uv run python -c \":*)",
+      "Bash(git init)",
+      "Bash(git add .claude/ .env.example .gitignore LICENSE README.md SECURITY.md pyproject.toml silent_law/ tests/ wrappers/)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

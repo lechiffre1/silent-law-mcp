@@ -1,0 +1,63 @@
+ALLGEMEINE NUTZUNGSBEDINGUNGEN
+CloudSoft AG — SaaS-Plattform „DataHub Pro"
+Version 3.1, Februar 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+Known violations: § 309 Nr. 1, § 309 Nr. 9 (9a+9c), § 309 Nr. 12b, § 309 Nr. 13, § 309 Nr. 14, § 309 Nr. 15
+────────────────────────────────────────────────────────────────────────────────
+
+1. VERTRAGSGEGENSTAND
+1.1 CloudSoft AG stellt dem Kunden eine webbasierte Datenanalyse-Plattform (SaaS) zur Nutzung bereit.
+1.2 Diese AGB gelten für alle Dauerschuldverhältnisse zwischen CloudSoft AG und ihren Kunden.
+
+2. ENTGELT UND PREISANPASSUNG
+[VIOLATION: § 309 Nr. 1 — price increase within 4-month window]
+2.1 Das monatliche Nutzungsentgelt beträgt bei Vertragsschluss EUR 199,00 zzgl. MwSt.
+2.2 CloudSoft AG ist berechtigt, das Nutzungsentgelt nach eigenem Ermessen anzupassen. Eine Preiserhöhung wird dem Kunden 4 Wochen (1 Monat) vor Wirksamkeit schriftlich mitgeteilt.
+2.3 Der Kunde hat im Falle einer Preiserhöhung kein Sonderküdigungsrecht.
+
+3. VERTRAGSLAUFZEIT
+[VIOLATION: § 309 Nr. 9 lit. a — initial term 36 months > 24 months]
+[VIOLATION: § 309 Nr. 9 lit. c — notice period 6 months > 3 months]
+3.1 Der Vertrag hat eine Mindestlaufzeit von 36 Monaten (3 Jahren).
+3.2 Nach Ablauf der Mindestlaufzeit verlängert sich der Vertrag automatisch um jeweils 12 Monate (Verlängerung innerhalb des § 309 Nr. 9 BGB Rahmens).
+3.3 Die Kündigung des Vertrages muss mindestens 6 Monate vor Ende der jeweiligen Vertragslaufzeit schriftlich erfolgen.
+
+4. ABTRETUNGSVERBOT
+[VIOLATION: § 309 Nr. 15 — assignment of monetary claims excluded]
+4.1 Der Kunde ist nicht berechtigt, seine Rechte und Pflichten aus diesem Vertrag — insbesondere Geldforderungen gegen CloudSoft AG — ohne vorherige schriftliche Zustimmung von CloudSoft AG auf Dritte zu übertragen oder abzutreten.
+
+5. BEWEISLAST UND BESTÄTIGUNGSFIKTION
+[VIOLATION: § 309 Nr. 12 lit. b — confirmation fiction]
+5.1 Erhält der Kunde eine Leistungsbeschreibung oder Abrechnung von CloudSoft AG und widerspricht er nicht innerhalb von 7 Kalendertagen schriftlich, gilt der Inhalt als vom Kunden anerkannt und bestätigt.
+5.2 Diese Fiktion gilt auch für die Bestätigung der ordnungsgemäßen Leistungserbringung.
+
+6. FORMVORSCHRIFTEN FÜR ERKLÄRUNGEN
+[VIOLATION: § 309 Nr. 13 — form stricter than Schriftform]
+6.1 Kündigungen und sonstige rechtserhebliche Erklärungen des Kunden bedürfen zu ihrer Wirksamkeit der Übersendung per Einschreiben mit Rückschein an die Hauptniederlassung von CloudSoft AG.
+6.2 E-Mail-Kündigungen sind nicht wirksam.
+
+7. ZUGANGSFIKTIONEN
+[VIOLATION: § 309 Nr. 14 lit. a — deemed receipt of user's declarations]
+7.1 Erklärungen von CloudSoft AG, die per E-Mail an die zuletzt bekannte E-Mail-Adresse des Kunden versandt werden, gelten 24 Stunden nach Versand als zugegangen, unabhängig vom tatsächlichen Empfang.
+
+8. DATENSCHUTZ UND DATENSICHERHEIT
+8.1 CloudSoft AG verarbeitet personenbezogene Daten gemäß ihrer Datenschutzerklärung und der DSGVO.
+8.2 Der Kunde ist für die inhaltliche Rechtmäßigkeit der in DataHub Pro verarbeiteten Daten selbst verantwortlich.
+
+9. SCHLUSSBESTIMMUNGEN
+9.1 Änderungen dieser AGB werden dem Kunden schriftlich mitgeteilt.
+9.2 Gerichtsstand für Kaufleute ist München.
+9.3 Es gilt deutsches Recht.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED VIOLATIONS SUMMARY:
+- § 2.2: § 309 Nr. 1 — price increase within 1 month (min. 4 months required)
+- § 3.1: § 309 Nr. 9 lit. a — initial term 36 months (max 24)
+- § 3.3: § 309 Nr. 9 lit. c — notice period 6 months (max 3)
+- § 4.1: § 309 Nr. 15 — assignment of monetary claims excluded
+- § 5.1: § 309 Nr. 12 lit. b — confirmation fiction (silence = acknowledgment)
+- § 6.1: § 309 Nr. 13 — registered mail required (stricter than Schriftform)
+- § 7.1: § 309 Nr. 14 lit. a — deemed receipt fiction for user's declarations
+
+VALID CLAUSES: §§ 1, 3.2, 8, 9

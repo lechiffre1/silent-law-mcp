@@ -1,0 +1,552 @@
+{
+  "schema_version": "1.0.0",
+  "statute": "§ 309 BGB",
+  "title_de": "Klauselverbote ohne Wertungsmöglichkeit",
+  "title_en": "Clause prohibitions without evaluative leeway",
+  "description_en": "Absolute prohibitions in German general terms and conditions (AGB). Any clause violating these provisions is void (nichtig) under § 306 BGB. The list applies directly to B2C contracts; in B2B it carries indicative effect (Indizwirkung) under § 307 BGB.",
+  "last_updated": "2026-02-25",
+  "prohibitions": [
+    {
+      "id": "309_nr_1",
+      "paragraph": "§ 309 Nr. 1 BGB",
+      "number": 1,
+      "title_de": "Kurzfristige Preiserhöhungen",
+      "title_en": "Short-term price increases",
+      "summary_de": "Klauseln, die eine Preiserhöhung innerhalb von 4 Monaten nach Vertragsschluss ermöglichen, sind unwirksam.",
+      "summary_en": "Clauses permitting price increases within 4 months of contract conclusion are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_1_main",
+          "check_type": "deterministic",
+          "description_de": "Preiserhöhungsklausel mit Wirkung innerhalb von 4 Monaten nach Vertragsschluss",
+          "description_en": "Price increase clause taking effect within 4 months of contract conclusion",
+          "threshold": {
+            "type": "duration_months",
+            "minimum_months": 4,
+            "direction": "minimum_before_increase",
+            "description": "Price increases only permissible if delivery/performance occurs more than 4 months after contract conclusion"
+          },
+          "void_condition": "price_increase_window_months < 4",
+          "extraction_hints": ["Preiserhöhung", "Preis", "Entgelt", "Gebühr", "Anpassung", "Erhöhung", "Indexierung", "Inflationsanpassung"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 306 BGB", "§ 315 BGB"],
+      "exception": "Does not apply if delivery/performance occurs more than 4 months after conclusion"
+    },
+    {
+      "id": "309_nr_2",
+      "paragraph": "§ 309 Nr. 2 BGB",
+      "number": 2,
+      "title_de": "Nachfrist",
+      "title_en": "Extension of time / additional period for performance",
+      "summary_de": "Klauseln, die eine unangemessen lange Nachfrist gewähren oder dem Verwender erlauben, die Leistung zu verschieben, sind unwirksam.",
+      "summary_en": "Clauses granting unreasonably long additional performance periods or allowing the user to defer performance to the detriment of the other party are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_2a",
+          "check_type": "evaluative",
+          "description_de": "Unangemessen lange Nachfrist für den Verwender",
+          "description_en": "Unreasonably long additional period granted to the user",
+          "void_condition": "nachfrist_unreasonably_long OR performance_deferral_disadvantages_other_party",
+          "extraction_hints": ["Nachfrist", "Frist", "Leistungsfrist", "Verzug", "Nachlieferung", "Ersatzlieferung", "Rücktritt"]
+        },
+        {
+          "id": "309_nr_2b",
+          "check_type": "evaluative",
+          "description_de": "Recht des Verwenders, Leistung hinauszuzögern, ohne angemessene Gegenleistung",
+          "description_en": "Right of user to delay performance without adequate consideration",
+          "void_condition": "deferral_disadvantages_other_party",
+          "extraction_hints": ["Lieferzeit", "vorbehalten", "Änderung vorbehalten", "verzögert", "verspätet"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 281 BGB", "§ 323 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_3",
+      "paragraph": "§ 309 Nr. 3 BGB",
+      "number": 3,
+      "title_de": "Aufrechnungsverbot",
+      "title_en": "Prohibition of set-off",
+      "summary_de": "Klauseln, die das Aufrechnungsrecht des Vertragspartners für unbestrittene oder rechtskräftig festgestellte Forderungen ausschließen, sind unwirksam.",
+      "summary_en": "Clauses excluding the counterparty's right to set off undisputed or legally established claims are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_3_main",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss der Aufrechnung mit unbestrittenen oder rechtskräftig festgestellten Forderungen",
+          "description_en": "Exclusion of set-off with undisputed or legally established claims",
+          "void_condition": "set_off_excluded_for_undisputed_claims OR set_off_excluded_broadly",
+          "extraction_hints": ["Aufrechnung", "Gegenanspruch", "Gegenrechte", "verrechnen", "aufrechnen", "ausgeschlossen", "nicht berechtigt zur Aufrechnung"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§§ 387 ff. BGB", "§ 306 BGB"],
+      "exception": "Permissible to exclude set-off for disputed claims that are not legally established (nicht rechtskräftig festgestellt)"
+    },
+    {
+      "id": "309_nr_4",
+      "paragraph": "§ 309 Nr. 4 BGB",
+      "number": 4,
+      "title_de": "Mahnung, Fristsetzung",
+      "title_en": "Warning / setting of deadlines",
+      "summary_de": "Klauseln, die den Verwender von der gesetzlich vorgeschriebenen Mahnung oder Fristsetzung entbinden, sind unwirksam.",
+      "summary_en": "Clauses releasing the user from the statutory obligation to give a warning (Mahnung) or set a deadline (Fristsetzung) are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_4_main",
+          "check_type": "deterministic",
+          "description_de": "Entbindung von Mahnung oder Fristsetzung",
+          "description_en": "Release from obligation to give warning or set deadline",
+          "void_condition": "mahnung_dispensed_with OR fristsetzung_dispensed_with",
+          "extraction_hints": ["Mahnung", "Fristsetzung", "ohne Mahnung", "ohne Frist", "sofort fällig", "automatisch", "Verzug ohne Mahnung", "entbehrlich"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 286 BGB", "§ 281 BGB", "§ 323 BGB"]
+    },
+    {
+      "id": "309_nr_5",
+      "paragraph": "§ 309 Nr. 5 BGB",
+      "number": 5,
+      "title_de": "Pauschalisierung von Schadensersatzansprüchen",
+      "title_en": "Lump-sum damages",
+      "summary_de": "Pauschalschadensersatzklauseln, die den typisch zu erwartenden Schaden übersteigen oder den Gegenbeweis ausschließen, sind unwirksam.",
+      "summary_en": "Lump-sum damage clauses exceeding typically expected damage, or clauses excluding proof of lower/no damage, are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_5a",
+          "check_type": "evaluative",
+          "description_de": "Pauschalierter Schadensersatz, der den typischerweise entstehenden Schaden übersteigt",
+          "description_en": "Lump-sum damages exceeding typically expected damage",
+          "void_condition": "lump_sum_exceeds_typical_damage",
+          "extraction_hints": ["Schadensersatzpauschale", "Pauschale", "pauschalierter Schaden", "Vertragsstrafe", "Schadensersatz in Höhe von"]
+        },
+        {
+          "id": "309_nr_5b",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss des Gegenbeweises des Vertragspartners (kein oder geringerer Schaden)",
+          "description_en": "Exclusion of counterparty's proof of no damage or lesser damage",
+          "void_condition": "proof_of_lower_damage_excluded",
+          "extraction_hints": ["Nachweis ausgeschlossen", "kein Gegenbeweis", "abschließend", "unabhängig vom tatsächlichen Schaden"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 306 BGB", "§§ 249 ff. BGB"]
+    },
+    {
+      "id": "309_nr_6",
+      "paragraph": "§ 309 Nr. 6 BGB",
+      "number": 6,
+      "title_de": "Vertragsstrafe",
+      "title_en": "Contractual penalty",
+      "summary_de": "Vertragsstrafenklauseln für Nichtannahme oder Zahlungsverzug in AGB sind unwirksam.",
+      "summary_en": "Contractual penalty clauses in AGB for non-acceptance of performance or late payment are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_6_main",
+          "check_type": "deterministic",
+          "description_de": "Vertragsstrafe für Nichtannahme oder Zahlungsverzug",
+          "description_en": "Contractual penalty for non-acceptance or late payment",
+          "void_condition": "contractual_penalty_for_non_acceptance OR contractual_penalty_for_late_payment",
+          "extraction_hints": ["Vertragsstrafe", "Konventionalstrafe", "Pönale", "Strafzahlung", "Annahmeverzug", "Zahlungsverzug", "Strafe bei Nichtannahme", "Strafe bei Verzug"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§§ 280 ff. BGB", "§ 339 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_7",
+      "paragraph": "§ 309 Nr. 7 BGB",
+      "number": 7,
+      "title_de": "Haftungsausschluss bei Verletzung von Leben, Körper, Gesundheit und bei grobem Verschulden",
+      "title_en": "Liability exclusion for personal injury and gross fault",
+      "summary_de": "Haftungsausschlüsse für Personenschäden und grobe Fahrlässigkeit sind absolut unwirksam.",
+      "summary_en": "Liability exclusions for personal injury (life, body, health) and gross negligence/intent are absolutely void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_7a",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss/Beschränkung der Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit",
+          "description_en": "Exclusion or limitation of liability for damages from injury to life, body, or health",
+          "void_condition": "liability_excluded_for_personal_injury",
+          "extraction_hints": ["Leben", "Körper", "Gesundheit", "Personenschaden", "Körperverletzung", "Verletzung von Leib und Leben", "Haftung ausgeschlossen", "keine Haftung"]
+        },
+        {
+          "id": "309_nr_7b",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss/Beschränkung der Haftung für grobes Verschulden (Vorsatz, grobe Fahrlässigkeit)",
+          "description_en": "Exclusion or limitation of liability for gross negligence or intent",
+          "void_condition": "liability_excluded_for_gross_negligence OR liability_excluded_for_intent",
+          "extraction_hints": ["grobe Fahrlässigkeit", "Vorsatz", "arglistig", "grob fahrlässig", "vorsätzlich", "Haftungsbeschränkung", "Haftungsausschluss"]
+        }
+      ],
+      "applicability": "B2C direct; B2B: lit. a applies directly; lit. b indicative under § 307 BGB",
+      "cross_references": ["§ 276 BGB", "§ 278 BGB", "§§ 823 ff. BGB", "§ 306 BGB"],
+      "note": "This is one of the most commonly violated prohibitions. Broad liability disclaimer clauses almost always violate 309 Nr. 7."
+    },
+    {
+      "id": "309_nr_8a",
+      "paragraph": "§ 309 Nr. 8a BGB",
+      "number": "8a",
+      "title_de": "Mängelrechte bei Kaufverträgen",
+      "title_en": "Defect rights in sales contracts",
+      "summary_de": "Klauseln, die Mängelrechte bei Kaufverträgen einschränken oder die gesetzliche Verjährungsfrist unterschreiten, sind unwirksam.",
+      "summary_en": "Clauses restricting defect rights in sales contracts or reducing the limitation period below the statutory minimum are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_8a_aa",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss oder Einschränkung von Mängelrechten insgesamt",
+          "description_en": "Exclusion or restriction of defect claims as a whole",
+          "void_condition": "defect_claims_excluded OR defect_claims_restricted",
+          "extraction_hints": ["Mängel", "Gewährleistung", "Mängelrechte", "Sachmangel", "ausgeschlossen", "keine Gewährleistung", "Haftung für Mängel"]
+        },
+        {
+          "id": "309_nr_8a_bb",
+          "check_type": "deterministic",
+          "description_de": "Beschränkung der Mängelrechte auf Ansprüche gegen Dritte (z.B. Herstellergarantie)",
+          "description_en": "Restriction of defect claims to rights against third parties (e.g., manufacturer warranty only)",
+          "void_condition": "defect_claims_limited_to_third_party_warranty",
+          "extraction_hints": ["Herstellergarantie", "Herstellergewährleistung", "Direktanspruch gegen Hersteller", "nur Garantie des Herstellers"]
+        },
+        {
+          "id": "309_nr_8a_cc",
+          "check_type": "evaluative",
+          "description_de": "Zu kurze Mängelanzeigefrist",
+          "description_en": "Defect notification period shorter than required by § 377 HGB or reasonable",
+          "void_condition": "defect_notification_period_too_short",
+          "extraction_hints": ["Mängelanzeige", "unverzüglich", "sofort", "binnen", "Rüge", "Mängelrüge", "anzeigen", "melden"]
+        },
+        {
+          "id": "309_nr_8a_dd",
+          "check_type": "deterministic",
+          "description_de": "Nacherfüllung von Zahlung abhängig gemacht",
+          "description_en": "Subsequent performance (Nacherfüllung) made contingent on payment or made more onerous",
+          "void_condition": "nacherfuellung_conditioned_on_payment",
+          "extraction_hints": ["Nacherfüllung", "Nachbesserung", "Nachlieferung", "Zahlung", "Vorkasse", "nur gegen Zahlung"]
+        },
+        {
+          "id": "309_nr_8a_ee",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss oder Beschränkung des Rechts des Käufers auf Rücktritt oder Minderung",
+          "description_en": "Exclusion or restriction of buyer's right to withdraw or reduce price before seller has had opportunity for Nacherfüllung",
+          "void_condition": "ruecktritt_excluded OR minderung_excluded",
+          "extraction_hints": ["Rücktritt ausgeschlossen", "keine Minderung", "Minderung ausgeschlossen", "kein Rücktritt", "nur Nacherfüllung", "ausschließlich Nachbesserung", "nur Nachlieferung", "Rücktrittsrecht entfällt"]
+        },
+        {
+          "id": "309_nr_8a_ff",
+          "check_type": "deterministic",
+          "description_de": "Verjährungsfrist für Mängelansprüche unter dem gesetzlichen Minimum",
+          "description_en": "Limitation period for defect claims below statutory minimum",
+          "threshold": {
+            "type": "duration_months",
+            "minimum_months_new_goods_b2c": 24,
+            "minimum_months_used_goods_b2c": 12,
+            "minimum_months_new_goods_b2b": 12,
+            "b2b_threshold_source": "case_law_307",
+            "b2b_threshold_note": "The 12-month B2B minimum derives from case law under § 307 BGB (Indizwirkung of § 309), not directly from § 309. Results should flag this distinction when reporting B2B findings.",
+            "statutory_default_new_goods": 24,
+            "statutory_reference": "§ 438 Abs. 1 Nr. 3 BGB",
+            "context": "B2C: 24 months for new goods (cannot be shortened); 12 months minimum for used goods. B2B: can reduce to 1 year (per Indizwirkung under § 307 BGB, not direct § 309 application)."
+          },
+          "void_condition": "limitation_period_months < minimum_months",
+          "extraction_hints": ["Verjährung", "Verjährungsfrist", "Gewährleistungsfrist", "Jahr", "Monate", "Frist", "Ansprüche verjähren"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 434 BGB", "§ 437 BGB", "§ 438 BGB", "§ 439 BGB", "§ 306 BGB", "§ 377 HGB"],
+      "contract_type": "Kaufvertrag (sales contract)"
+    },
+    {
+      "id": "309_nr_8b",
+      "paragraph": "§ 309 Nr. 8b BGB",
+      "number": "8b",
+      "title_de": "Mängelrechte bei Werkverträgen",
+      "title_en": "Defect rights in works contracts",
+      "summary_de": "Klauseln, die Mängelrechte bei Werkverträgen einschränken, sind unwirksam.",
+      "summary_en": "Clauses restricting defect rights in works contracts are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_8b_aa",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss oder Einschränkung von Mängelansprüchen",
+          "description_en": "Exclusion or restriction of defect claims",
+          "void_condition": "defect_claims_excluded OR defect_claims_restricted_to_third_party",
+          "extraction_hints": ["Mängel", "Werkvertrag", "Werkmängel", "Gewährleistung", "ausgeschlossen"]
+        },
+        {
+          "id": "309_nr_8b_bb",
+          "check_type": "deterministic",
+          "description_de": "Beschränkung auf Nacherfüllung unter Ausschluss von Minderung oder Rücktritt",
+          "description_en": "Limiting defect claims to subsequent performance only, excluding price reduction or withdrawal",
+          "void_condition": "minderung_excluded AND ruecktritt_excluded",
+          "extraction_hints": ["nur Nacherfüllung", "ausschließlich Nachbesserung", "kein Rücktritt", "keine Minderung", "Minderung ausgeschlossen", "Rücktritt ausgeschlossen"]
+        },
+        {
+          "id": "309_nr_8b_cc",
+          "check_type": "deterministic",
+          "description_de": "Ausschluss der Kosten der Nacherfüllung",
+          "description_en": "Excluding obligation to bear costs of subsequent performance",
+          "void_condition": "nacherfuellung_costs_excluded",
+          "extraction_hints": ["Kosten der Nacherfüllung", "auf eigene Kosten", "Transportkosten", "Arbeitskosten", "Materialkosten"]
+        },
+        {
+          "id": "309_nr_8b_dd",
+          "check_type": "evaluative",
+          "description_de": "Übermäßige Beschränkung des Rechts zur zweiten Andienung",
+          "description_en": "Excessive second attempt requirement beyond what is reasonable",
+          "void_condition": "second_attempt_requirement_unreasonable",
+          "extraction_hints": ["zweite Andienung", "erneuter Versuch", "zweite Chance", "Nachbesserungsrecht"]
+        },
+        {
+          "id": "309_nr_8b_ee",
+          "check_type": "deterministic",
+          "description_de": "Verjährungsfrist für Werkmängelansprüche unter dem gesetzlichen Minimum",
+          "description_en": "Limitation period for works contract defect claims below statutory minimum",
+          "threshold": {
+            "type": "duration_months",
+            "minimum_months": 12,
+            "statutory_default_months": 60,
+            "statutory_reference": "§ 634a BGB",
+            "context": "Works contracts: statutory period is 5 years for building defects, 2 years for other works"
+          },
+          "void_condition": "limitation_period_months < 12",
+          "extraction_hints": ["Verjährung", "Gewährleistungsfrist", "Mängelansprüche verjähren", "Werkvertrag"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 633 BGB", "§ 634 BGB", "§ 634a BGB", "§ 635 BGB", "§ 306 BGB"],
+      "contract_type": "Werkvertrag (works/service contract)"
+    },
+    {
+      "id": "309_nr_9",
+      "paragraph": "§ 309 Nr. 9 BGB",
+      "number": 9,
+      "title_de": "Laufzeit bei Dauerschuldverhältnissen",
+      "title_en": "Duration in continuing obligations",
+      "summary_de": "Klauseln mit übermäßig langer Laufzeit, automatischer Verlängerung oder langen Kündigungsfristen bei Dauerschuldverhältnissen sind unwirksam.",
+      "summary_en": "Clauses with excessively long initial terms, tacit extensions beyond 1 year, or notice periods over 3 months in continuing obligations are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_9a",
+          "check_type": "deterministic",
+          "description_de": "Vertragslaufzeit mehr als 2 Jahre",
+          "description_en": "Initial contract term exceeding 2 years",
+          "threshold": {
+            "type": "duration_months",
+            "maximum_months": 24,
+            "direction": "maximum",
+            "description": "Initial term must not exceed 2 years"
+          },
+          "void_condition": "initial_term_months > 24",
+          "extraction_hints": ["Laufzeit", "Vertragsdauer", "Jahre", "Monate", "bindet sich", "läuft automatisch", "Mindestlaufzeit"]
+        },
+        {
+          "id": "309_nr_9b",
+          "check_type": "deterministic",
+          "description_de": "Stillschweigende Verlängerung um mehr als 1 Jahr",
+          "description_en": "Tacit extension exceeding 1 year",
+          "threshold": {
+            "type": "duration_months",
+            "maximum_months": 12,
+            "direction": "maximum",
+            "description": "Tacit renewal must not exceed 1 year"
+          },
+          "void_condition": "tacit_extension_months > 12",
+          "extraction_hints": ["stillschweigend verlängert", "automatisch verlängert", "Verlängerung", "automatische Verlängerung", "gilt als verlängert"]
+        },
+        {
+          "id": "309_nr_9c",
+          "check_type": "deterministic",
+          "description_de": "Kündigungsfrist mehr als 3 Monate vor Ablauf",
+          "description_en": "Termination notice period exceeding 3 months",
+          "threshold": {
+            "type": "duration_months",
+            "maximum_months": 3,
+            "direction": "maximum",
+            "description": "Notice period must not exceed 3 months before end of term"
+          },
+          "void_condition": "notice_period_months > 3",
+          "extraction_hints": ["Kündigungsfrist", "Kündigung", "Monat vor Ablauf", "vor Vertragsende", "rechtzeitig kündigen", "Frist zur Kündigung"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 306 BGB", "§ 314 BGB"],
+      "contract_type": "Dauerschuldverhältnis (continuing obligation)"
+    },
+    {
+      "id": "309_nr_10",
+      "paragraph": "§ 309 Nr. 10 BGB",
+      "number": 10,
+      "title_de": "Wechsel des Vertragspartners",
+      "title_en": "Change of contracting party",
+      "summary_de": "Klauseln, die einen Vertragspartnerwechsel ohne Rücktrittsrecht des anderen Teils erlauben, sind unwirksam.",
+      "summary_en": "Clauses allowing party substitution without granting the other party a right of withdrawal are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_10_main",
+          "check_type": "deterministic",
+          "description_de": "Vertragspartnerwechsel ohne Rücktrittsrecht",
+          "description_en": "Substitution of contracting party without right of withdrawal for the other party",
+          "void_condition": "party_substitution_without_right_of_withdrawal",
+          "extraction_hints": ["Vertragsübertragung", "Rechtsnachfolger", "Übernahme", "übertragen", "abtreten", "Dritter", "Unternehmensnachfolge", "ohne Zustimmung übertragen"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 306 BGB", "§ 314 BGB", "§ 398 BGB"]
+    },
+    {
+      "id": "309_nr_11",
+      "paragraph": "§ 309 Nr. 11 BGB",
+      "number": 11,
+      "title_de": "Haftung des Abschlussvertreters",
+      "title_en": "Liability of the agent",
+      "summary_de": "Klauseln, die den Vertreter des anderen Teils persönlich haftbar machen, sind unwirksam.",
+      "summary_en": "Clauses imposing personal liability on the counterparty's agent beyond statutory requirements are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_11_main",
+          "check_type": "deterministic",
+          "description_de": "Persönliche Haftung des Abschlussvertreters",
+          "description_en": "Personal liability of the agent beyond law",
+          "void_condition": "agent_personal_liability_imposed",
+          "extraction_hints": ["Vertreter", "Bevollmächtigter", "persönlich haftend", "persönliche Haftung", "Vertreter haftet", "Abschlussvertreter"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§§ 164 ff. BGB", "§ 179 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_12",
+      "paragraph": "§ 309 Nr. 12 BGB",
+      "number": 12,
+      "title_de": "Beweislast",
+      "title_en": "Burden of proof",
+      "summary_de": "Klauseln, die die Beweislast zum Nachteil des Vertragspartners verschieben, sind unwirksam.",
+      "summary_en": "Clauses shifting the burden of proof to the counterparty's detriment for matters within the user's sphere of responsibility are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_12a",
+          "check_type": "deterministic",
+          "description_de": "Beweislastumkehr für Umstände im Verantwortungsbereich des Verwenders",
+          "description_en": "Shifting burden of proof for circumstances within user's sphere of responsibility",
+          "void_condition": "proof_burden_shifted_to_counterparty_for_users_sphere",
+          "extraction_hints": ["Beweislast", "beweispflichtig", "nachzuweisen", "zu beweisen", "Beweis obliegt", "Nachweis durch den Kunden"]
+        },
+        {
+          "id": "309_nr_12b",
+          "check_type": "deterministic",
+          "description_de": "Bestätigungsfiktion zu Lasten des Vertragspartners",
+          "description_en": "Deemed confirmation effectively shifting proof burden to counterparty",
+          "void_condition": "confirmation_fiction_shifts_proof_burden",
+          "extraction_hints": ["gilt als bestätigt", "als anerkannt", "Schweigen gilt als Zustimmung", "als genehmigt", "Billigung", "Anerkennung"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 363 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_13",
+      "paragraph": "§ 309 Nr. 13 BGB",
+      "number": 13,
+      "title_de": "Form von Anzeigen und Erklärungen",
+      "title_en": "Form requirements for notices",
+      "summary_de": "Klauseln, die für Anzeigen oder Erklärungen eine strengere Form als Schriftform verlangen, sind unwirksam.",
+      "summary_en": "Clauses requiring stricter form than written form (Schriftform) for notices or declarations are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_13_main",
+          "check_type": "deterministic",
+          "description_de": "Formerfordernis strenger als Schriftform",
+          "description_en": "Form requirement stricter than Schriftform",
+          "void_condition": "form_stricter_than_schriftform",
+          "extraction_hints": ["notarielle Form", "notarielle Beurkundung", "eingeschriebener Brief", "Einschreiben mit Rückschein", "Rechtsanwalt", "schriftlich per Einschreiben", "beglaubigt"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 126 BGB", "§ 126b BGB", "§ 127 BGB", "§ 306 BGB"],
+      "exception": "Exception for real estate tenancy agreements (Wohnraummietverhältnisse)"
+    },
+    {
+      "id": "309_nr_14",
+      "paragraph": "§ 309 Nr. 14 BGB",
+      "number": 14,
+      "title_de": "Kein Zugang unter Fiktion",
+      "title_en": "No deemed receipt",
+      "summary_de": "Klauseln, die den Zugang oder das Nichtvorliegen von Erklärungen fingieren, sind unwirksam.",
+      "summary_en": "Clauses deeming declarations to have been received, or deeming declarations to have been made or not made, are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_14a",
+          "check_type": "deterministic",
+          "description_de": "Zugangsfiktion für Erklärungen des Verwenders",
+          "description_en": "Deemed receipt of user's declarations",
+          "void_condition": "deemed_receipt_of_users_declarations",
+          "extraction_hints": ["gilt als zugegangen", "gilt als zugestellt", "fingierter Zugang", "Zugang fingiert", "als zugegangen gilt"]
+        },
+        {
+          "id": "309_nr_14b",
+          "check_type": "deterministic",
+          "description_de": "Fiktion abgegebener oder nicht abgegebener Erklärungen des anderen Teils",
+          "description_en": "Deemed declarations made or not made by the counterparty",
+          "void_condition": "deemed_declaration_by_counterparty",
+          "extraction_hints": ["gilt als erklärt", "gilt als abgegeben", "gilt als nicht abgegeben", "Schweigen gilt", "als erklärt gilt", "Erklärung gilt als"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 130 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_15",
+      "paragraph": "§ 309 Nr. 15 BGB",
+      "number": 15,
+      "title_de": "Abtretungsausschluss",
+      "title_en": "Exclusion of assignment",
+      "summary_de": "Klauseln, die die Abtretung von Geldforderungen des Vertragspartners gegen den Verwender ausschließen oder einschränken, sind unwirksam.",
+      "summary_en": "Clauses excluding or restricting the counterparty's right to assign monetary claims against the user are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_15_main",
+          "check_type": "deterministic",
+          "description_de": "Abtretungsausschluss für Geldforderungen",
+          "description_en": "Exclusion of assignment of monetary claims",
+          "void_condition": "assignment_of_monetary_claims_excluded OR assignment_of_monetary_claims_restricted",
+          "extraction_hints": ["Abtretung", "Zession", "abtreten", "übertragen", "Forderungsabtretung", "ausgeschlossen", "nicht übertragbar", "Abtretungsverbot"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 398 BGB", "§ 399 BGB", "§ 306 BGB"]
+    },
+    {
+      "id": "309_nr_16",
+      "paragraph": "§ 309 Nr. 16 BGB",
+      "number": 16,
+      "title_de": "Einschränkung der Zurückbehaltung",
+      "title_en": "Restriction of retention rights",
+      "summary_de": "Klauseln, die das gesetzliche Zurückbehaltungsrecht des Vertragspartners einschränken oder Vorleistungspflichten ohne Gegenleistung auferlegen, sind unwirksam.",
+      "summary_en": "Clauses restricting the statutory right of retention or imposing advance performance without equivalent obligation are void.",
+      "sub_provisions": [
+        {
+          "id": "309_nr_16a",
+          "check_type": "deterministic",
+          "description_de": "Einschränkung des Zurückbehaltungsrechts nach § 273 BGB",
+          "description_en": "Restriction of statutory retention right under § 273 BGB",
+          "void_condition": "retention_right_excluded OR retention_right_restricted",
+          "extraction_hints": ["Zurückbehaltungsrecht", "Einrede", "zurückhalten", "Leistungsverweigerung", "ausgeschlossen", "kein Zurückbehaltungsrecht", "Leistung ohne Einrede"]
+        },
+        {
+          "id": "309_nr_16b",
+          "check_type": "deterministic",
+          "description_de": "Vorleistungspflicht ohne entsprechende Absicherung",
+          "description_en": "Advance performance obligation without equivalent security or obligation",
+          "void_condition": "advance_performance_without_equivalent_obligation",
+          "extraction_hints": ["Vorleistung", "Vorkasse", "im Voraus", "vor Lieferung", "Vorauszahlung", "Anzahlung", "Zahlung vor Erhalt"]
+        }
+      ],
+      "applicability": "B2C direct; B2B indicative under § 307 BGB",
+      "cross_references": ["§ 273 BGB", "§ 320 BGB", "§ 306 BGB"]
+    }
+  ]
+}

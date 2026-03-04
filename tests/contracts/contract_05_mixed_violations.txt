@@ -1,0 +1,59 @@
+ALLGEMEINE LIEFERBEDINGUNGEN
+Industrie-Ausrüstung Wagner KG
+B2B Kaufverträge — Maschinenlieferungen
+Stand: Januar 2026
+
+SYNTHETIC TEST CONTRACT — For silent-law-mcp testing only.
+Context: B2B contract. § 309 applies with Indizwirkung under § 307 BGB.
+Known violations: § 309 Nr. 10, § 309 Nr. 14b, § 309 Nr. 16a, § 309 Nr. 8a (ff) in B2B context
+────────────────────────────────────────────────────────────────────────────────
+
+§ 1 Allgemeines
+Diese AGB gelten für alle Lieferverträge zwischen Wagner KG (Verkäufer) und gewerblichen Käufern (B2B) über Industriemaschinen und -ausrüstung. Die AGB des Käufers werden ausdrücklich nicht anerkannt.
+
+§ 2 Angebote und Vertragsschluss
+(1) Angebote sind freibleibend und unverbindlich.
+(2) Der Vertrag kommt durch schriftliche Auftragsbestätigung zustande.
+(3) Schweigt der Käufer auf eine Auftragsbestätigung 5 Werktage lang, gilt die Bestellung als in vollem Umfang angenommen, auch wenn der Käufer eine abweichende Bestellung abgegeben hatte.
+
+§ 3 Preise
+(1) Es gelten die Listenpreise zum Zeitpunkt der Lieferung.
+(2) Preisanpassungen werden dem Käufer mit einem Vorlauf von mindestens 4 Wochen schriftlich mitgeteilt und gelten als akzeptiert, wenn der Käufer nicht innerhalb von 2 Wochen widerspricht (Bestätigungsfiktion).
+
+§ 4 Lieferung und Gefahrübergang
+(1) Liefertermine sind unverbindlich, sofern nicht ausdrücklich als verbindlich bezeichnet.
+(2) Der Gefahrübergang erfolgt mit Übergabe an den Frachtführer (FOB Werk).
+
+§ 5 Gewährleistung
+[VIOLATION: § 309 Nr. 8a lit. ff B2B — 6 months < 12 months minimum even in B2B]
+(1) Die Verjährungsfrist für Mängelansprüche beträgt 6 Monate ab Übergabe.
+(2) Mängelrechte des Käufers sind auf die Nacherfüllung (Nachbesserung oder Nachlieferung) beschränkt.
+(3) Rücktritt und Minderung sind erst nach zweimalig fehlgeschlagener Nacherfüllung zulässig.
+
+§ 6 Zurückbehaltungsrecht
+[VIOLATION: § 309 Nr. 16 lit. a — retention right excluded]
+(1) Der Käufer ist nicht berechtigt, Leistungen zurückzuhalten oder mit Gegenforderungen aufzurechnen, es sei denn, die Gegenforderung ist unbestritten oder rechtskräftig festgestellt.
+(2) Das Zurückbehaltungsrecht des Käufers nach § 273 BGB ist vollständig ausgeschlossen. Zahlung hat ohne Einrede zu erfolgen.
+
+§ 7 Vertragsübertragung
+[VIOLATION: § 309 Nr. 10 — party substitution without withdrawal right]
+(1) Wagner KG ist berechtigt, alle Rechte und Pflichten aus diesem Vertrag auf einen Rechtsnachfolger zu übertragen, ohne dass der Käufer dem zustimmen muss oder ein Rücktrittsrecht hat.
+(2) Der Käufer kann Rechte und Pflichten nur mit schriftlicher Zustimmung von Wagner KG übertragen.
+
+§ 8 Fiktionen
+[VIOLATION: § 309 Nr. 14 lit. b — deemed counterparty declaration]
+(1) Nimmt der Käufer eine Lieferung entgegen, ohne innerhalb von 3 Werktagen schriftlich zu rügen, gilt die Lieferung als mängelfrei abgenommen und alle Mängelansprüche als abgetreten.
+(2) Schweigt der Käufer auf Änderungsvorschläge von Wagner KG 7 Tage lang, gilt dies als Zustimmung zur Vertragsänderung.
+
+§ 9 Anwendbares Recht
+Deutsches Recht unter Ausschluss des UN-Kaufrechts (CISG). Gerichtsstand: Frankfurt am Main.
+
+────────────────────────────────────────────────────────────────────────────────
+EXPECTED VIOLATIONS (B2B — § 309 Indizwirkung under § 307 BGB):
+- § 5(1): § 309 Nr. 8a lit. ff — warranty period 6 months (B2B minimum 12 months)
+- § 6(2): § 309 Nr. 16 lit. a — retention right excluded (§ 273 BGB)
+- § 7(1): § 309 Nr. 10 — party substitution without withdrawal right
+- § 8(1)/(2): § 309 Nr. 14 lit. b — deemed declaration by counterparty
+
+VALID CLAUSES: §§ 1, 2(1)-(2), 3(1), 4, 5(2)-(3), 6(1) [disputed claims ok], 9
+NOTE: § 3(2) also has a confirmation fiction risk under § 309 Nr. 12b
