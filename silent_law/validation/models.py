@@ -15,10 +15,34 @@ from typing import Optional, Any
 from pydantic import BaseModel, Field
 
 
+# ─── Constants ────────────────────────────────────────────────────────────────
+
+# Confidence threshold for extraction layer — UNCALIBRATED (provisional).
+# Proper calibration requires running 50+ clauses with known correct
+# classifications, recording confidence scores, and plotting precision/recall
+# at different thresholds. Use 0.75 for now, document as uncalibrated.
+CONFIDENCE_THRESHOLD = 0.75
+
+# AGB assumption disclaimer — included in every compliance verdict.
+AGB_DISCLAIMER = (
+    "This analysis assumes the clause is part of pre-formulated standard terms "
+    "(AGB) within the meaning of § 305 Abs. 1 BGB. Individually negotiated "
+    "clauses are not subject to § 309 BGB. This tool does not constitute "
+    "legal advice."
+)
+
+
 class ComplianceStatus(str, Enum):
     VALID = "VALID"
     VOID = "VOID"
+    INDICATIVE_VIOLATION = "INDICATIVE_VIOLATION"
     NEEDS_REVIEW = "NEEDS_REVIEW"
+
+
+class Regime(str, Enum):
+    B2C_AGB = "B2C_AGB"
+    B2B = "B2B"
+    INDIVIDUAL = "individual"
 
 
 class ContractType(str, Enum):
@@ -28,6 +52,19 @@ class ContractType(str, Enum):
     MIETVERTRAG = "Mietvertrag"          # Rental contract
     DAUERSCHULDVERHÄLTNIS = "Dauerschuldverhältnis"  # Continuing obligation
     UNKNOWN = "unknown"
+
+
+class ScopeClassification(str, Enum):
+    """Pre-routing scope classification for AGB clauses.
+
+    Determined by the LLM before the § 309 symbolic engine runs.
+    Prevents shoehorning out-of-scope clauses into the nearest § 309 prohibition.
+    """
+    IN_SCOPE_309 = "IN_SCOPE_309"                # Clause falls within § 309 BGB scope
+    OUT_OF_SCOPE_305c = "OUT_OF_SCOPE_305c"      # Surprising clause (§ 305c BGB)
+    OUT_OF_SCOPE_307 = "OUT_OF_SCOPE_307"        # General fairness control (§ 307 BGB)
+    OUT_OF_SCOPE_308 = "OUT_OF_SCOPE_308"        # Grey list (§ 308 BGB)
+    AMBIGUOUS = "AMBIGUOUS"                      # Unclear scope — proceed with lower confidence
 
 
 class ClauseType(str, Enum):
@@ -51,7 +88,15 @@ class ClauseType(str, Enum):
 
 
 class ValidationResult(BaseModel):
-    """Result of a single prohibition check against a single clause."""
+    """Result of a single prohibition check against a single clause.
+
+    Confidence semantics:
+      - 1.0: Deterministic check — threshold-based, no ambiguity
+      - 0.8-0.9: High confidence, minor ambiguity in extraction
+      - 0.5-0.7: Moderate confidence, complex or indirect clause language
+      - Below 0.5: Low confidence, clause may be misclassified
+      - Below CONFIDENCE_THRESHOLD (0.75): → NEEDS_REVIEW
+    """
     status: ComplianceStatus
     prohibition_id: Optional[str] = None
     paragraph: Optional[str] = None
@@ -66,7 +111,12 @@ class ValidationResult(BaseModel):
     substitution_effect_en: Optional[str] = None
     severity: Optional[str] = None  # HIGH, MEDIUM, LOW
     needs_review_reason: Optional[str] = None
-    confidence: Optional[float] = None  # 0.0 - 1.0
+    confidence: float = 1.0  # Default 1.0 for deterministic checks
+    checks_performed: list[str] = Field(
+        default_factory=list,
+        description="List of sub-checks performed (e.g. 'limitation_period_check', 'personal_injury_check'). "
+                    "Populated for auditability — shows the work even for VALID results."
+    )
 
 
 class ClauseCheckResult(BaseModel):
@@ -74,22 +124,32 @@ class ClauseCheckResult(BaseModel):
     clause_text: str
     clause_type: Optional[ClauseType] = None
     clause_index: Optional[int] = None
+    regime: Optional[Regime] = None
     violations: list[ValidationResult] = Field(default_factory=list)
+    indicative_violations: list[ValidationResult] = Field(default_factory=list)
     needs_review: list[ValidationResult] = Field(default_factory=list)
     valid_checks: list[ValidationResult] = Field(default_factory=list)
+    disclaimer: str = AGB_DISCLAIMER
+    knowledge_base_version: str = ""
 
     @property
     def is_void(self) -> bool:
         return len(self.violations) > 0
 
     @property
+    def has_indicative_violations(self) -> bool:
+        return len(self.indicative_violations) > 0
+
+    @property
     def requires_human_review(self) -> bool:
-        return len(self.needs_review) > 0
+        return len(self.needs_review) > 0 or len(self.indicative_violations) > 0
 
     @property
     def overall_status(self) -> ComplianceStatus:
         if self.violations:
             return ComplianceStatus.VOID
+        if self.indicative_violations:
+            return ComplianceStatus.INDICATIVE_VIOLATION
         if self.needs_review:
             return ComplianceStatus.NEEDS_REVIEW
         return ComplianceStatus.VALID
@@ -98,17 +158,21 @@ class ClauseCheckResult(BaseModel):
 class ContractCheckResult(BaseModel):
     """Aggregated results for an entire contract."""
     contract_text_excerpt: Optional[str] = None
+    regime: Optional[Regime] = None
     total_clauses_checked: int = 0
     void_clauses: int = 0
+    indicative_violation_clauses: int = 0
     needs_review_clauses: int = 0
     valid_clauses: int = 0
     clause_results: list[ClauseCheckResult] = Field(default_factory=list)
     summary_de: Optional[str] = None
     summary_en: Optional[str] = None
+    disclaimer: str = AGB_DISCLAIMER
+    knowledge_base_version: str = ""
 
     @property
     def has_violations(self) -> bool:
-        return self.void_clauses > 0
+        return self.void_clauses > 0 or self.indicative_violation_clauses > 0
 
 
 # ─── Input models for clause data extracted by the LLM ──────────────────────
@@ -247,3 +311,29 @@ class RetentionClauseData(BaseModel):
     imposes_advance_performance: bool = False
     advance_performance_without_security: bool = False
     description: Optional[str] = None
+
+
+# ─── Required parameters per clause type ─────────────────────────────────────
+# Maps prohibition IDs to the parameter keys that MUST be extractable for a
+# deterministic check. If any required parameter is missing (None), the
+# validator should return NEEDS_REVIEW rather than silently passing as VALID.
+
+REQUIRED_PARAMETERS: dict[str, list[str]] = {
+    "309_nr_1": ["has_price_increase", "increase_window_months"],
+    "309_nr_2": ["modifies_nachfrist", "nachfrist_weeks"],
+    "309_nr_3": ["excludes_set_off", "only_excludes_disputed"],
+    "309_nr_4": ["dispenses_with_mahnung", "dispenses_with_fristsetzung"],
+    "309_nr_5": ["has_lump_sum", "excludes_proof_of_lower_damage"],
+    "309_nr_6": ["has_penalty", "applies_to_non_acceptance", "applies_to_late_payment"],
+    "309_nr_7": ["excludes_liability", "excludes_personal_injury", "excludes_gross_negligence"],
+    "309_nr_8a": ["contract_type", "is_b2c", "limitation_period_months", "is_used_goods"],
+    "309_nr_8b": ["contract_type", "excludes_defect_claims", "limitation_period_months"],
+    "309_nr_9": ["initial_term_months", "tacit_extension_months", "notice_period_months"],
+    "309_nr_10": ["allows_substitution", "grants_withdrawal_right"],
+    "309_nr_11": ["imposes_agent_liability", "exceeds_statutory_liability"],
+    "309_nr_12": ["shifts_burden_to_counterparty", "for_matters_in_users_sphere"],
+    "309_nr_13": ["requires_form", "requires_stricter_than_schriftform"],
+    "309_nr_14": ["deems_receipt_of_user_declaration", "deems_counterparty_declaration"],
+    "309_nr_15": ["excludes_assignment", "applies_to_monetary_claims"],
+    "309_nr_16": ["excludes_retention_right", "imposes_advance_performance"],
+}

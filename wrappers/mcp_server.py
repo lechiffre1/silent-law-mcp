@@ -36,7 +36,7 @@ from typing import Annotated, Optional
 from mcp.server.fastmcp import FastMCP
 
 from silent_law.validation.models import (
-    ContractType, ClauseType,
+    ContractType, ClauseType, Regime,
     PriceClauseData, NachfristClauseData, SetOffClauseData,
     MahnungClauseData, LumpSumDamagesClauseData, ContractualPenaltyClauseData,
     LiabilityClauseData, WarrantyClauseData, DurationClauseData,
@@ -55,7 +55,8 @@ from silent_law.extraction.prompts import (
     EXTRACT_LIABILITY_CLAUSE_PROMPT, EXTRACT_WARRANTY_CLAUSE_PROMPT,
     EXTRACT_DURATION_CLAUSE_PROMPT, EXTRACT_PRICE_CLAUSE_PROMPT,
     EXTRACT_SET_OFF_CLAUSE_PROMPT, EXTRACT_ASSIGNMENT_CLAUSE_PROMPT,
-    EXTRACT_RETENTION_CLAUSE_PROMPT,
+    EXTRACT_RETENTION_CLAUSE_PROMPT, PRE_ROUTE_CLAUSE_PROMPT,
+    EXTRACT_MULTI_ELEMENT_CLAUSE_PROMPT,
 )
 
 mcp = FastMCP(
@@ -79,6 +80,20 @@ mcp = FastMCP(
 )
 
 
+def _parse_regime(regime_str: Optional[str]) -> Regime:
+    """Parse regime string to Regime enum, defaulting to B2C_AGB."""
+    if not regime_str:
+        return Regime.B2C_AGB
+    try:
+        return Regime(regime_str)
+    except ValueError:
+        # Try case-insensitive match
+        for r in Regime:
+            if r.value.lower() == regime_str.strip().lower():
+                return r
+        return Regime.B2C_AGB
+
+
 # ─── Tool 1: check_clause ─────────────────────────────────────────────────────
 
 @mcp.tool()
@@ -89,7 +104,14 @@ def check_clause(
         "Example: {\"309_nr_8a\": {\"contract_type\": \"Kaufvertrag\", \"is_b2c\": true, "
         "\"limitation_period_months\": 6}} — "
         "Use the extraction prompt templates from the extraction module to produce this. "
-        "Supported keys: 309_nr_1 through 309_nr_16"
+        "Supported keys: 309_nr_1 through 309_nr_16. "
+        "For multi-violation clauses, include multiple keys and optionally a "
+        "\"review_notes\" key with an array of {\"note\": \"...\", \"statutory_pointer\": \"§ 307 BGB\", \"confidence\": 0.5} "
+        "for elements outside § 309 scope. "
+        "For pre-routing, include a \"scope_classification\" key with "
+        "{\"scope\": \"IN_SCOPE_309|OUT_OF_SCOPE_305c|OUT_OF_SCOPE_307|OUT_OF_SCOPE_308|AMBIGUOUS\", "
+        "\"confidence\": 0.8, \"reasoning\": \"...\", \"statutory_pointers\": [\"§ 305c BGB\"]}. "
+        "OUT_OF_SCOPE_* clauses skip § 309 validation and return NEEDS_REVIEW with correct statutory pointers."
     )],
     clause_type: Annotated[Optional[str], "Clause type hint (e.g. 'warranty', 'liability', 'duration')"] = None,
 ) -> str:
@@ -129,7 +151,10 @@ def check_clause(
     output = {
         "clause_text_excerpt": clause_text[:200] + "..." if len(clause_text) > 200 else clause_text,
         "overall_status": result.overall_status.value,
+        "knowledge_base_version": result.knowledge_base_version,
+        "disclaimer": result.disclaimer,
         "violations": [],
+        "indicative_violations": [],
         "needs_review": [],
         "valid_checks": [],
     }
@@ -139,10 +164,12 @@ def check_clause(
             "paragraph": v.paragraph,
             "sub_provision": v.sub_provision_id,
             "severity": v.severity,
+            "confidence": v.confidence,
             "reason_de": v.reason_de,
             "reason_en": v.reason_en,
             "extracted_value": v.extracted_value,
             "threshold_applied": v.threshold_applied,
+            "checks_performed": v.checks_performed,
             "substitution": {
                 "statute": v.substitution_rule,
                 "effect_de": v.substitution_effect_de,
@@ -150,15 +177,34 @@ def check_clause(
             },
         })
 
+    for iv in result.indicative_violations:
+        output["indicative_violations"].append({
+            "paragraph": iv.paragraph,
+            "sub_provision": iv.sub_provision_id,
+            "severity": iv.severity,
+            "confidence": iv.confidence,
+            "reason_de": iv.reason_de,
+            "reason_en": iv.reason_en,
+            "extracted_value": iv.extracted_value,
+            "threshold_applied": iv.threshold_applied,
+            "checks_performed": iv.checks_performed,
+            "b2b_note": iv.needs_review_reason,
+        })
+
     for r in result.needs_review:
         output["needs_review"].append({
             "paragraph": r.paragraph,
             "reason": r.needs_review_reason,
             "confidence": r.confidence,
+            "checks_performed": r.checks_performed,
         })
 
     for c in result.valid_checks:
-        output["valid_checks"].append({"paragraph": c.paragraph})
+        output["valid_checks"].append({
+            "paragraph": c.paragraph,
+            "prohibition_id": c.prohibition_id,
+            "checks_performed": c.checks_performed,
+        })
 
     return json.dumps(output, ensure_ascii=False, indent=2)
 
@@ -172,6 +218,7 @@ def check_contract(
         "JSON array of pre-extracted clauses with their data. Each element should be: "
         "{\"clause_index\": 1, \"clause_text\": \"...\", \"clause_type\": \"warranty\", "
         "\"extracted_data\": {\"309_nr_8a\": {...}}}. "
+        "For multi-violation clauses, include a \"review_notes\" key in extracted_data. "
         "If you provide this, the tool skips LLM extraction and runs validators directly. "
         "If empty string or '[]', returns extraction prompts for the LLM to use."
     )] = "[]",

@@ -8,6 +8,7 @@
   "prohibitions": [
     {
       "id": "309_nr_1",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 1 BGB",
       "number": 1,
       "title_de": "Kurzfristige Preiserhöhungen",
@@ -36,6 +37,7 @@
     },
     {
       "id": "309_nr_2",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 2 BGB",
       "number": 2,
       "title_de": "Nachfrist",
@@ -65,6 +67,7 @@
     },
     {
       "id": "309_nr_3",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 3 BGB",
       "number": 3,
       "title_de": "Aufrechnungsverbot",
@@ -87,6 +90,7 @@
     },
     {
       "id": "309_nr_4",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 4 BGB",
       "number": 4,
       "title_de": "Mahnung, Fristsetzung",
@@ -108,6 +112,7 @@
     },
     {
       "id": "309_nr_5",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 5 BGB",
       "number": 5,
       "title_de": "Pauschalisierung von Schadensersatzansprüchen",
@@ -137,6 +142,7 @@
     },
     {
       "id": "309_nr_6",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 6 BGB",
       "number": 6,
       "title_de": "Vertragsstrafe",
@@ -158,6 +164,7 @@
     },
     {
       "id": "309_nr_7",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 7 BGB",
       "number": 7,
       "title_de": "Haftungsausschluss bei Verletzung von Leben, Körper, Gesundheit und bei grobem Verschulden",
@@ -188,6 +195,7 @@
     },
     {
       "id": "309_nr_8a",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 8a BGB",
       "number": "8a",
       "title_de": "Mängelrechte bei Kaufverträgen",
@@ -261,6 +269,7 @@
     },
     {
       "id": "309_nr_8b",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 8b BGB",
       "number": "8b",
       "title_de": "Mängelrechte bei Werkverträgen",
@@ -322,6 +331,7 @@
     },
     {
       "id": "309_nr_9",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 9 BGB",
       "number": 9,
       "title_de": "Laufzeit bei Dauerschuldverhältnissen",
@@ -378,6 +388,7 @@
     },
     {
       "id": "309_nr_10",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 10 BGB",
       "number": 10,
       "title_de": "Wechsel des Vertragspartners",
@@ -399,6 +410,7 @@
     },
     {
       "id": "309_nr_11",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 11 BGB",
       "number": 11,
       "title_de": "Haftung des Abschlussvertreters",
@@ -420,6 +432,7 @@
     },
     {
       "id": "309_nr_12",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 12 BGB",
       "number": 12,
       "title_de": "Beweislast",
@@ -449,6 +462,7 @@
     },
     {
       "id": "309_nr_13",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 13 BGB",
       "number": 13,
       "title_de": "Form von Anzeigen und Erklärungen",
@@ -471,6 +485,7 @@
     },
     {
       "id": "309_nr_14",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 14 BGB",
       "number": 14,
       "title_de": "Kein Zugang unter Fiktion",
@@ -500,6 +515,7 @@
     },
     {
       "id": "309_nr_15",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 15 BGB",
       "number": 15,
       "title_de": "Abtretungsausschluss",
@@ -521,6 +537,7 @@
     },
     {
       "id": "309_nr_16",
+      "version": "1.0.0",
       "paragraph": "§ 309 Nr. 16 BGB",
       "number": 16,
       "title_de": "Einschränkung der Zurückbehaltung",

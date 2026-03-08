@@ -176,3 +176,109 @@ Extract each substantive clause as a separate entry. Focus on clauses that could
 - Deemed receipt fictions → 309 Nr. 14
 - Assignment exclusions → 309 Nr. 15
 - Retention right restrictions → 309 Nr. 16"""
+
+PRE_ROUTE_CLAUSE_PROMPT = """You are a German AGB (Allgemeine Geschäftsbedingungen) scope classifier. Your task is to determine whether a given clause falls within the scope of § 309 BGB (Klauselverbote ohne Wertungsmöglichkeit) BEFORE any compliance check runs.
+
+This is a pre-routing step. You do NOT check compliance — you classify scope.
+
+Clause: {clause_text}
+
+Context (if available): {context}
+
+Classify this clause into ONE of the following categories:
+
+1. IN_SCOPE_309 — The clause addresses a topic covered by one or more of the 16 § 309 BGB prohibitions:
+   - Price increases (Nr. 1), Nachfrist (Nr. 2), set-off (Nr. 3), Mahnung/Fristsetzung (Nr. 4)
+   - Lump-sum damages (Nr. 5), contractual penalties (Nr. 6), liability exclusions (Nr. 7)
+   - Warranty/defect rights (Nr. 8a/8b), contract duration (Nr. 9)
+   - Party substitution (Nr. 10), agent liability (Nr. 11), burden of proof (Nr. 12)
+   - Notice form (Nr. 13), deemed receipt (Nr. 14), assignment (Nr. 15), retention rights (Nr. 16)
+
+2. OUT_OF_SCOPE_305c — The clause is a "surprising clause" (überraschende Klausel):
+   - It deals with subject matter the counterparty would not reasonably expect in this type of contract
+   - It triggers automatic obligations without clear connection to the main contract purpose
+   - Examples: hidden fees for unrelated services, automatic secondary contracts, unexpected cost triggers
+
+3. OUT_OF_SCOPE_307 — The clause raises issues under § 307 BGB (general unfairness / Treu und Glauben):
+   - It is potentially unfair but does NOT match any specific § 309 prohibition
+   - It lacks transparency (Transparenzgebot, § 307 Abs. 1 S. 2 BGB)
+   - It unreasonably disadvantages the counterparty in ways not covered by § 309
+   - Examples: vague "reasonableness" standards controlled by one party, ambiguous scope definitions
+
+4. OUT_OF_SCOPE_308 — The clause falls under § 308 BGB grey list (Klauselverbote mit Wertungsmöglichkeit):
+   - Approval/rejection deadlines (Nr. 1), Nachfrist (Nr. 2), withdrawal reservation (Nr. 3)
+   - Modification reservation (Nr. 4), deemed declarations (Nr. 5), access fictions (Nr. 6)
+   - Winding-up of contracts (Nr. 7), telephone form requirements (Nr. 8)
+
+5. AMBIGUOUS — The clause touches § 309 territory but may also raise issues under § 305c / § 307 / § 308. Proceed to § 309 symbolic engine but with lowered confidence.
+
+Return this JSON structure:
+{{
+  "scope": "<IN_SCOPE_309 | OUT_OF_SCOPE_305c | OUT_OF_SCOPE_307 | OUT_OF_SCOPE_308 | AMBIGUOUS>",
+  "confidence": <0.0-1.0>,
+  "reasoning": "<brief explanation of why this classification>",
+  "statutory_pointers": ["<list of relevant BGB provisions, e.g. '§ 305c BGB', '§ 307 Abs. 1 S. 2 BGB'>"],
+  "closest_309_prohibition": "<if AMBIGUOUS, which § 309 Nr. X is closest? null if clearly out of scope>"
+}}
+
+IMPORTANT RULES:
+- If a clause CLEARLY matches a § 309 prohibition topic (warranty periods, liability exclusions, contract duration), classify as IN_SCOPE_309 even if it also has § 307 dimensions
+- Only classify as OUT_OF_SCOPE if the clause does NOT fit any § 309 prohibition topic
+- A clause that triggers hidden fees or automatic secondary contracts with no clear connection to the main contractual subject matter is likely § 305c, not § 309
+- When in doubt between IN_SCOPE_309 and AMBIGUOUS, prefer AMBIGUOUS — it still runs the § 309 engine but with appropriate caveats
+- A clause can be surprising (§ 305c) AND unfair (§ 307) simultaneously — use the most specific classification"""
+
+EXTRACT_MULTI_ELEMENT_CLAUSE_PROMPT = """A single AGB clause may contain MULTIPLE distinct legal elements that need separate compliance analysis. Your task is to decompose this clause into individual compliance elements.
+
+Clause: {clause_text}
+
+Context: {context}
+
+For EACH distinct legal element in the clause, determine:
+1. Does it map to a specific § 309 BGB prohibition? If yes, extract the structured data for that prohibition.
+2. Does it raise issues under other BGB provisions (§ 305c, § 307, § 308) that are outside § 309 scope? If yes, add a review note.
+
+Return this JSON structure:
+{{
+  "elements_found": <number of distinct compliance elements>,
+  "extracted_data": {{
+    "<prohibition_id>": {{<structured data matching the appropriate extraction schema>}},
+    ...
+  }},
+  "review_notes": [
+    {{
+      "note": "<description of the issue and why it needs manual review>",
+      "statutory_pointer": "<e.g. '§ 307 BGB', '§ 305c BGB'>",
+      "confidence": <0.0-1.0>,
+      "element_description": "<brief description of the clause element this note applies to>"
+    }}
+  ]
+}}
+
+IMPORTANT RULES:
+- A single clause paragraph CAN produce multiple prohibition keys (e.g. "309_nr_8a" AND "309_nr_7")
+- If an element contains a carve-out for intent/gross negligence (Vorsatz/grobe Fahrlässigkeit), do NOT set excludes_gross_negligence or excludes_intent to true — the carve-out means those are NOT excluded
+- Limitation of liability for ordinary negligence consequential damages (with carve-outs for intent/gross negligence) is NOT a § 309 Nr. 7 violation — route it to review_notes with § 307 BGB pointer
+- The phrase "soweit gesetzlich zulässig" (to the extent permitted by law) does NOT save a clause from § 309 violation — the void part falls away regardless
+- Friendly framing ("Kundenservice-Versprechen", "Schutzpaket") does NOT change the legal analysis — extract the actual parameters
+
+Example for a warranty + consequential damages clause:
+{{
+  "elements_found": 2,
+  "extracted_data": {{
+    "309_nr_8a": {{
+      "contract_type": "Kaufvertrag",
+      "is_b2c": true,
+      "is_used_goods": false,
+      "limitation_period_months": 6
+    }}
+  }},
+  "review_notes": [
+    {{
+      "note": "Consequential damages capped at purchase price with carve-outs for intent and gross negligence. This is NOT a clear § 309 violation (§ 309 Nr. 7a/7b not triggered due to carve-outs). Requires § 307 BGB balancing test: is the cap proportionate? Does it deprive the buyer of meaningful recourse?",
+      "statutory_pointer": "§ 307 BGB",
+      "confidence": 0.7,
+      "element_description": "Consequential damages liability cap"
+    }}
+  ]
+}}"""
