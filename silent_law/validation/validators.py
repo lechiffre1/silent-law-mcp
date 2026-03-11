@@ -26,7 +26,7 @@ from .models import (
     LiabilityClauseData, WarrantyClauseData, DurationClauseData,
     PartySubstitutionClauseData, AgentLiabilityClauseData, ProofBurdenClauseData,
     NoticeFormClauseData, DeemedReceiptClauseData, AssignmentClauseData,
-    RetentionClauseData, ContractType,
+    RetentionClauseData, ContractType, GoodsCondition,
 )
 
 # Load substitution rules once at module level
@@ -70,6 +70,7 @@ def check_309_nr_1(data: PriceClauseData, clause_text: str = "") -> ValidationRe
             prohibition_id=pid,
             paragraph="§ 309 Nr. 1 BGB",
             clause_text=clause_text,
+            checks_performed=["price_increase_check: no price increase clause detected"],
         )
 
     if data.increase_window_months is None:
@@ -80,6 +81,7 @@ def check_309_nr_1(data: PriceClauseData, clause_text: str = "") -> ValidationRe
             clause_text=clause_text,
             needs_review_reason="Clause contains price increase language but the effective date/window could not be extracted. Manual review required.",
             confidence=0.4,
+            checks_performed=["price_increase_check: increase detected but window not extractable"],
         )
 
     statute, eff_de, eff_en = _get_substitution(pid)
@@ -105,6 +107,7 @@ def check_309_nr_1(data: PriceClauseData, clause_text: str = "") -> ValidationRe
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=[f"price_increase_check: {data.increase_window_months:.1f} months < 4 month minimum"],
         )
 
     return ValidationResult(
@@ -112,6 +115,7 @@ def check_309_nr_1(data: PriceClauseData, clause_text: str = "") -> ValidationRe
         prohibition_id=pid,
         paragraph="§ 309 Nr. 1 BGB",
         clause_text=clause_text,
+        checks_performed=[f"price_increase_check: {data.increase_window_months:.1f} months >= 4 month minimum"],
     )
 
 
@@ -124,7 +128,8 @@ def check_309_nr_2(data: NachfristClauseData, clause_text: str = "") -> Validati
 
     if not data.modifies_nachfrist:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 2 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 2 BGB", clause_text=clause_text,
+                                checks_performed=["nachfrist_check: clause does not modify Nachfrist rules"])
 
     # Needs evaluative judgment if no concrete period
     if data.nachfrist_weeks is None:
@@ -135,6 +140,7 @@ def check_309_nr_2(data: NachfristClauseData, clause_text: str = "") -> Validati
             clause_text=clause_text,
             needs_review_reason="Clause modifies Nachfrist rules but specific period could not be extracted. Evaluate reasonableness.",
             confidence=0.5,
+            checks_performed=["nachfrist_check: Nachfrist modified but period not extractable"],
         )
 
     statute, eff_de, eff_en = _get_substitution(pid)
@@ -155,6 +161,7 @@ def check_309_nr_2(data: NachfristClauseData, clause_text: str = "") -> Validati
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="MEDIUM",
+            checks_performed=[f"nachfrist_check: {data.nachfrist_weeks:.0f} weeks > 8 week threshold"],
         )
     elif data.nachfrist_weeks > 4:
         return ValidationResult(
@@ -164,10 +171,12 @@ def check_309_nr_2(data: NachfristClauseData, clause_text: str = "") -> Validati
             clause_text=clause_text,
             needs_review_reason=f"Nachfrist of {data.nachfrist_weeks:.0f} weeks may be unreasonably long depending on context. Evaluate against transaction type.",
             confidence=0.6,
+            checks_performed=[f"nachfrist_check: {data.nachfrist_weeks:.0f} weeks in borderline range (4-8 weeks)"],
         )
 
     return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                            paragraph="§ 309 Nr. 2 BGB", clause_text=clause_text)
+                            paragraph="§ 309 Nr. 2 BGB", clause_text=clause_text,
+                            checks_performed=[f"nachfrist_check: {data.nachfrist_weeks:.0f} weeks <= 4 weeks (reasonable)"])
 
 
 # ─── § 309 Nr. 3 — Aufrechnungsverbot ───────────────────────────────────────
@@ -179,12 +188,14 @@ def check_309_nr_3(data: SetOffClauseData, clause_text: str = "") -> ValidationR
 
     if not data.excludes_set_off:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 3 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 3 BGB", clause_text=clause_text,
+                                checks_performed=["set_off_check: no set-off exclusion detected"])
 
     # Excluding set-off ONLY for disputed/not-legally-established claims is permissible
     if data.only_excludes_disputed:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 3 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 3 BGB", clause_text=clause_text,
+                                checks_performed=["set_off_check: set-off exclusion limited to disputed/not legally established claims (permissible under § 309 Nr. 3)"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -207,6 +218,7 @@ def check_309_nr_3(data: SetOffClauseData, clause_text: str = "") -> ValidationR
         substitution_effect_de=eff_de,
         substitution_effect_en=eff_en,
         severity="MEDIUM",
+        checks_performed=["set_off_check: broad set-off exclusion includes undisputed claims"],
     )
 
 
@@ -219,7 +231,8 @@ def check_309_nr_4(data: MahnungClauseData, clause_text: str = "") -> Validation
 
     if not data.dispenses_with_mahnung and not data.dispenses_with_fristsetzung:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 4 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 4 BGB", clause_text=clause_text,
+                                checks_performed=["mahnung_fristsetzung_check: no waiver of Mahnung or Fristsetzung detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
     dispensed = []
@@ -243,6 +256,7 @@ def check_309_nr_4(data: MahnungClauseData, clause_text: str = "") -> Validation
         substitution_effect_de=eff_de,
         substitution_effect_en=eff_en,
         severity="MEDIUM",
+        checks_performed=[f"mahnung_fristsetzung_check: clause dispenses with {dispensed_str}"],
     )
 
 
@@ -255,7 +269,8 @@ def check_309_nr_5(data: LumpSumDamagesClauseData, clause_text: str = "") -> Val
 
     if not data.has_lump_sum:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 5 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 5 BGB", clause_text=clause_text,
+                                checks_performed=["lump_sum_check: no lump-sum damage clause detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -274,6 +289,7 @@ def check_309_nr_5(data: LumpSumDamagesClauseData, clause_text: str = "") -> Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["lump_sum_check: excludes proof of lower/no damage (§ 309 Nr. 5 lit. b)"],
         )
 
     # 5a: lump sum > 10% of contract value is strongly indicative of exceeding typical damage
@@ -298,6 +314,7 @@ def check_309_nr_5(data: LumpSumDamagesClauseData, clause_text: str = "") -> Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=[f"lump_sum_check: {data.lump_sum_percentage:.1f}% exceeds 10% typical damage threshold"],
         )
 
     # If lump sum exists but percentage unknown, flag for review
@@ -309,10 +326,12 @@ def check_309_nr_5(data: LumpSumDamagesClauseData, clause_text: str = "") -> Val
             clause_text=clause_text,
             needs_review_reason="Lump-sum damage clause found but amount/percentage could not be extracted. Verify against typical damage for this contract type.",
             confidence=0.5,
+            checks_performed=["lump_sum_check: lump sum detected but amount not extractable"],
         )
 
     return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                            paragraph="§ 309 Nr. 5 BGB", clause_text=clause_text)
+                            paragraph="§ 309 Nr. 5 BGB", clause_text=clause_text,
+                            checks_performed=["lump_sum_check: lump sum within typical damage range"])
 
 
 # ─── § 309 Nr. 6 — Vertragsstrafe ───────────────────────────────────────────
@@ -324,7 +343,8 @@ def check_309_nr_6(data: ContractualPenaltyClauseData, clause_text: str = "") ->
 
     if not data.has_penalty:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 6 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 6 BGB", clause_text=clause_text,
+                                checks_performed=["penalty_check: no contractual penalty clause detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -349,12 +369,14 @@ def check_309_nr_6(data: ContractualPenaltyClauseData, clause_text: str = "") ->
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=[f"penalty_check: penalty applies to {', '.join(trigger)}"],
         )
 
     return ValidationResult(status=ComplianceStatus.NEEDS_REVIEW, prohibition_id=pid,
                             paragraph="§ 309 Nr. 6 BGB", clause_text=clause_text,
                             needs_review_reason="Contractual penalty clause found but trigger could not be determined. Verify trigger.",
-                            confidence=0.5)
+                            confidence=0.5,
+                            checks_performed=["penalty_check: penalty detected but trigger not determinable"])
 
 
 # ─── § 309 Nr. 7 — Haftungsausschluss ───────────────────────────────────────
@@ -367,7 +389,8 @@ def check_309_nr_7(data: LiabilityClauseData, clause_text: str = "") -> list[Val
 
     if not data.excludes_liability and not data.limits_liability:
         return [ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                 paragraph="§ 309 Nr. 7 BGB", clause_text=clause_text)]
+                                 paragraph="§ 309 Nr. 7 BGB", clause_text=clause_text,
+                                 checks_performed=["liability_check: no liability exclusion or limitation detected"])]
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -391,6 +414,7 @@ def check_309_nr_7(data: LiabilityClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["liability_check: excludes liability for personal injury (Leben/Körper/Gesundheit)"],
         ))
 
     # 7b: Gross negligence / intent
@@ -415,6 +439,7 @@ def check_309_nr_7(data: LiabilityClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=[f"liability_check: excludes liability for {', '.join(fault)}"],
         ))
 
     # Broad liability exclusion without specifics — needs review
@@ -429,11 +454,13 @@ def check_309_nr_7(data: LiabilityClauseData, clause_text: str = "") -> list[Val
                 "personal injury (7a) or gross negligence/intent (7b). Manual review required."
             ),
             confidence=0.4,
+            checks_performed=["liability_check: liability exclusion detected but scope (personal injury/gross negligence) unclear"],
         ))
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 7 BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 7 BGB", clause_text=clause_text,
+        checks_performed=["liability_check: liability clause checked, no § 309 Nr. 7 violation"])]
 
 
 # ─── § 309 Nr. 8a — Mängelrechte bei Kaufverträgen ──────────────────────────
@@ -446,7 +473,8 @@ def check_309_nr_8a(data: WarrantyClauseData, clause_text: str = "") -> list[Val
 
     if data.contract_type not in (ContractType.KAUFVERTRAG, ContractType.UNKNOWN):
         return [ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                 paragraph="§ 309 Nr. 8a BGB", clause_text=clause_text)]
+                                 paragraph="§ 309 Nr. 8a BGB", clause_text=clause_text,
+                                 checks_performed=["warranty_sales_check: not a Kaufvertrag, § 309 Nr. 8a not applicable"])]
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -464,6 +492,7 @@ def check_309_nr_8a(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["warranty_sales_check: broad exclusion of defect claims (lit. aa)"],
         ))
 
     # 8a-bb: Limiting to third-party warranty only
@@ -480,6 +509,7 @@ def check_309_nr_8a(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["warranty_sales_check: defect rights restricted to third-party warranty (lit. bb)"],
         ))
 
     # 8a-ee: Exclusion of buyer's right to Rücktritt or Minderung
@@ -509,47 +539,71 @@ def check_309_nr_8a(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=[f"warranty_sales_check: excludes {', '.join(excluded_rights)} (lit. ee)"],
         ))
 
     # 8a-ff: Limitation period — THE KEY THRESHOLD CHECK
     if data.limitation_period_months is not None:
-        if data.is_b2c:
-            minimum = 12.0 if data.is_used_goods else 24.0
-            goods_type = "gebrauchte Waren (used goods)" if data.is_used_goods else "Neuwaren (new goods)"
-            statutory_ref = "§ 438 Abs. 1 Nr. 3 BGB"
-        else:
-            # B2B: reducible to 1 year — NOTE: this threshold derives from case law
-            # under § 307 BGB (Indizwirkung), not directly from § 309.
-            minimum = 12.0
-            goods_type = "Waren (goods)"
-            statutory_ref = "§ 438 Abs. 1 Nr. 3 BGB (B2B, via Indizwirkung § 307 BGB)"
+        # Resolve goods condition: prefer goods_condition enum, fall back to is_used_goods bool
+        effective_condition = data.goods_condition
+        if effective_condition == GoodsCondition.NEW and data.is_used_goods:
+            effective_condition = GoodsCondition.USED
 
-        if data.limitation_period_months < minimum:
+        if effective_condition == GoodsCondition.UNKNOWN:
             results.append(ValidationResult(
-                status=ComplianceStatus.VOID,
+                status=ComplianceStatus.NEEDS_REVIEW,
                 prohibition_id=pid,
                 paragraph="§ 309 Nr. 8a BGB",
                 sub_provision_id="309_nr_8a_ff",
                 clause_text=clause_text,
-                reason_de=(
-                    f"Die vereinbarte Verjährungsfrist von {data.limitation_period_months:.0f} Monat(en) für "
-                    f"Mängelansprüche bei {goods_type} unterschreitet das gesetzliche Minimum von "
-                    f"{minimum:.0f} Monaten ({statutory_ref}) — § 309 Nr. 8a lit. ff BGB."
+                needs_review_reason=(
+                    f"Limitation period is {data.limitation_period_months:.0f} month(s), but goods "
+                    f"condition (new/used) could not be determined. Statutory minimum depends on "
+                    f"goods condition: 24 months for new goods, 12 months for used goods (B2C). "
+                    f"Manual review required."
                 ),
-                reason_en=(
-                    f"The agreed limitation period of {data.limitation_period_months:.0f} month(s) for "
-                    f"defect claims on {goods_type} is below the statutory minimum of "
-                    f"{minimum:.0f} months ({statutory_ref}) — § 309 Nr. 8a lit. ff BGB."
-                ),
-                extracted_value={"limitation_period_months": data.limitation_period_months,
-                                 "is_used_goods": data.is_used_goods, "is_b2c": data.is_b2c,
-                                 "b2b_indizwirkung": not data.is_b2c},
-                threshold_applied={"minimum_months": minimum, "statutory_reference": statutory_ref},
-                substitution_rule=statute,
-                substitution_effect_de=f"Es gilt die gesetzliche Verjährungsfrist von {minimum:.0f} Monaten ({statutory_ref}).",
-                substitution_effect_en=f"The statutory limitation period of {minimum:.0f} months applies ({statutory_ref}).",
-                severity="HIGH",
+                confidence=0.5,
+                checks_performed=["warranty_sales_check: limitation period extracted but goods_condition unknown"],
             ))
+        else:
+            if data.is_b2c:
+                is_used = (effective_condition == GoodsCondition.USED)
+                minimum = 12.0 if is_used else 24.0
+                goods_type = "gebrauchte Waren (used goods)" if is_used else "Neuwaren (new goods)"
+                statutory_ref = "§ 438 Abs. 1 Nr. 3 BGB"
+            else:
+                minimum = 12.0
+                goods_type = "Waren (goods)"
+                statutory_ref = "§ 438 Abs. 1 Nr. 3 BGB (B2B, via Indizwirkung § 307 BGB)"
+
+            if data.limitation_period_months < minimum:
+                results.append(ValidationResult(
+                    status=ComplianceStatus.VOID,
+                    prohibition_id=pid,
+                    paragraph="§ 309 Nr. 8a BGB",
+                    sub_provision_id="309_nr_8a_ff",
+                    clause_text=clause_text,
+                    reason_de=(
+                        f"Die vereinbarte Verjährungsfrist von {data.limitation_period_months:.0f} Monat(en) für "
+                        f"Mängelansprüche bei {goods_type} unterschreitet das gesetzliche Minimum von "
+                        f"{minimum:.0f} Monaten ({statutory_ref}) — § 309 Nr. 8a lit. ff BGB."
+                    ),
+                    reason_en=(
+                        f"The agreed limitation period of {data.limitation_period_months:.0f} month(s) for "
+                        f"defect claims on {goods_type} is below the statutory minimum of "
+                        f"{minimum:.0f} months ({statutory_ref}) — § 309 Nr. 8a lit. ff BGB."
+                    ),
+                    extracted_value={"limitation_period_months": data.limitation_period_months,
+                                     "goods_condition": effective_condition.value,
+                                     "is_b2c": data.is_b2c,
+                                     "b2b_indizwirkung": not data.is_b2c},
+                    threshold_applied={"minimum_months": minimum, "statutory_reference": statutory_ref},
+                    substitution_rule=statute,
+                    substitution_effect_de=f"Es gilt die gesetzliche Verjährungsfrist von {minimum:.0f} Monaten ({statutory_ref}).",
+                    substitution_effect_en=f"The statutory limitation period of {minimum:.0f} months applies ({statutory_ref}).",
+                    severity="HIGH",
+                    checks_performed=[f"warranty_sales_check: {data.limitation_period_months:.0f} months < {minimum:.0f} month minimum for {goods_type} (lit. ff)"],
+                ))
 
     # 8a-dd: Nacherfüllung conditioned on payment
     if data.nacherfuellung_conditioned_on_payment:
@@ -565,11 +619,13 @@ def check_309_nr_8a(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="MEDIUM",
+            checks_performed=["warranty_sales_check: Nacherfüllung conditioned on payment (lit. dd)"],
         ))
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 8a BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 8a BGB", clause_text=clause_text,
+        checks_performed=["warranty_sales_check: all sub-checks passed (aa, bb, ee, ff, dd)"])]
 
 
 # ─── § 309 Nr. 8b — Mängelrechte bei Werkverträgen ──────────────────────────
@@ -582,7 +638,8 @@ def check_309_nr_8b(data: WarrantyClauseData, clause_text: str = "") -> list[Val
 
     if data.contract_type not in (ContractType.WERKVERTRAG, ContractType.UNKNOWN):
         return [ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                 paragraph="§ 309 Nr. 8b BGB", clause_text=clause_text)]
+                                 paragraph="§ 309 Nr. 8b BGB", clause_text=clause_text,
+                                 checks_performed=["warranty_works_check: not a Werkvertrag, § 309 Nr. 8b not applicable"])]
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -599,6 +656,7 @@ def check_309_nr_8b(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["warranty_works_check: broad exclusion of defect claims (lit. aa)"],
         ))
 
     if data.minderung_excluded and data.ruecktritt_excluded:
@@ -614,6 +672,7 @@ def check_309_nr_8b(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="HIGH",
+            checks_performed=["warranty_works_check: defect rights limited to Nacherfüllung, excluding Minderung and Rücktritt (lit. bb)"],
         ))
 
     if data.nacherfuellung_costs_excluded:
@@ -629,6 +688,7 @@ def check_309_nr_8b(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de=eff_de,
             substitution_effect_en=eff_en,
             severity="MEDIUM",
+            checks_performed=["warranty_works_check: excludes Nacherfüllung cost obligation (lit. cc)"],
         ))
 
     # Limitation period for works contract
@@ -655,11 +715,13 @@ def check_309_nr_8b(data: WarrantyClauseData, clause_text: str = "") -> list[Val
             substitution_effect_de="Es gilt die gesetzliche Verjährungsfrist nach § 634a BGB.",
             substitution_effect_en="The statutory limitation period under § 634a BGB applies.",
             severity="HIGH",
+            checks_performed=[f"warranty_works_check: {data.limitation_period_months:.0f} months < 12 month minimum for Werkvertrag (lit. ee)"],
         ))
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 8b BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 8b BGB", clause_text=clause_text,
+        checks_performed=["warranty_works_check: all sub-checks passed (aa, bb, cc, ee)"])]
 
 
 # ─── § 309 Nr. 9 — Laufzeit bei Dauerschuldverhältnissen ────────────────────
@@ -688,6 +750,7 @@ def check_309_nr_9(data: DurationClauseData, clause_text: str = "") -> list[Vali
             substitution_effect_de="Die Laufzeit wird auf 24 Monate begrenzt.",
             substitution_effect_en="The term is capped at 24 months.",
             severity="HIGH",
+            checks_performed=[f"duration_check_9a: initial term {data.initial_term_months:.0f} months > 24 month max"],
         ))
 
     # 9b: Tacit extension > 12 months
@@ -728,7 +791,8 @@ def check_309_nr_9(data: DurationClauseData, clause_text: str = "") -> list[Vali
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 9 BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 9 BGB", clause_text=clause_text,
+        checks_performed=["duration_check: all sub-checks passed (9a initial term, 9b extension, 9c notice period)"])]
 
 
 # ─── § 309 Nr. 10 — Wechsel des Vertragspartners ────────────────────────────
@@ -740,11 +804,13 @@ def check_309_nr_10(data: PartySubstitutionClauseData, clause_text: str = "") ->
 
     if not data.allows_substitution:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 10 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 10 BGB", clause_text=clause_text,
+                                checks_performed=["party_substitution_check: no party substitution clause detected"])
 
     if data.grants_withdrawal_right:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 10 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 10 BGB", clause_text=clause_text,
+                                checks_performed=["party_substitution_check: substitution allowed but withdrawal right granted (permissible)"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -773,7 +839,8 @@ def check_309_nr_11(data: AgentLiabilityClauseData, clause_text: str = "") -> Va
 
     if not data.imposes_agent_liability or not data.exceeds_statutory_liability:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 11 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 11 BGB", clause_text=clause_text,
+                                checks_performed=["agent_liability_check: no excessive agent liability detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -839,10 +906,12 @@ def check_309_nr_12(data: ProofBurdenClauseData, clause_text: str = "") -> Valid
             clause_text=clause_text,
             needs_review_reason="Proof burden shift detected but it is unclear whether it concerns matters in the user's sphere of responsibility. Evaluate context.",
             confidence=0.5,
+            checks_performed=["proof_burden_check: shift detected but sphere unclear"],
         )
 
     return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                            paragraph="§ 309 Nr. 12 BGB", clause_text=clause_text)
+                            paragraph="§ 309 Nr. 12 BGB", clause_text=clause_text,
+                            checks_performed=["proof_burden_check: no impermissible burden shift or confirmation fiction detected"])
 
 
 # ─── § 309 Nr. 13 — Form von Anzeigen und Erklärungen ───────────────────────
@@ -854,7 +923,8 @@ def check_309_nr_13(data: NoticeFormClauseData, clause_text: str = "") -> Valida
 
     if not data.requires_form:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 13 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 13 BGB", clause_text=clause_text,
+                                checks_performed=["notice_form_check: no form requirement detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -884,7 +954,8 @@ def check_309_nr_13(data: NoticeFormClauseData, clause_text: str = "") -> Valida
         )
 
     return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                            paragraph="§ 309 Nr. 13 BGB", clause_text=clause_text)
+                            paragraph="§ 309 Nr. 13 BGB", clause_text=clause_text,
+                            checks_performed=["notice_form_check: form required but not stricter than Schriftform (permissible)"])
 
 
 # ─── § 309 Nr. 14 — Kein Zugang unter Fiktion ───────────────────────────────
@@ -929,7 +1000,8 @@ def check_309_nr_14(data: DeemedReceiptClauseData, clause_text: str = "") -> lis
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 14 BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 14 BGB", clause_text=clause_text,
+        checks_performed=["deemed_receipt_check: no deemed receipt fictions detected (14a user declarations, 14b counterparty declarations)"])]
 
 
 # ─── § 309 Nr. 15 — Abtretungsausschluss ────────────────────────────────────
@@ -941,7 +1013,8 @@ def check_309_nr_15(data: AssignmentClauseData, clause_text: str = "") -> Valida
 
     if not data.excludes_assignment and not data.restricts_assignment:
         return ValidationResult(status=ComplianceStatus.VALID, prohibition_id=pid,
-                                paragraph="§ 309 Nr. 15 BGB", clause_text=clause_text)
+                                paragraph="§ 309 Nr. 15 BGB", clause_text=clause_text,
+                                checks_performed=["assignment_check: no assignment exclusion or restriction detected"])
 
     statute, eff_de, eff_en = _get_substitution(pid)
 
@@ -967,6 +1040,7 @@ def check_309_nr_15(data: AssignmentClauseData, clause_text: str = "") -> Valida
         clause_text=clause_text,
         needs_review_reason="Assignment restriction found but unclear if it applies to monetary claims. Verify scope.",
         confidence=0.5,
+        checks_performed=["assignment_check: restriction detected but monetary claim scope unclear"],
     )
 
 
@@ -1012,4 +1086,5 @@ def check_309_nr_16(data: RetentionClauseData, clause_text: str = "") -> list[Va
 
     return results if results else [ValidationResult(
         status=ComplianceStatus.VALID, prohibition_id=pid,
-        paragraph="§ 309 Nr. 16 BGB", clause_text=clause_text)]
+        paragraph="§ 309 Nr. 16 BGB", clause_text=clause_text,
+        checks_performed=["retention_check: no retention right exclusion or advance performance obligation detected"])]

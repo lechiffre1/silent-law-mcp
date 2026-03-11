@@ -103,17 +103,33 @@ Add to your MCP client config (Claude Desktop, Claude Code, Cursor, etc.):
 | 15 | Abtretungsausschluss | Assignment exclusion | Monetary claims |
 | 16 | Zurückbehaltung | Retention rights | § 273 BGB |
 
+## Regime Toggle (B2C / B2B / Individual)
+
+All MCP tools accept a `regime` parameter:
+
+| Regime | Behavior |
+|--------|----------|
+| `B2C_AGB` (default) | § 309 violations → **VOID** with substitution rules |
+| `B2B` | Same matches → **INDICATIVE_VIOLATION** (Indizwirkung under § 310 Abs. 1 BGB) |
+| `individual` | § 309 does not apply — skip validation entirely |
+
+## Extraction Requirements
+
+- **temperature=0** is mandatory for all LLM extraction calls. Without this, the same clause can produce different verdicts across runs, undermining the deterministic validation claim.
+- **Confidence scoring**: All extraction prompts request a confidence score (0.0–1.0). Below 0.75 (uncalibrated threshold) → automatic NEEDS_REVIEW.
+- **"Soweit gesetzlich zulässig"**: This savings clause does NOT cure a § 309 violation. Extraction prompts instruct the LLM to extract actual values regardless.
+
 ## Example: Detecting a Warranty Violation
 
 ```python
-from silent_law.validation.models import WarrantyClauseData, ContractType
+from silent_law.validation.models import WarrantyClauseData, ContractType, GoodsCondition
 from silent_law.validation.validators import check_309_nr_8a
 
 # A 6-month warranty in a B2C sales contract
 data = WarrantyClauseData(
     contract_type=ContractType.KAUFVERTRAG,
     is_b2c=True,
-    is_used_goods=False,
+    goods_condition=GoodsCondition.NEW,
     limitation_period_months=6.0,
 )
 
@@ -128,6 +144,13 @@ for r in results:
         # Reason: Warranty period of 6.0 months below minimum 24.0 months
         # Substitution: § 438 Abs. 1 Nr. 3 BGB (24-month period applies)
 ```
+
+## Known Limitations
+
+- **§ 309 scope only**: Clauses violating § 305c, § 307, or § 308 are routed to NEEDS_REVIEW, not validated.
+- **Confidence threshold uncalibrated**: The 0.75 threshold is provisional. Proper calibration requires 50+ annotated clauses.
+- **Extraction is near-deterministic**: Even at temperature=0, LLM providers may vary outputs slightly across versions.
+- **No institutional knowledge layer**: Only statutory knowledge is encoded. Enterprise-specific risk appetites and templates are future work.
 
 ## Project Structure
 

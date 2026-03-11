@@ -26,7 +26,7 @@ from pathlib import Path
 
 from .models import (
     ValidationResult, ClauseCheckResult, ContractCheckResult,
-    ComplianceStatus, ClauseType, Regime, ScopeClassification,
+    ComplianceStatus, ClauseType, Regime, ScopeClassification, GoodsCondition,
     PriceClauseData, NachfristClauseData, SetOffClauseData,
     MahnungClauseData, LumpSumDamagesClauseData, ContractualPenaltyClauseData,
     LiabilityClauseData, WarrantyClauseData, DurationClauseData,
@@ -368,6 +368,25 @@ def check_clause_with_data(
         if key not in dispatch:
             continue
         validator_fn, model_class = dispatch[key]
+
+        # REQUIRED_PARAMETERS enforcement: check for missing required keys
+        if key in REQUIRED_PARAMETERS and isinstance(data_value, dict):
+            missing = [p for p in REQUIRED_PARAMETERS[key] if data_value.get(p) is None]
+            if missing:
+                result.needs_review.append(ValidationResult(
+                    status=ComplianceStatus.NEEDS_REVIEW,
+                    prohibition_id=key,
+                    paragraph=_PROHIBITION_PARAGRAPHS.get(key),
+                    clause_text=clause_text,
+                    needs_review_reason=(
+                        f"Missing required parameters for {_PROHIBITION_PARAGRAPHS.get(key, key)}: "
+                        f"{', '.join(missing)}. Cannot perform deterministic check without these values. "
+                        f"Manual review required."
+                    ),
+                    confidence=0.4,
+                    checks_performed=[f"{key}_required_params_missing: {', '.join(missing)}"],
+                ))
+                continue
 
         # Coerce dict → model if needed
         if isinstance(data_value, dict):

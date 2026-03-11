@@ -45,6 +45,12 @@ class Regime(str, Enum):
     INDIVIDUAL = "individual"
 
 
+class GoodsCondition(str, Enum):
+    NEW = "new"
+    USED = "used"
+    UNKNOWN = "unknown"
+
+
 class ContractType(str, Enum):
     KAUFVERTRAG = "Kaufvertrag"          # Sales contract
     WERKVERTRAG = "Werkvertrag"          # Works/service contract
@@ -112,6 +118,8 @@ class ValidationResult(BaseModel):
     severity: Optional[str] = None  # HIGH, MEDIUM, LOW
     needs_review_reason: Optional[str] = None
     confidence: float = 1.0  # Default 1.0 for deterministic checks
+    extraction_confidence: Optional[float] = None  # LLM's self-assessed confidence in extraction
+    verdict_confidence: Optional[float] = None  # min(extraction_confidence, rule_match_confidence)
     checks_performed: list[str] = Field(
         default_factory=list,
         description="List of sub-checks performed (e.g. 'limitation_period_check', 'personal_injury_check'). "
@@ -237,7 +245,8 @@ class WarrantyClauseData(BaseModel):
     """Extracted data from a warranty/defect-rights clause (§ 309 Nr. 8a/8b)."""
     contract_type: ContractType = ContractType.UNKNOWN
     is_b2c: bool = True
-    is_used_goods: bool = False
+    goods_condition: GoodsCondition = GoodsCondition.NEW
+    is_used_goods: bool = False  # Deprecated: use goods_condition instead. Kept for backward compat.
     excludes_defect_claims: bool = False
     limits_to_third_party_warranty: bool = False
     limitation_period_months: Optional[float] = None
@@ -326,7 +335,7 @@ REQUIRED_PARAMETERS: dict[str, list[str]] = {
     "309_nr_5": ["has_lump_sum", "excludes_proof_of_lower_damage"],
     "309_nr_6": ["has_penalty", "applies_to_non_acceptance", "applies_to_late_payment"],
     "309_nr_7": ["excludes_liability", "excludes_personal_injury", "excludes_gross_negligence"],
-    "309_nr_8a": ["contract_type", "is_b2c", "limitation_period_months", "is_used_goods"],
+    "309_nr_8a": ["contract_type", "is_b2c", "limitation_period_months", "goods_condition"],
     "309_nr_8b": ["contract_type", "excludes_defect_claims", "limitation_period_months"],
     "309_nr_9": ["initial_term_months", "tacit_extension_months", "notice_period_months"],
     "309_nr_10": ["allows_substitution", "grants_withdrawal_right"],

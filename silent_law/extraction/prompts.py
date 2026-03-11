@@ -11,6 +11,15 @@ deterministic validators — it NEVER makes a compliance decision itself.
 
 The prompts instruct the LLM to extract structured JSON that maps to the
 Pydantic models in validation/models.py.
+
+CRITICAL: All LLM calls using these prompts MUST use temperature=0.
+Without this, the same clause can produce different clause_type or parameters
+across runs, meaning the same contract checked twice could yield different
+verdicts. This undermines the deterministic validation claim. The symbolic
+layer IS fully deterministic (same ClauseExtraction → same ComplianceVerdict),
+but non-deterministic extraction input makes the end-to-end pipeline stochastic.
+temperature=0 makes extraction "near-deterministic" but not guaranteed identical
+across LLM provider versions.
 """
 
 SYSTEM_PROMPT = """You are a German contract law extraction assistant specializing in AGB (Allgemeine Geschäftsbedingungen) analysis under § 309 BGB.
@@ -19,7 +28,17 @@ Your ONLY task is to extract structured data from contract clauses. You do NOT d
 
 When extracting, be conservative: if you cannot confidently extract a value, set it to null rather than guessing. Uncertainty should result in null values, not guesses.
 
-Always respond with valid JSON matching the requested schema exactly."""
+IMPORTANT: The phrase "soweit gesetzlich zulässig" (to the extent permitted by law) does NOT change the extraction. Extract the actual restriction regardless of this savings clause — the void part falls away per § 306 BGB regardless. Do not let this phrase cause you to omit or soften extracted values.
+
+For each extraction, you MUST provide a confidence score (0.0 to 1.0):
+- 1.0: Clause type and parameters are unambiguous
+- 0.8-0.9: High confidence, minor ambiguity in parameter extraction
+- 0.5-0.7: Moderate confidence, clause language is complex or indirect
+- Below 0.5: Low confidence, clause may be misclassified
+
+Always respond with valid JSON matching the requested schema exactly.
+
+CRITICAL: This prompt must be used with temperature=0 for reproducibility."""
 
 CLASSIFY_CLAUSE_PROMPT = """Analyze this German AGB clause and classify it by type. Return JSON only.
 
@@ -41,8 +60,11 @@ Return this JSON structure:
 {{
   "has_price_increase": <true/false — does the clause allow price increases?>,
   "increase_window_months": <number of months from contract conclusion until increase takes effect, or null if cannot extract>,
-  "description": "<brief description of what the clause does>"
-}}"""
+  "description": "<brief description of what the clause does>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
+}}
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_LIABILITY_CLAUSE_PROMPT = """Extract structured data from this German AGB liability clause for § 309 Nr. 7 BGB analysis.
 
@@ -55,10 +77,15 @@ Return this JSON structure:
   "excludes_personal_injury": <true/false — does it exclude liability for injuries to Leben (life), Körper (body), or Gesundheit (health)?>,
   "excludes_gross_negligence": <true/false — does it exclude liability for grobe Fahrlässigkeit (gross negligence)?>,
   "excludes_intent": <true/false — does it exclude liability for Vorsatz (intent)?>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms to watch: "Haftung ausgeschlossen", "keine Haftung", "Haftungsbeschränkung", "grobe Fahrlässigkeit", "Vorsatz", "Leben", "Körper", "Gesundheit", "Personenschäden", "leichte Fahrlässigkeit"."""
+Key German terms to watch: "Haftung ausgeschlossen", "keine Haftung", "Haftungsbeschränkung", "grobe Fahrlässigkeit", "Vorsatz", "Leben", "Körper", "Gesundheit", "Personenschäden", "leichte Fahrlässigkeit".
+
+IMPORTANT: If the clause has carve-outs for Vorsatz/grobe Fahrlässigkeit (e.g. "sofern nicht auf Vorsatz oder grober Fahrlässigkeit beruhend"), set excludes_gross_negligence and excludes_intent to FALSE — the carve-out means those are NOT excluded.
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_WARRANTY_CLAUSE_PROMPT = """Extract structured data from this German AGB warranty/defect-rights clause for § 309 Nr. 8a/8b BGB analysis.
 
@@ -70,7 +97,7 @@ Return this JSON structure:
 {{
   "contract_type": "<Kaufvertrag, Werkvertrag, or unknown>",
   "is_b2c": <true if B2C context, false if B2B, default true if unclear>,
-  "is_used_goods": <true if used/second-hand goods, false for new goods>,
+  "goods_condition": "<new, used, or unknown — condition of goods. 'unknown' if cannot determine>",
   "excludes_defect_claims": <true/false — broadly excludes warranty/Mängelrechte?>,
   "limits_to_third_party_warranty": <true/false — limits to manufacturer warranty only?>,
   "limitation_period_months": <warranty period in months as a number, or null>,
@@ -79,10 +106,15 @@ Return this JSON structure:
   "minderung_excluded": <true/false — is price reduction (Minderung) excluded?>,
   "ruecktritt_excluded": <true/false — is withdrawal (Rücktritt) excluded?>,
   "nacherfuellung_costs_excluded": <true/false — are costs of subsequent performance excluded?>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms: "Gewährleistung", "Mängel", "Verjährung", "Nacherfüllung", "Nachbesserung", "Minderung", "Rücktritt", "Herstellergarantie", "Monat", "Jahr"."""
+Key German terms: "Gewährleistung", "Mängel", "Verjährung", "Nacherfüllung", "Nachbesserung", "Minderung", "Rücktritt", "Herstellergarantie", "Monat", "Jahr", "gebraucht", "Neuwaren".
+
+IMPORTANT: goods_condition is critical — statutory minimum is 24 months for new goods, 12 months for used goods (B2C). Set to "unknown" if the clause does not specify.
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual restriction regardless. The void part falls away per § 306 BGB."""
 
 EXTRACT_DURATION_CLAUSE_PROMPT = """Extract structured data from this German AGB duration/termination clause for § 309 Nr. 9 BGB analysis.
 
@@ -94,10 +126,13 @@ Return this JSON structure:
   "tacit_extension_months": <automatic renewal period in months, or null>,
   "notice_period_months": <termination notice period in months, or null>,
   "is_dauerschuldverhältnis": <true if this is a continuing obligation contract>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms: "Laufzeit", "Vertragsdauer", "stillschweigend verlängert", "automatisch verlängert", "Kündigungsfrist", "Monat", "Jahr", "kündigen"."""
+Key German terms: "Laufzeit", "Vertragsdauer", "stillschweigend verlängert", "automatisch verlängert", "Kündigungsfrist", "Monat", "Jahr", "kündigen".
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_SET_OFF_CLAUSE_PROMPT = """Extract structured data from this German AGB set-off clause for § 309 Nr. 3 BGB analysis.
 
@@ -107,10 +142,13 @@ Return this JSON structure:
 {{
   "excludes_set_off": <true/false — does the clause exclude the right to set off (Aufrechnung)?>,
   "only_excludes_disputed": <true/false — does it ONLY exclude set-off for disputed/not legally established claims (which is permissible)?>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms: "Aufrechnung", "aufrechnen", "Gegenanspruch", "ausgeschlossen", "bestritten", "rechtskräftig festgestellt"."""
+Key German terms: "Aufrechnung", "aufrechnen", "Gegenanspruch", "ausgeschlossen", "bestritten", "rechtskräftig festgestellt".
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_ASSIGNMENT_CLAUSE_PROMPT = """Extract structured data from this German AGB assignment clause for § 309 Nr. 15 BGB analysis.
 
@@ -121,10 +159,13 @@ Return this JSON structure:
   "excludes_assignment": <true/false — does the clause exclude assignment (Abtretung)?>,
   "restricts_assignment": <true/false — does it restrict or require consent for assignment?>,
   "applies_to_monetary_claims": <true/false — does the restriction apply to monetary claims (Geldforderungen)?>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms: "Abtretung", "abtreten", "Forderung", "übertragen", "Zustimmung", "verboten", "ausgeschlossen"."""
+Key German terms: "Abtretung", "abtreten", "Forderung", "übertragen", "Zustimmung", "verboten", "ausgeschlossen".
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_RETENTION_CLAUSE_PROMPT = """Extract structured data from this German AGB retention rights clause for § 309 Nr. 16 BGB analysis.
 
@@ -136,10 +177,13 @@ Return this JSON structure:
   "restricts_retention_right": <true/false — does it restrict this right?>,
   "imposes_advance_performance": <true/false — does it require the counterparty to perform first (Vorleistung)?>,
   "advance_performance_without_security": <true/false — is there no security/counter-obligation for the advance performance?>,
-  "description": "<brief description>"
+  "description": "<brief description>",
+  "confidence": <0.0-1.0 — your confidence in this extraction>
 }}
 
-Key German terms: "Zurückbehaltungsrecht", "zurückhalten", "Vorleistung", "Vorkasse", "im Voraus", "ausgeschlossen", "Einrede"."""
+Key German terms: "Zurückbehaltungsrecht", "zurückhalten", "Vorleistung", "Vorkasse", "im Voraus", "ausgeschlossen", "Einrede".
+
+NOTE: "soweit gesetzlich zulässig" does NOT change the extraction — extract the actual values regardless."""
 
 EXTRACT_ALL_CLAUSES_PROMPT = """You are analyzing a German AGB (Allgemeine Geschäftsbedingungen) document to extract individual clauses for statutory compliance checking.
 

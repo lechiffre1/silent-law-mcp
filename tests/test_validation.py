@@ -10,7 +10,7 @@ Naming convention: test_<prohibition>_<scenario>
 """
 
 import pytest
-from silent_law.validation.models import ComplianceStatus, ContractType, Regime
+from silent_law.validation.models import ComplianceStatus, ContractType, Regime, GoodsCondition
 from silent_law.validation.validators import (
     check_309_nr_1, check_309_nr_2, check_309_nr_3, check_309_nr_4,
     check_309_nr_5, check_309_nr_6, check_309_nr_7, check_309_nr_8a,
@@ -310,7 +310,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=True,
-            is_used_goods=False,
+            goods_condition=GoodsCondition.NEW,
             limitation_period_months=6.0,
         )
         results = check_309_nr_8a(data, self.CLAUSE_VOID_6M)
@@ -328,7 +328,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=True,
-            is_used_goods=False,
+            goods_condition=GoodsCondition.NEW,
             limitation_period_months=12.0,
         )
         results = check_309_nr_8a(data, self.CLAUSE_VOID_12M_NEW)
@@ -342,7 +342,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=True,
-            is_used_goods=False,
+            goods_condition=GoodsCondition.NEW,
             limitation_period_months=24.0,
         )
         results = check_309_nr_8a(data, self.CLAUSE_VALID_24M)
@@ -354,7 +354,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=True,
-            is_used_goods=True,
+            goods_condition=GoodsCondition.USED,
             limitation_period_months=12.0,
         )
         results = check_309_nr_8a(data, self.CLAUSE_VALID_12M_USED)
@@ -366,7 +366,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=True,
-            is_used_goods=True,
+            goods_condition=GoodsCondition.USED,
             limitation_period_months=6.0,
         )
         results = check_309_nr_8a(data, "Gebrauchte Waren: Gewährleistungsfrist 6 Monate.")
@@ -400,7 +400,7 @@ class TestNr8aWarranty:
         data = WarrantyClauseData(
             contract_type=ContractType.KAUFVERTRAG,
             is_b2c=False,
-            is_used_goods=False,
+            goods_condition=GoodsCondition.NEW,
             limitation_period_months=12.0,
         )
         results = check_309_nr_8a(data, "Gewährleistungsfrist: 12 Monate (B2B).")
@@ -957,7 +957,7 @@ class TestB2BRegimeToggle:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 }
             },
@@ -974,12 +974,13 @@ class TestB2BRegimeToggle:
         """B2B aggregate: indicative violations counted separately."""
         r1 = check_clause_with_data(
             "Haftung für grobe Fahrlässigkeit ausgeschlossen.",
-            {"309_nr_7": {"excludes_liability": True, "excludes_gross_negligence": True}},
+            {"309_nr_7": {"excludes_liability": True, "excludes_gross_negligence": True,
+                          "excludes_personal_injury": False}},
             regime=Regime.B2B,
         )
         r2 = check_clause_with_data(
             "Preise sind fest.",
-            {"309_nr_1": {"has_price_increase": False}},
+            {"309_nr_1": {"has_price_increase": False, "increase_window_months": 12}},
             regime=Regime.B2B,
         )
         contract = aggregate_results([r1, r2], regime=Regime.B2B)
@@ -993,7 +994,8 @@ class TestB2BRegimeToggle:
         result = check_clause_with_data(
             clause_text="Haftung ausgeschlossen.",
             extracted_data={
-                "309_nr_7": {"excludes_liability": True, "excludes_gross_negligence": True}
+                "309_nr_7": {"excludes_liability": True, "excludes_gross_negligence": True,
+                             "excludes_personal_injury": False}
             },
         )
         assert result.regime == Regime.B2C_AGB
@@ -1036,7 +1038,7 @@ class TestMultiViolationClause:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
                 # Element 2: Consequential damages cap → outside § 309 scope
@@ -1095,7 +1097,7 @@ class TestMultiViolationClause:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
                 # Element 2: Liability check — carve-outs mean NO violation
@@ -1130,7 +1132,7 @@ class TestMultiViolationClause:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
                 "review_notes": [
@@ -1177,7 +1179,7 @@ class TestMultiViolationClause:
         result = check_clause_with_data(
             clause_text="Standard terms.",
             extracted_data={
-                "309_nr_1": {"has_price_increase": False},
+                "309_nr_1": {"has_price_increase": False, "increase_window_months": 12},
                 "review_notes": [],
             },
         )
@@ -1198,7 +1200,7 @@ class TestMultiViolationClause:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
             },
@@ -1321,7 +1323,7 @@ class TestPreRoutingClassifier:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
             },
@@ -1351,7 +1353,7 @@ class TestPreRoutingClassifier:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
             },
@@ -1373,7 +1375,7 @@ class TestPreRoutingClassifier:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
             },
@@ -1443,7 +1445,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 12.0,
                 },
             },
@@ -1464,7 +1466,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": True,
+                    "goods_condition": "used",
                     "limitation_period_months": 12.0,
                 },
             },
@@ -1491,7 +1493,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 24.0,
                 },
                 "309_nr_7": {
@@ -1522,7 +1524,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 24.0,
                     "excludes_defect_claims": False,
                     "limits_to_third_party_warranty": False,
@@ -1557,7 +1559,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
                 "309_nr_6": {
@@ -1593,7 +1595,7 @@ class TestAdditionalClauses:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
-                    "is_used_goods": False,
+                    "goods_condition": "new",
                     "limitation_period_months": 6.0,
                 },
                 "309_nr_6": {
@@ -1657,6 +1659,7 @@ class TestP1ConfidenceScoring:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
@@ -1675,6 +1678,7 @@ class TestP1ConfidenceScoring:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
@@ -1691,6 +1695,7 @@ class TestP1ConfidenceScoring:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
@@ -1710,6 +1715,7 @@ class TestP1ChecksPerformed:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
@@ -1726,6 +1732,7 @@ class TestP1ChecksPerformed:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 24,
                 }
             },
@@ -1820,8 +1827,8 @@ class TestP1RequiredParameters:
                 assert isinstance(p, str), f"{key} parameter '{p}' must be a string"
 
     def test_8a_required_params_include_goods_condition(self):
-        """§ 309 Nr. 8a required params must include is_used_goods."""
-        assert "is_used_goods" in REQUIRED_PARAMETERS["309_nr_8a"]
+        """§ 309 Nr. 8a required params must include goods_condition."""
+        assert "goods_condition" in REQUIRED_PARAMETERS["309_nr_8a"]
 
     def test_7_required_params_include_personal_injury(self):
         """§ 309 Nr. 7 required params must include excludes_personal_injury."""
@@ -1844,12 +1851,12 @@ class TestP1SoweitGesetzlichZulaessig:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
         )
         assert result.overall_status == ComplianceStatus.VOID
-        # Check that the soweit note is appended to the reason
         void_result = result.violations[0]
         assert "soweit gesetzlich zulässig" in void_result.reason_en.lower() or \
                "savings clause" in void_result.reason_en.lower()
@@ -1863,6 +1870,7 @@ class TestP1SoweitGesetzlichZulaessig:
                 "309_nr_8a": {
                     "contract_type": "Kaufvertrag",
                     "is_b2c": True,
+                    "goods_condition": "new",
                     "limitation_period_months": 6,
                 }
             },
@@ -1881,12 +1889,13 @@ class TestP1DataCoercionFailure:
             clause_text="Test clause",
             extracted_data={
                 "309_nr_8a": {
-                    "contract_type": "INVALID_TYPE",  # Not a valid ContractType
-                    "limitation_period_months": "not_a_number",  # Invalid type
+                    "contract_type": "INVALID_TYPE",
+                    "is_b2c": True,
+                    "goods_condition": "new",
+                    "limitation_period_months": "not_a_number",
                 }
             },
         )
-        # Should have at least one NEEDS_REVIEW due to coercion failure
         assert len(result.needs_review) >= 1
         coercion_review = [r for r in result.needs_review if "coercion" in (r.needs_review_reason or "").lower()]
         assert len(coercion_review) >= 1
@@ -1919,3 +1928,103 @@ class TestP1ProhibitionVersions:
 
         assert "schema_version" in data
         assert data["schema_version"] == "1.0.0"
+
+
+# ─── P1 Phase 3 Additions — GoodsCondition & REQUIRED_PARAMETERS ────────────
+
+class TestGoodsConditionEnum:
+    """Test that GoodsCondition enum works correctly in warranty validation."""
+
+    def test_goods_condition_new_24_month_floor(self):
+        """GoodsCondition.NEW → 24 month floor in B2C."""
+        data = WarrantyClauseData(
+            contract_type=ContractType.KAUFVERTRAG,
+            is_b2c=True,
+            goods_condition=GoodsCondition.NEW,
+            limitation_period_months=12.0,
+        )
+        from silent_law.validation.validators import check_309_nr_8a
+        results = check_309_nr_8a(data, "12 Monate Gewährleistung.")
+        void_results = [r for r in results if r.status == ComplianceStatus.VOID]
+        assert len(void_results) >= 1
+        ff = next(r for r in void_results if r.sub_provision_id == "309_nr_8a_ff")
+        assert ff.threshold_applied["minimum_months"] == 24.0
+
+    def test_goods_condition_used_12_month_floor(self):
+        """GoodsCondition.USED → 12 month floor in B2C."""
+        data = WarrantyClauseData(
+            contract_type=ContractType.KAUFVERTRAG,
+            is_b2c=True,
+            goods_condition=GoodsCondition.USED,
+            limitation_period_months=12.0,
+        )
+        from silent_law.validation.validators import check_309_nr_8a
+        results = check_309_nr_8a(data, "12 Monate Gewährleistung (gebraucht).")
+        void_results = [r for r in results if r.status == ComplianceStatus.VOID]
+        assert len(void_results) == 0
+
+    def test_goods_condition_unknown_needs_review(self):
+        """GoodsCondition.UNKNOWN → NEEDS_REVIEW (can't determine threshold)."""
+        data = WarrantyClauseData(
+            contract_type=ContractType.KAUFVERTRAG,
+            is_b2c=True,
+            goods_condition=GoodsCondition.UNKNOWN,
+            limitation_period_months=12.0,
+        )
+        from silent_law.validation.validators import check_309_nr_8a
+        results = check_309_nr_8a(data, "12 Monate Gewährleistung.")
+        review_results = [r for r in results if r.status == ComplianceStatus.NEEDS_REVIEW]
+        assert len(review_results) >= 1
+        assert "goods" in review_results[0].needs_review_reason.lower()
+
+    def test_backward_compat_is_used_goods_true(self):
+        """is_used_goods=True with default goods_condition → treated as USED."""
+        data = WarrantyClauseData(
+            contract_type=ContractType.KAUFVERTRAG,
+            is_b2c=True,
+            is_used_goods=True,
+            limitation_period_months=12.0,
+        )
+        from silent_law.validation.validators import check_309_nr_8a
+        results = check_309_nr_8a(data, "12 Monate Gewährleistung.")
+        void_results = [r for r in results if r.status == ComplianceStatus.VOID]
+        assert len(void_results) == 0
+
+
+class TestRequiredParametersEnforcement:
+    """Test that REQUIRED_PARAMETERS enforcement works in checker.py."""
+
+    def test_missing_required_param_produces_needs_review(self):
+        """Missing limitation_period_months for 8a → NEEDS_REVIEW from enforcement."""
+        result = check_clause_with_data(
+            clause_text="Gewährleistung nach unseren Bedingungen.",
+            extracted_data={
+                "309_nr_8a": {
+                    "contract_type": "Kaufvertrag",
+                    "is_b2c": True,
+                    "goods_condition": "new",
+                    "limitation_period_months": None,
+                }
+            },
+        )
+        assert len(result.needs_review) >= 1
+        has_missing_param = any(
+            "missing required" in (r.needs_review_reason or "").lower()
+            for r in result.needs_review
+        )
+        assert has_missing_param
+
+    def test_all_required_params_present_proceeds(self):
+        """All required params present → validation proceeds normally."""
+        result = check_clause_with_data(
+            clause_text="Mängelansprüche verjähren in 6 Monaten.",
+            extracted_data={
+                "309_nr_8a": {
+                    "contract_type": "Kaufvertrag",
+                    "is_b2c": True,
+                    "goods_condition": "new",
+                    "limitation_period_months": 6.0,
+                }
+            },
+        )
+        assert result.overall_status == ComplianceStatus.VOID

@@ -36,7 +36,7 @@ from typing import Annotated, Optional
 from mcp.server.fastmcp import FastMCP
 
 from silent_law.validation.models import (
-    ContractType, ClauseType, Regime,
+    ContractType, ClauseType, Regime, GoodsCondition,
     PriceClauseData, NachfristClauseData, SetOffClauseData,
     MahnungClauseData, LumpSumDamagesClauseData, ContractualPenaltyClauseData,
     LiabilityClauseData, WarrantyClauseData, DurationClauseData,
@@ -58,6 +58,16 @@ from silent_law.extraction.prompts import (
     EXTRACT_RETENTION_CLAUSE_PROMPT, PRE_ROUTE_CLAUSE_PROMPT,
     EXTRACT_MULTI_ELEMENT_CLAUSE_PROMPT,
 )
+
+def _parse_regime(regime: Optional[str]) -> Regime:
+    """Parse regime string to Regime enum, defaulting to B2C_AGB."""
+    if regime is None:
+        return Regime.B2C_AGB
+    try:
+        return Regime(regime)
+    except ValueError:
+        return Regime.B2C_AGB
+
 
 mcp = FastMCP(
     "silent-law",
@@ -102,7 +112,7 @@ def check_clause(
     extracted_data_json: Annotated[str, (
         "JSON string mapping prohibition IDs to extracted clause data. "
         "Example: {\"309_nr_8a\": {\"contract_type\": \"Kaufvertrag\", \"is_b2c\": true, "
-        "\"limitation_period_months\": 6}} — "
+        "\"limitation_period_months\": 6, \"goods_condition\": \"new\"}} — "
         "Use the extraction prompt templates from the extraction module to produce this. "
         "Supported keys: 309_nr_1 through 309_nr_16. "
         "For multi-violation clauses, include multiple keys and optionally a "
@@ -113,7 +123,17 @@ def check_clause(
         "\"confidence\": 0.8, \"reasoning\": \"...\", \"statutory_pointers\": [\"§ 305c BGB\"]}. "
         "OUT_OF_SCOPE_* clauses skip § 309 validation and return NEEDS_REVIEW with correct statutory pointers."
     )],
+    regime: Annotated[Optional[str], (
+        "Legal regime: 'B2C_AGB' (default), 'B2B', or 'individual'. "
+        "B2C_AGB: § 309 violations → VOID with substitution rules. "
+        "B2B: same matches → INDICATIVE_VIOLATION (Indizwirkung under § 310 Abs. 1 BGB). "
+        "individual: § 309 does not apply — skip validation entirely."
+    )] = None,
     clause_type: Annotated[Optional[str], "Clause type hint (e.g. 'warranty', 'liability', 'duration')"] = None,
+    extraction_confidence: Annotated[Optional[float], (
+        "LLM's self-assessed confidence in the extraction (0.0-1.0). "
+        "Below 0.75 (uncalibrated threshold) → NEEDS_REVIEW regardless of extraction content."
+    )] = None,
 ) -> str:
     """
     Check a single AGB clause against relevant § 309 BGB prohibitions.
@@ -122,7 +142,8 @@ def check_clause(
     using the extraction prompts. This function runs deterministic validators on the
     extracted data and returns a structured compliance result.
 
-    Returns JSON with: status (VALID/VOID/NEEDS_REVIEW), violations, substitution rules.
+    Returns JSON with: status (VALID/VOID/NEEDS_REVIEW/INDICATIVE_VIOLATION),
+    violations, substitution rules, and full audit trail.
 
     Example usage by an LLM:
     1. Read the clause text
@@ -142,10 +163,14 @@ def check_clause(
         except ValueError:
             ct = ClauseType.UNKNOWN
 
+    parsed_regime = _parse_regime(regime)
+
     result = check_clause_with_data(
         clause_text=clause_text,
         extracted_data=extracted_data,
         clause_type=ct,
+        regime=parsed_regime,
+        extraction_confidence=extraction_confidence,
     )
 
     output = {
@@ -217,11 +242,16 @@ def check_contract(
     clauses_json: Annotated[str, (
         "JSON array of pre-extracted clauses with their data. Each element should be: "
         "{\"clause_index\": 1, \"clause_text\": \"...\", \"clause_type\": \"warranty\", "
-        "\"extracted_data\": {\"309_nr_8a\": {...}}}. "
+        "\"extracted_data\": {\"309_nr_8a\": {...}}, \"extraction_confidence\": 0.9}. "
         "For multi-violation clauses, include a \"review_notes\" key in extracted_data. "
         "If you provide this, the tool skips LLM extraction and runs validators directly. "
         "If empty string or '[]', returns extraction prompts for the LLM to use."
     )] = "[]",
+    regime: Annotated[Optional[str], (
+        "Legal regime for all clauses: 'B2C_AGB' (default), 'B2B', or 'individual'. "
+        "B2C_AGB: § 309 violations → VOID. B2B: → INDICATIVE_VIOLATION. "
+        "individual: § 309 does not apply."
+    )] = None,
     output_format: Annotated[str, "Output format: 'json' or 'text' (default: json)"] = "json",
 ) -> str:
     """
@@ -274,12 +304,15 @@ def check_contract(
     except json.JSONDecodeError as e:
         return json.dumps({"error": f"Invalid JSON in clauses_json: {e}"})
 
+    parsed_regime = _parse_regime(regime)
+
     clause_results = []
     for clause_dict in clauses:
         clause_text = clause_dict.get("clause_text", "")
         clause_index = clause_dict.get("clause_index")
         clause_type_str = clause_dict.get("clause_type", "unknown")
         extracted_data = clause_dict.get("extracted_data", {})
+        clause_confidence = clause_dict.get("extraction_confidence")
 
         ct = None
         try:
@@ -292,10 +325,12 @@ def check_contract(
             extracted_data=extracted_data,
             clause_type=ct,
             clause_index=clause_index,
+            regime=parsed_regime,
+            extraction_confidence=clause_confidence,
         )
         clause_results.append(cr)
 
-    contract_result = aggregate_results(clause_results)
+    contract_result = aggregate_results(clause_results, regime=parsed_regime)
     contract_result.contract_text_excerpt = contract_text[:300] + "..." if len(contract_text) > 300 else contract_text
 
     if output_format == "text":
