@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "150",
+    "text": "8.5 Die Laufzeit einer <<NAME>>-Mitgliedschaft beträgt sechs Monate nach Abschluss der Mitgliedschaft. Die Mitgliedschaft endet nach Ablauf dieses Zeitraums, ohne dass es einer Kündigung bedarf. Es erfolgt keine automatische Verlängerung der Mitgliedschaft. Während der Laufzeit besteht kein Recht auf eine ordentliche Kündigung der Mitgliedschaft. Das Recht auf eine Kündigung aus wichtigem Grund bleibt hiervon unberührt.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "151",
+    "text": "10.9 Es obliegt dem Nutzer, den Zustand der gelieferten Produkte zu kontrollieren. Das Risiko des Verlusts oder der Beschädigung der Produkte aus Gründen, die nicht der <<NAME>> zurechenbar sind, geht auf den Nutzer über, sobald dieser oder ein von ihm bestimmter Dritter den physischen Besitz am Produkt erhält. Dem Nutzer wird daher empfohlen, die Unversehrtheit der Verpackung und die Anzahl der erhaltenen Produkte zu überprüfen, und der Nutzer wird aufgefordert, eventuelle Unregelmäßigkeiten soweit möglich auf den Transportdokumenten des Frachtführers festzuhalten. Falls die Verpackung sichtbare Beschädigungen oder Veränderungen aufweist, wird dem Nutzer empfohlen, hiervon unverzüglich den Kundenservice zu unterrichten. Die Vorschriften zum Widerrufsrecht und zu den gesetzlichen Gewährleistungsrechten bleiben unberührt.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "152",
+    "text": "(2) Als Verbraucher werden Sie gebeten, die Sache bei Lieferung umgehend auf Vollständigkeit, offensichtliche Mängel und Transportschäden zu überprüfen und uns sowie dem Spediteur Beanstandungen schnellstmöglich mitzuteilen. Kommen Sie dem nicht nach, hat dies keine Auswirkung auf Ihre gesetzlichen Gewährleistungsansprüche.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "153",
+    "text": "2.2 Der Kunde kann das Angebot über das in den Online-Shop des Verkäufers integrierte Online-Bestellformular abgeben. Dabei gibt der Kunde, nachdem er die ausgewählten Waren in den virtuellen Warenkorb gelegt und den elektronischen Bestellprozess durchlaufen hat, durch Klicken des den Bestellvorgang abschließenden Buttons ein rechtlich verbindliches Vertragsangebot in Bezug auf die im Warenkorb enthaltenen Waren ab.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "154",
+    "text": "<<NAME>> behält sich das Recht vor, die Preise jederzeit zu ändern, verpflichtet sich jedoch, die zum Zeitpunkt der Bestätigung der Bestellung durch die Kundin geltenden Preise anzuwenden.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "155",
+    "text": "ii. falls eine Nachbestellung des Produkts nicht möglich ist: die Lieferung eines anderen Produkts von gleichem oder höherem Wert, im letzteren Fall nach Zahlung der Differenz und nach ausdrücklichem Einverständnis seitens des Nutzers. Wenn der Nutzer den ursprünglichen Kauf jedoch (soweit verfügbar) per Echtzeitbanking oder Zahlungskarte des Typs Maestro bezahlt hat, muss er den Vertrag auflösen (und die ursprüngliche Bestellung dementsprechend stornieren, wonach der Gesamtbetrag nach dem folgenden Art. 5.4 erstattet wird) und eine neue Bestellung für das betreffende Produkt aufgeben.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "156",
+    "text": "Muster Widerrufsformular\r\nWenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück an\r\n<<NAME>>. KG\r\n<<STRASSE>>\r\n<<STADT>>\r\nhello@example.com\r\nFax: 00 00 12345678*\r\nTelefon: 00 00 12345678* (*zum Ortstarif aus dem dt. Festnetz, Mobilfunk ggf. abweichend)\r\n\r\n\r\nHiermit widerrufe(n) ich/wir(*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Ware (*) (Artikelnummer/Bezeichnung des Artikels)\r\nBestellt am (*)/erhalten am (*) • Name des/der Verbraucher(s)\r\nAnschrift des/der Verbraucher(s)\r\nUnterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)\r\nDatum (*) Unzutreffendes streichen.\r\nZur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "157",
+    "text": "(2) Sofern es sich beim Kunden um einen Kaufmann, eine juristische Person des öffentlichen Rechts oder um ein öffentlich-rechtliches Sondervermögen handelt, ist Gerichtsstand für alle Streitigkeiten aus Vertragsverhältnissen zwischen dem Kunden und <<STADT>> der Sitz von <<STADT>>.",
+    "expected_void": 0,
+    "topics": [
+      "placeOfJurisdiction"
+    ]
+  },
+  {
+    "clause_id": "158",
+    "text": "1. <<NAME>> setzt alles daran, seine Kunden zu 100 % zufrieden zu stellen. Sollte der Käufer dennoch Dienstleistungen und/oder Produkte von <<NAME>> reklamieren, kann er sich per E-Mail an uns wenden: hello@example.com <<NAME>> verfügt über ein ordnungsgemäß veröffentlichtes Reklamationsverfahren und wickelt die Reklamation gemäß diesem Verfahren ab.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "159",
+    "text": "4.2 Bei Zahlung per Kreditkarte wird das Konto des Käufers erst nach erfolgter Auslieferung belastet. Davor wird im Rahmen der Vorautorisierung der Verfügungsrahmen auf der Kreditkarte des Kunden eingeschränkt.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "160",
+    "text": "12.4 Reicht das Guthaben eines Geschenkgutscheins für die Bestellung nicht aus, kann die Differenz mit den angebotenen Zahlungsmöglichkeiten ausgeglichen werden.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "161",
+    "text": "1. Bei einfacher sowie leichter Fahrlässigkeit haftet <<NAME>> gegenüber Unternehmern nicht, wenn unwesentliche Vertragspflichten verletzt werden. Gegenüber Verbrauchern ist die Haftung bei Verletzung unwesentlicher Vertragspflichten im Falle einfacher oder leichter Fahrlässigkeit auf den vertragstypischen, unmittelbaren Durchschnittschaden begrenzt.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "162",
+    "text": "(3) Die Teilnahme ist bis zum 31.07.2021 16:00 Uhr möglich.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "163",
+    "text": "2. Soweit nicht ausdrücklich etwas anderes vereinbart ist, fallen bei Versendung der bestellten Ware zum Kunden Liefer- bzw. Versandkosten an. Diese werden im Rahmen des Bestellvorgangs separat ausgewiesen und sind darüber hinaus auf der Internetseite einsehbar.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "164",
+    "text": "Kreditkarten und Debitkarten Zahlungen können mit den folgenden Kreditkarten gemacht werden: Mastercard und American Express. Zahlungen können auch mit den folgenden Debitkarten gemacht werden: Visa und Maestro. (Maestro und Visa Electron: bitte fragen Sie bei Ihrer Bank nach, um sicherzustellen, dass Ihre Kreditkarte für Online-Käufe gültig ist). Mit Visa und Mastercard getätigte Käufe werden durch einen sicheren Code verifiziert. Bitte nehmen Sie zur Kenntnis, dass Ihre Karte mit dem Kaufpreis belastet wird, sobald Sie die Bestellung aufgeben. Wir tun unser Bestes, um die Website so sicher wie möglich zu machen. Alle Kredit- bzw. Debitkarten-Transaktionen auf der Website werden unter Einbindung von Adyen, einem sicheren Online Zahlungsgateway, der Ihre Kartendaten in einer sicheren Host-Umgebung verschlüsselt, abgewickelt. Die Zahlung wird von Ihrem Konto abgebucht und abgerechnet sobald Sie die Bestellung aufgeben. Sie bestätigen, dass die eingesetzte Kredit-/Debitkarte Ihnen gehört oder dass Sie vom Eigentümer der Kredit-/Debitkarte ausdrücklich ermächtigt wurden, diese Karte zu nutzen. Sämtliche Karteninhaber unterliegen Gültigkeitschecks und der Autorisierung durch den Kartenherausgeber. Wenn der Herausgeber Ihre Zahlungskarte sich weigert, die Zahlung an <<NAME>> zu autorisieren, wird Ihre Bestellung storniert. Wir sind nicht verantwortlich für Gebühren oder Strafgelder, welche durch den Zahlungsdienstleister als Folge der Zahlungsabwicklung für Ihre Bestellung erhoben werden. ",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  }
+]

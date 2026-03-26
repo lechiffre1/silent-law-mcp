@@ -1,0 +1,222 @@
+[
+  {
+    "clause_id": "30",
+    "clause_text_truncated": "Jede Bestellung gilt als Einwilligung in die Preise laut Paragraph \"Unsere Preise\" und Beschreibung der auf der Website zum Verkauf gebotenen Produkte",
+    "prerouting_category": "OTHER (contract formation)",
+    "prerouting_reasoning": "Clause links order submission to posted prices and product descriptions, a formation/consent structure issue.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Not a direct §309 trigger."
+  },
+  {
+    "clause_id": "31",
+    "clause_text_truncated": "2.2. Nach der Bestellung erhalten Sie von uns eine E-Mail mit der Bestätigung, dass wir Ihre Bestellung erhalten haben. Bitte beachten Sie, dass dies ",
+    "prerouting_category": "OTHER (contract formation)",
+    "prerouting_reasoning": "Order acknowledgement vs acceptance mechanics concern formation process, outside §309 blacklist categories.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Contract-formation logistics."
+  },
+  {
+    "clause_id": "32",
+    "clause_text_truncated": "Geringfügige Farbabweichungen und anderweitige Variationen der Produkte sind möglich und auf Unterschiede bei der Bilderfassung und bei Anzeigetechnol",
+    "prerouting_category": "LIABILITY / DAMAGES",
+    "prerouting_reasoning": "Clause includes liability disclaimer language for product depiction/description deviations.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Potential §307/description-liability issue; no checker call in this batch."
+  },
+  {
+    "clause_id": "33",
+    "clause_text_truncated": "2.1 Ab dem 15. Februar 2016 stellt die EU-Kommission eine Plattform für außergerichtliche Streitschlichtung bereit. Verbrauchern gibt dies die Möglich",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "Statutory dispute-resolution information notice; operational compliance text.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Informational ODR notice."
+  },
+  {
+    "clause_id": "34",
+    "clause_text_truncated": "Der Auftraggeber haftet allein, wenn durch die Ausführung seines Auftrags Rechte, insbesondere Urheberrechte Dritter, verletzt werden. Der Auftraggebe",
+    "prerouting_category": "LIABILITY / DAMAGES",
+    "prerouting_reasoning": "Indemnity allocation for IP-right violations shifts third-party claim risk.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Likely §307 balancing context, outside direct §309 route."
+  },
+  {
+    "clause_id": "35",
+    "clause_text_truncated": "§ 5.4 Bei Auswahl der Zahlung per SOFORT Überweisung erfolgt die Zahlung über das Online-Zahlungssystem der SOFORT AG. Dazu benötigen Sie ein Online-B",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause prescribes payment method workflow (SOFORT) without explicit §309 blacklist parameter.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.9,
+    "verdict_confidence": 0.9,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "36",
+    "clause_text_truncated": "5.3 Spezielle Zusatzleistungen (wie z.B. Samstagszustellung, Spätlieferung 18-20 Uhr und Zustellung im Wunschzeitfenster vormittags/nachmittags) sind ",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "Clause offers optional paid delivery add-ons; mainly logistics/performance pricing detail.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Operational delivery terms."
+  },
+  {
+    "clause_id": "37",
+    "clause_text_truncated": "(1) Es bestehen die gesetzlichen Mängelhaftungsrechte.",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "Clause states statutory defect-rights remain in force, directly touching warranty rights.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.93,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "MCP called; deterministic warranty check returned VALID."
+  },
+  {
+    "clause_id": "38",
+    "clause_text_truncated": "1.8 Die Seite ermöglicht es jedem Nutzer, in jedem Land zu navigieren und Käufe durchzuführen, mit Ausnahme des Kaufs über die Seite mittels des in de",
+    "prerouting_category": "OTHER (applicability/scope)",
+    "prerouting_reasoning": "Clause defines platform geographic usability and boutique-specific purchase constraints.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Applicability/scope provision outside §309."
+  },
+  {
+    "clause_id": "39",
+    "clause_text_truncated": "2.2 Der Kunde kann aus dem Sortiment der Anbieterin Produkte, insbesondere Kleidung, auswählen und diese über den Button „in den Warenkorb“ in einem s",
+    "prerouting_category": "OTHER (contract formation)",
+    "prerouting_reasoning": "Clause governs shopping-cart offer mechanics and acceptance of AGB/privacy terms.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Formation-process clause."
+  },
+  {
+    "clause_id": "40",
+    "clause_text_truncated": "4.2 <<NAME>> akzeptiert lediglich Zahlungen von Konten innerhalb der Europäischen Union (EU). Etwaige Kosten einer Geld-Transaktion sind vom Kunden zu",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause restricts payment account geography and allocates transfer costs.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "41",
+    "clause_text_truncated": "Wir akzeptieren keine anderen Zahlungsarten als die auf unserer Website aufgeführten.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause limits accepted payment methods to listed options.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.89,
+    "verdict_confidence": 0.89,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "42",
+    "clause_text_truncated": "7. In Fällen einer verschuldensabhängigen Haftung ist die Haftung des Verkäufers auf Vorsatz und grobe Fahrlässigkeit begrenzt. Die Haftungssumme ist ",
+    "prerouting_category": "LIABILITY / DAMAGES",
+    "prerouting_reasoning": "Clause caps liability and excludes specific damage heads, affecting consumer risk allocation.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 309 Nr. 7 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.77,
+    "verdict_confidence": 0.4,
+    "checks_performed": [
+      "309_nr_7"
+    ],
+    "notes": "MCP called; liability limitation requires manual review for prohibited fault-category coverage."
+  },
+  {
+    "clause_id": "43",
+    "clause_text_truncated": "Für Versand per Nachnahme fallen zusätzliche Kosten an, die Sie unserer Versandkostentabelle entnehmen können.",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "Clause sets additional COD shipping costs as delivery-condition pricing.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Delivery-cost clause outside strict §309 path."
+  },
+  {
+    "clause_id": "44",
+    "clause_text_truncated": "Das Widerrufsrecht besteht nicht: 1. wenn Sie kein Verbraucher im Sinne von § 13 BGB sind. 2. für Waren, die nicht vorgefertigt sind und für deren Her",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "Clause defines withdrawal-right exclusions, mainly Widerruf regime terms.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Primarily §§312g/355 context, not direct §309 blacklist."
+  }
+]

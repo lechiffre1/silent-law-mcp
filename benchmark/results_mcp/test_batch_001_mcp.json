@@ -1,0 +1,224 @@
+[
+  {
+    "clause_id": "15",
+    "clause_text_truncated": "§ 2.2 Wir nehmen die Bestellung automatisch durch das Shopsystem entgegen. In allen Fällen wird der Zugang der Bestellung umgehend bestätigt. Wir weis",
+    "prerouting_category": "OTHER (contract formation)",
+    "prerouting_reasoning": "Order-confirmation mechanics and acceptance sequencing are contract-formation structure, not a direct §309 prohibition bucket.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Out-of-scope for direct §309 checks."
+  },
+  {
+    "clause_id": "16",
+    "clause_text_truncated": "14.1 Der über die Seite abgeschlossene Kaufvertrag unterliegt italienischem Recht.",
+    "prerouting_category": "OTHER (applicable law)",
+    "prerouting_reasoning": "Choice-of-law clause concerns governing law allocation, outside direct §309 blacklist categories.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Potential Rome I / §307 context, not §309 deterministic path."
+  },
+  {
+    "clause_id": "17",
+    "clause_text_truncated": "11.8 Der Nutzer haftet ausschließlich für diejenige Wertminderung der Güter, die durch eine Behandlung und Veränderung des Produktes verursacht wird, ",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "Withdrawal-value and product-condition rules concern return effects rather than direct §309 blacklist triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Widerruf-regime clause; outside strict §309 set."
+  },
+  {
+    "clause_id": "18",
+    "clause_text_truncated": "4.6 Bei Auswahl der Zahlungsart Kreditkarte via Wirecard erfolgt die Zahlungsabwicklung über die Wirecard Bank AG, Einsteinring 35, 000000 Aschheim (h",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause structures third-party payment processing and assignment with consumer payment execution constraints.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.88,
+    "verdict_confidence": 0.88,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "19",
+    "clause_text_truncated": "<<NAME>> kann nicht für Nachteile oder Schäden haftbar gemacht werden, die mit der Nutzung des Internet-Netzes einhergehen, welche in keinem Zusammenh",
+    "prerouting_category": "LIABILITY / DAMAGES",
+    "prerouting_reasoning": "Clause contains explicit liability exclusion language for service/network-related harms.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 309 Nr. 7 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.79,
+    "verdict_confidence": 0.4,
+    "checks_performed": [
+      "309_nr_7"
+    ],
+    "notes": "MCP called; liability exclusion detected, manual review required for scope of excluded fault categories."
+  },
+  {
+    "clause_id": "20",
+    "clause_text_truncated": "6.3 Handelt der Kunde als Unternehmer, so ist er zur Weiterveräußerung der Vorbehaltsware im ordnungsgemäßen Geschäftsbetrieb berechtigt. Sämtliche hi",
+    "prerouting_category": "OTHER (retention of title mechanics)",
+    "prerouting_reasoning": "Entrepreneur-focused retention-of-title and assignment mechanics are not direct §309 consumer blacklist triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "B2B-oriented security clause."
+  },
+  {
+    "clause_id": "21",
+    "clause_text_truncated": "Tritt der Verkäufer in Vorleistung, behält er sich bis zur vollständigen Bezahlung des geschuldeten Kaufpreises das Eigentum an der gelieferten Ware v",
+    "prerouting_category": "OTHER (retention of title mechanics)",
+    "prerouting_reasoning": "Simple Eigentumsvorbehalt until full payment is security structure, outside direct §309 blacklist route.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "No direct §309 prohibition parameter."
+  },
+  {
+    "clause_id": "22",
+    "clause_text_truncated": "4. Die Auftragsbestätigung wird per E-Mail übermittelt. Ist example.com keine E-Mail-Adresse des Kunden, unter der E-Mails zugestellt werden können, b",
+    "prerouting_category": "OTHER (contract formation)",
+    "prerouting_reasoning": "Order confirmation timing and offer rejection window concern contract formation process.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Outside deterministic §309 checks."
+  },
+  {
+    "clause_id": "23",
+    "clause_text_truncated": "(2) Die Ware bleibt bis zur vollständigen Zahlung des Kaufpreises unser Eigentum.",
+    "prerouting_category": "OTHER (retention of title mechanics)",
+    "prerouting_reasoning": "Basic ownership-retention until payment clause is security allocation rather than blacklist trigger.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Out-of-scope for §309 engine."
+  },
+  {
+    "clause_id": "24",
+    "clause_text_truncated": "Im Bestellprozess werden Sie auf die Webseite des Online-Anbieters Amazon noch vor Abschluss des Bestellvorganges in unserem Online-Shop weitergeleite",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause specifies external payment-platform workflow and authorization steps.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.9,
+    "verdict_confidence": 0.9,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "25",
+    "clause_text_truncated": "7.1 Handelt der Kunde als Unternehmer, - hat der Verkäufer die Wahl der Art der Nacherfüllung; - beträgt bei neuen Waren die Verjährungsfrist für Mäng",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "Clause modifies warranty/remedy framework but explicitly for Unternehmer context.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.87,
+    "verdict_confidence": 0.87,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; B2B-focused warranty clause routed outside direct §309 B2C path."
+  },
+  {
+    "clause_id": "26",
+    "clause_text_truncated": "(1) Ist der Kunde eine natürliche Person, die ein Rechtsgeschäft zu einem Zweck abschließt, der überwiegend weder ihrer gewerblichen noch ihrer selbst",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "Clause states statutory withdrawal entitlement and is primarily informational.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Statutory-right notice; harmless operationally."
+  },
+  {
+    "clause_id": "27",
+    "clause_text_truncated": "10.5 Der Rücktritt ist nur im Fall eines nicht unerheblichen Mangels möglich (§ 323 V BGB); Schadensersatzansprüche bestehen – auch für Verbraucher – ",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "Clause addresses withdrawal/defect-remedy thresholds by statutory cross-reference and needs contextual fairness analysis.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.74,
+    "verdict_confidence": 0.74,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "28",
+    "clause_text_truncated": "(4) <<NAME>> reserviert die Kundenbestellung bis zu einer endgültigen Kreditzusage der Consors Finanz, längstens jedoch für 15 Tage ab Bestellung. Rei",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "Clause conditions contract confirmation on financing completion, shifting payment/financing execution burden.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.83,
+    "verdict_confidence": 0.83,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "MCP called; routed OUT_OF_SCOPE_307."
+  },
+  {
+    "clause_id": "29",
+    "clause_text_truncated": "Bei den oben geschilderten Versandmodellen gehen wir davon aus, dass die Aufstellung, Montage und Installation der von uns gelieferten Waren von Ihnen",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "Clause allocates shipping model and delivery-cost logistics, not a direct §309 blacklist trigger.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "Delivery-cost structure outside strict §309 checks."
+  }
+]

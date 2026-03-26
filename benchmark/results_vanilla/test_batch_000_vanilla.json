@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "0",
+    "clause_text_truncated": "Die Lieferung der bestellten Waren und Leistungen erfolgt per Postversand oder Lkw durch uns, unsere Erfüllungsgehilfen oder durch eine von uns beauft",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "1",
+    "clause_text_truncated": "<<NAME>> behält sich nach dem Ergebnis der Adress- und Bonitätsprüfung vor, nur bestimmte Zahlungsarten zuzulassen. Entscheidest du dich für die Zahlu",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "2",
+    "clause_text_truncated": "1.3?Verbraucher im Sinne dieser AGB ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "3",
+    "clause_text_truncated": "Indem Sie unsere Seite besuchen, stimmen Sie der Nutzung von Cookies zu.",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "4",
+    "clause_text_truncated": "Die im Shop angebotene Ware wird nur an Verbraucher und Unternehmer als Endverbraucher verkauft. Die gewerbliche Weiterveräußerung von Ware ist nicht ",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "5",
+    "clause_text_truncated": "Wenn Sie sich dafür entscheiden, die Artikel „per Nachnahme“ an uns zurückzusenden, beachten Sie, dass wir berechtigt sind, Sie mit den uns eventuell ",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "6",
+    "clause_text_truncated": "7. Wenn Sie als Käufer Verbraucher sind, ist die Rücksendung von paketversandfähigen Waren (Paket und Paket-Sperrgut) im Rahmen der Ausübung des Wider",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "7",
+    "clause_text_truncated": "7.1 Die Lieferung erfolgt an die vom Besteller angegebene Lieferanschrift. Sofern der Besteller Unternehmer ist, geht die Gefahr mit Auslieferung der ",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "8",
+    "clause_text_truncated": "Bezahlen Sie ohne Registrierung mit Ihrem Online-Banking Konto. Hierfür benötigen Sie Ihre Zugangsdaten für Ihr Online-Banking bei Ihrer Bank (PIN/TAN",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "9",
+    "clause_text_truncated": "Eine Ticketrückgabe oder ein Umtausch von Tickets durch <<NAME>> ist außer in Fällen der berechtigten Reklamation ausgeschlossen. Gemäß § 312 b Absatz",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "10",
+    "clause_text_truncated": "Muster-Widerrufsformular (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.) An: <<NAME>>. 0",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "11",
+    "clause_text_truncated": "Wir sind berechtigt, zusätzliche Daten bei Ihnen anzufordern, beispielsweise dann, wenn Sie an einem Wettbewerb oder an anderen Werbekampagnen über un",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "12",
+    "clause_text_truncated": "16.2 Im Geschäftsverkehr mit Kaufleuten, Unternehmern, juristischen Personen des öffentlichen Rechts und Privatrechts sowie sonstigen Personen, die ni",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "13",
+    "clause_text_truncated": "8.2 <<NAME>> versendet die Produkte erst nach Erhalt der Bestätigung der Zahlung des Geschuldeten Gesamtbetrages durch den Nutzer. Das Risiko für den ",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  },
+  {
+    "clause_id": "14",
+    "clause_text_truncated": "(1) Die Kunden können den Kaufpreis per Vorkasse/Banküberweisung oder per Ratenkauf (Finanzierung durch die Santander Consumer Bank) leisten.",
+    "prediction": "VALID",
+    "confidence": 0.64,
+    "primary_statute": null,
+    "reasoning": "No clear blacklist trigger requiring binary void classification is explicit from the clause text in isolation; overall structure appears operational or context-dependent.",
+    "substitution": null
+  }
+]

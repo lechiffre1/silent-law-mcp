@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "465",
+    "clause_text_truncated": "2. Die <<NAME>> haftet unbeschränkt für Schäden, die von der <<NAME>> oder einem gesetzlichen Vertreter oder Erfüllungsgehilfen der <<NAME>> vorsätzli",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "466",
+    "clause_text_truncated": "11.6-bis Der Nutzer, der ein Produkt (nach Maßgabe des untenstehenden Art. 16) per <<NAME>> erworben hat, kann vor Ablauf der Widerrufsfrist:",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "467",
+    "clause_text_truncated": "6.2. Die anfallenden Versandkosten sind nicht im Kaufpreis enthalten. Sie sind über eine entsprechend bezeichnete Schaltfläche auf unserer Internetprä",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "468",
+    "clause_text_truncated": "(1) Bei leicht fahrlässigen Pflichtverletzungen beschränkt sich die Haftung auf den nach Art der Ware vorhersehbaren, vertragstypischen, unmittelbaren",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "469",
+    "clause_text_truncated": "Bitte loggen Sie sich ein und folgen Sie den Anweisungen in „Mein Konto > Rückgaben“. Sollten Sie nicht über ein example.com Kundenkonto verfügen, ver",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "470",
+    "clause_text_truncated": "Bei der Bestellung von Waren, die nach Kundenspezifikation angefertigt wurden gilt im Hinblick auf die Abnahme der Ware folgendes: Übernimmt der Kunde",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "471",
+    "clause_text_truncated": "Weitere Informationen zur Zahlung finden Sie auf unserer Hilfeseite Zahlung.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "472",
+    "clause_text_truncated": "Ist das von Ihnen bestellte Produkt bei uns nicht verfügbar, weil wir von unserem zuverlässigen Lieferanten ohne eigenes Verschulden trotz Aufgabe ein",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "473",
+    "clause_text_truncated": "9.7 Um die Sicherheit der Zahlung auf der Webseite zu gewährleisten und eventuellen Betrug zu verhindern, behält sich <<NAME>> das Recht vor, beim Nut",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "474",
+    "clause_text_truncated": "3.5 Bei Auswahl der Zahlungsart \"PayPal\" erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "475",
+    "clause_text_truncated": "(4) Eine Verpflichtung zur Aufstellung und/oder Montage besteht nur im Falle der gesonderten Bestellung zu den im Online-Shop mitgeteilten Kosten.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "476",
+    "clause_text_truncated": "Die Website von <<NAME>> Europe wird in den Niederlanden betrieben und entspricht den niederländischen Datenschutzvorschriften. Die Website ist bei de",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "477",
+    "clause_text_truncated": "5. Als technische Dienstleisterin und Dienstleisterin zur Überprüfung Ihrer Kreditwürdigkeit bei einem Kauf auf Rechnung oder einer Ratenzahlung oder ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "478",
+    "clause_text_truncated": "Wer es noch genauer wissen möchte, der kann weitere Infos in unserer Datenschutzerklärung finden.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "479",
+    "clause_text_truncated": "Mit dem Ausfüllen und Absenden des Anmeldeformulars gibst du ein Angebot auf Abschluss eines Teilnahmevertrages bei <<NAME>> Fitness ab. Erst mit der ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

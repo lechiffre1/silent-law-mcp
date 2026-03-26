@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "555",
+    "text": "Das Widerrufsrecht besteht nicht bei Lieferung von\r\nWaren, die nach Ihren Kundenspezifi kationen\r\nangefertigt werden oder auf Ihre persönlichen\r\nBedürfnisse zugeschnitten sind.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "556",
+    "text": "(5) Die Abtretung von Mängelansprüchen gegenüber <<NAME>> ist ausgeschlossen, es sei denn der Kunde ist Verbraucher.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "557",
+    "text": "Der Verkäufer hat sich den Trusted Shops Qualitätskriterien unterworfen, die im Internet unter http://www.trustedshops.de/shopbetreiber/qualitaetskriterien.html einsehbar sind.",
+    "expected_void": 0,
+    "topics": [
+      "codeOfConduct"
+    ]
+  },
+  {
+    "clause_id": "558",
+    "text": "(2) Der Kunde kann sein vertragliches Rückgaberecht binnen 16 Tagen (im Folgenden Rückgabefrist) ausüben.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "559",
+    "text": "5.2 Der <<NAME>> und die <<NAME>>, ihre gesetzlichen Vertreter oder ihre Erfüllungsgehilfen haften nur bei Vorsatz oder grober Fahrlässigkeit. Bei der Verletzung vertragswesentlicher Pflichten besteht die Haftung auch bei einfacher Fahrlässigkeit, jedoch begrenzt auf den vorhersehbaren, vertragstypischen Schaden. Ansprüche für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit sowie nach dem Produkthaftungsgesetz bleiben von vorstehenden Beschränkungen unberührt.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "560",
+    "text": "1. Diese Allgemeine Geschäftsbedingungen (AGB) gelten für sämtliche Verträge zwischen der <<NAME>>. KG (nachfolgend „Verkäufer“) und ihren Kunden (nachstehend „Käufer“), die über die auf der Online-Plattform example.com angebotenen Waren und Dienstleistungen zustande kommen. Der Verkäufer ist für alle Bestellungen, die im Online Shop oder über die Beratungshotline ausgelöst werden, der Vertragspartner des Käufers.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "561",
+    "text": "2.5.     Wir behalten uns das Recht vor, Identitäts- und Bonitätsprüfungen durchzuführen, um Betrug zu verhindern.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "562",
+    "text": "2.8 Für den Vertragsschluss steht ausschließlich die deutsche Sprache zur Verfügung.",
+    "expected_void": 0,
+    "topics": [
+      "contractLanguage"
+    ]
+  },
+  {
+    "clause_id": "563",
+    "text": "Fax:\r\n00 00 12345678",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "564",
+    "text": "10.15 Die Zustimmung zur Neuen Lieferfrist oder seine Wahl in den Fällen der Artikel 10.12 (iii) und (iv) muss der Nutzer der <<NAME>> unverzüglich per E-Mail Adresse laut folgendem Art. 15 mitteilen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "565",
+    "text": "11.6.-ter Für die Ausübung des Widerrufsrechts und die Rückgabe eines Produkts in der Zugelassenen Boutique von TOD’S gilt Folgendes, wenn der Nutzer das Widerrufsrecht für das Produkt nach vorstehendem Art. 11.6-bis bereits ausgeübt hat oder auszuüben beabsichtigt:",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "566",
+    "text": "Sind in Ihrer Bestellung Speditionsversandartikel enthalten, ergeben sich die Versandkosten durch den Wert des Warenkorbes. Die Versandkosten für Paketversandartikel entfallen in diesem Fall. Die Versandkosten können Sie Ihrem Warenkorb entnehmen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "567",
+    "text": "Die Darstellung unserer Produkte in unserem Internetauftritt beinhaltet lediglich eine Aufforderung an den Kunden zur Abgabe eines Vertragsangebotes. Indem der Kunde eine Bestellung absendet, gibt er ein Angebot im Sinne des § 145 BGB ab. Der Kunde erhält eine Bestätigung des Empfangs der Bestellung per E-Mail.\r\n\r\nDer Vertrag mit uns kommt zustande, wenn wir das Angebot des Kunden innerhalb von 2 Werktagen nach Absenden der Bestellung schriftlich oder in Textform annehmen. Maßgeblich ist insoweit der Zeitpunkt des Zuganges der Annahmeerklärung beim Kunden.\r\n\r\nWerktag ist jeder Kalendertag, der nicht Sonntag oder bundesweit geltender gesetzlicher Feiertag ist.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "568",
+    "text": "4. Die Verfahren bei den einzelnen Zahlungsarten gestalten sich wie folgt:",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "569",
+    "text": "Die genauen Liefertermine ergeben sich aus den Lieferzeiten in den Artikelbeschreibungen. Bei Lieferverzögerungen werden wir Sie umgehend informieren.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  }
+]

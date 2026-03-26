@@ -190,6 +190,8 @@ def _convert_void_to_indicative(vr: ValidationResult) -> ValidationResult:
         severity=vr.severity,
         needs_review_reason=b2b_note_en,
         confidence=vr.confidence,
+        extraction_confidence=vr.extraction_confidence,
+        verdict_confidence=vr.verdict_confidence,
         checks_performed=vr.checks_performed,
     )
 
@@ -256,6 +258,8 @@ def check_clause_with_data(
                 f"Note: threshold is provisional and uncalibrated."
             ),
             confidence=extraction_confidence,
+            extraction_confidence=extraction_confidence,
+            verdict_confidence=extraction_confidence,
             checks_performed=["extraction_confidence_check"],
         ))
         return result
@@ -384,6 +388,8 @@ def check_clause_with_data(
                         f"Manual review required."
                     ),
                     confidence=0.4,
+                    extraction_confidence=extraction_confidence,
+                    verdict_confidence=extraction_confidence,
                     checks_performed=[f"{key}_required_params_missing: {', '.join(missing)}"],
                 ))
                 continue
@@ -403,6 +409,8 @@ def check_clause_with_data(
                         f"Data coercion to {model_class.__name__} failed. Manual review required."
                     ),
                     confidence=0.3,
+                    extraction_confidence=extraction_confidence,
+                    verdict_confidence=extraction_confidence,
                     checks_performed=[f"{key}_data_coercion_failed"],
                 ))
                 continue
@@ -415,6 +423,13 @@ def check_clause_with_data(
             # Add prohibition context to checks_performed if not already set
             if not vr.checks_performed:
                 vr.checks_performed = [key]
+
+            # Populate verdict_confidence from extraction_confidence.
+            # For Tier 1 (deterministic rules), rule match is certain —
+            # the only uncertainty source is extraction quality.
+            if extraction_confidence is not None:
+                vr.extraction_confidence = extraction_confidence
+                vr.verdict_confidence = extraction_confidence
 
             # P1 Fix 1f: Annotate if "soweit gesetzlich zulässig" detected
             if has_soweit and vr.status == ComplianceStatus.VOID:

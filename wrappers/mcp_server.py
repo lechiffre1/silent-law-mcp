@@ -145,9 +145,12 @@ def check_clause(
     Returns JSON with: status (VALID/VOID/NEEDS_REVIEW/INDICATIVE_VIOLATION),
     violations, substitution rules, and full audit trail.
 
+    Note: For reliable, reproducible results, the calling LLM should use temperature=0
+    for clause extraction before invoking this tool.
+
     Example usage by an LLM:
     1. Read the clause text
-    2. Use EXTRACT_WARRANTY_CLAUSE_PROMPT to extract structured data
+    2. Use EXTRACT_WARRANTY_CLAUSE_PROMPT to extract structured data (temperature=0)
     3. Call check_clause with the extracted data JSON
     4. Report violations to the user with statutory citations
     """
@@ -266,6 +269,9 @@ def check_contract(
 
     If clauses_json is empty, returns the extraction prompts to guide Phase 1.
     If clauses_json is populated, runs Phase 2 and returns the compliance report.
+
+    Note: For reliable, reproducible results, the calling LLM should use temperature=0
+    for clause extraction before invoking this tool.
 
     IMPORTANT: Never make a compliance determination yourself.
     Always pass extracted data to this tool and let the validators decide.

@@ -1,0 +1,59 @@
+Clause 645: "Die gelieferte Ware bleibt bis zur vollständigen Bezahlung des Kaufpreises unser Eigentum."
+
+Clause 646: "7.1 Verbrauchern steht vorbehaltlich der Regelung unter Ziff. 7.2 ein Widerrufsrecht nach folgender Maßgabe zu:
+
+Widerufsbelehrung
+
+Widerrufsrecht
+
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Ware in Besitz genommen haben bzw. hat. Sofern Sie mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt haben, die getrennt geliefert werden, beginnt die Widerrufsfrist an dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (<<NAME>>, Kundenservice <<NAME>>, <<STRASSE>> 3, 000000 <<STADT>>, Telefon: 00 00 12345678, Email: hello@example.com) mittels einer eindeutigen Erklärung (z.B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür  am Ende der Seite beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."
+
+Clause 647: "3. Ist der Kunde Unternehmer, muss dieser seinen nach §§ 377 ff HGB geschuldeten Untersuchungs- und Rügeobliegenheiten ordnungsgemäß und unverzüglich nachkommen. Erkannte und erkennbare Mängel sind schriftlich zu rügen. Unterbleibt eine Rüge, gilt die Ware als vertragsgemäß anerkannt, es sei denn, der Fehler war auch bei der Prüfung mit zumutbarer Sorgfalt nicht erkennbar."
+
+Clause 648: "1.1 Die Vertragsabwicklung und Lieferung erfolgen ausschließlich nach Maßgabe der vorliegenden AGB, die sämtlichen Angeboten auf den <<NAME>> Domains zugrunde liegen. Den nachfolgenden Bestimmungen entgegenstehende oder abweichende Allgemeine Geschäftsbedingungen finden keine Anwendung. "
+
+Clause 649: "8.8 Der Aktionsgutschein wird nicht erstattet, wenn der Kunde die mit dem Aktionsgutschein ganz oder teilweise bezahlte Ware im Rahmen seines gesetzlichen Widerrufsrechts zurückgibt."
+
+Clause 650: "1.7.1 Sofern nicht anders vereinbart, erfolgt die Lieferung der Ware von unserem Lager an die von Ihnen angegebene Adresse. Weitere Angaben finden Sie bei unseren Versandinformationen."
+
+Clause 651: "3.3 Sämtliche Forderungen des Verkäufers sind vorbehaltlich einer anderweitigen schriftlichen Vereinbarung sofort und ohne Abzug fällig und zahlbar.
+ "
+
+Clause 652: "2.2 Bei einer telefonischen Bestellung erfolgt durch den Mitarbeiter von <<NAME>>. KG nur eine mündliche Eingangsbestätigung, welcher eine weitere Eingangsbestätigung per E-Mail folgt. Der Vertrag kommt erst durch ein Bestätigungsschreiben per Post oder per E-Mail zu Stande."
+
+Clause 653: "(12) Sofern Sie auf Grund Ihrer besonderen Vereinbarung mit uns oder aufgrund gesetzlicher Bestimmungen von dem Kaufvertrag zurücktreten, die Ware retournieren, Preisminderung geltend machen oder sonstige Gründe haben, ihre Zahlung ganz oder teilweise nicht leisten zu müssen, wird die Bank in diesem Fall die Forderung gegen Sie wieder an uns zurück übertragen. Mit uns ist sodann eine endgültige Vereinbarung über die Zahlung zu treffen, oder die Rückabwicklung vorzunehmen."
+
+Clause 654: "<<NAME>> haftet nicht für Ticketverlust oder verspätete Zustellung aufgrund von zu kurzem Buchungsvorlauf oder fehlerhaft eingegebener Lieferadresse. "
+
+Clause 655: "Folgen des Widerrufs
+Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+
+Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden. Sie tragen die unmittelbaren Kosten der Rücksendung der Waren, wenn der Preis der zurückzusendenden Ware einen Betrag von 40 Euro nicht übersteigt. Anderenfalls ist die Rücksendung für Sie kostenfrei. Nicht paketversandfähige Sachen werden bei Ihnen auf unsere Kosten abgeholt.
+
+Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist."
+
+Clause 656: "1.2?Für Verträge über die Lieferung von Gutscheinen gelten diese AGB entsprechend, sofern insoweit nicht ausdrücklich etwas Abweichendes geregelt ist."
+
+Clause 657: "1.1    Die nachfolgenden Allgemeinen Geschäftsbedingungen gelten für alle        Geschäftsbeziehungen zwischen der <<NAME>>, D-000000 <<STADT>><<NAME>> (nachfolgend „<<NAME>>“) und Ihnen als Kunden (nachfolgend auch „Kunde“), die über unseren Online-Shop (example.com) angebahnt und abgewickelt werden. Maßgebend sind die Allgemeinen Geschäftsbedingungen in ihrer zum Zeitpunkt der jeweiligen Bestellung gültigen Fassung."
+
+Clause 658: "2.8 Sie haben uns über Änderungen Ihres Namens sowie der angegebenen Adresse oder Ihrer angegebenen Kommunikationsdaten unverzüglich zu informieren. Im Falle einer Namensänderung muss der Änderungsmitteilung ein Identitätsnachweis (z.B. Ausweiskopie) beigefügt werden."
+
+Clause 659: "Widerrufsrecht
+Sie haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+Die Widerrufsfrist beträgt 14 Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns
+
+<<NAME>> GmbH
+<<STRASSE>> 20
+000000 <<STADT>>
+Tel: 00 00 12345678
+Fax 00 00 12345678
+hello@example.com
+mittels einer eindeutigen Erklärung (z. B. mit unserem Retouren<<NAME>>l, einen mit der Post versandten Brief, Telefon, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das  Muster-Widerrufsformular verwenden, was jedoch nicht vorgeschrieben ist.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."

@@ -1,0 +1,43 @@
+Clause 165: "1.7.3 Die Ware bleibt bis zur vollständigen Zahlung des Kaufpreises unser Eigentum."
+
+Clause 166: "§ 4.4
+Dies gilt insbesondere wenn Medien mit folgenden Inhalten an <<NAME>> übersendet werden:
+illegale, Gewalt verherrlichende Darstellungen
+Volksverhetzende Darstellungen oder Parolen
+rassistische Inhalte
+Propagandamittel sowie Kennzeichen von als verfassungswidrig eingestufter Parteien und Organisationen oder ihrer Nachfolgeorganisationen
+Anleitungen oder Aufruf zu Straftaten
+pornographische Vorlagen
+sexueller Missbrauch von Minderjährigen
+sexueller Handlungen mit Tieren
+diskriminierende Materialien hinsichtlich Rasse, Geschlecht, Religion, Nationalität, Behinderung, sexueller Neigung oder Alter"
+
+Clause 167: "12.1 WAS SIND PERSONENBEZOGENE DATEN? DER BEGRIFF " PERSONENBEZOGENE DATEN" BEZEICHNET ALLE INFORMATIONEN, DIE ES ERMÖGLICHEN, EINE NATÜRLICHE PERSON DIREKT ODER INDIREKT ZU IDENTIFIZIEREN, ALSO Z.B: NAME, POSTANSCHRIFT, TELEFONNUMMER, E-MAIL-ADRESSE ODER IP-ADRESSE, GEBURTSDATUM USW."
+
+Clause 168: "Es ist wichtig, dass Sie folgende Regeln für die Rückgabe von einem oder mehreren Produkten einhalten:     1. Legen Sie das oder die Produkte, das oder die zurückgegeben werden sollen, in die Originalverpackung und verpacken Sie diese gut in einem Karton oder mit Packpapier, um das oder die Produkte und die Originalverpackung zu schützen.  Wichtig: Das Paket muss verschlossen und mit Klebeband gesichert werden.     1. Kleben Sie das Rücksendelabel, das der an Sie gerichteten Sendung beigelegt war, auf Ihr Rücksendepaket oder wenden Sie sich an unser Kundendienstteam, wenn Sie ein neues Rücksendelabel benötigen.    2. Falls Sie die Rückgabe per Kurier durchführen: Lassen Sie den Kurier seinen Namen und seine Unterschrift auf den entsprechenden Abschnitt Ihres Rücksendelabels schreiben und verwahren Sie dieses bei Ihren Unterlagen. Die Unterschrift des Kuriers weist nach, dass er das oder die Produkte erhalten hat. Normalerweise können Sie Ihre Rücksendung über die Tracking Number verfolgen, die auf dem Rücksendelabel genannt ist. "
+
+Clause 169: "3. Die in Ziffer 2. genannten Verjährungsfristen gelten nicht für Schadensersatzansprüche im Falle des Vorsatzes oder bei arglistigem Verschweigen eines Mangels oder soweit example.com eine Garantie für die Beschaffenheit des Liefergegenstandes übernommen hat. Sie gelten außerdem nicht für Schadensersatzansprüche wegen Sachmängeln in den Fällen der Verletzung des Lebens, des Körpers oder der Gesundheit, bei Ansprüchen nach dem Produkthaftungsgesetz, bei einer grob fahrlässigen Pflichtverletzung oder bei schuldhafter Verletzung wesentlicher Vertragspflichten. Wesentliche Vertragspflichten sind solche vertraglichen Pflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrages überhaupt erst ermöglicht und auf deren Einhaltung der Vertragspartner regelmäßig vertrauen darf, und deren Verletzung auf der anderen Seite die Erreichung des Vertragszwecks gefährdet."
+
+Clause 170: "5.3 <<NAME>>. KG ist zu Teilleistungen berechtigt, soweit dies dem Käufer zumutbar ist."
+
+Clause 171: "11.9 Falls der Widerruf nicht im Einklang mit den anwendbaren Vorschriften erfolgt, führt er nicht zur Auflösung des Vertrages und folglich zu keinem Erstattungsanspruch. <<NAME>> wird den Nutzer innerhalb von fünf Arbeitstagen ab Erhalt der Produkte über die Ablehnung des Widerrufsantrags informieren. Sofern das Produkt bereits bei <<NAME>> angekommen ist, bleibt es bei Letzterem und steht dem Nutzer dort zur Abholung zur Verfügung, welche auf Kosten und in Verantwortung des Nutzers erfolgen muss."
+
+Clause 172: "(4) Die gesetzlichen Mängelansprüche des Kunden bleiben im Falle des Bestehens oder Erwerbs einer Garantie für die bestellte Ware unberührt."
+
+Clause 173: "6.4. Soweit bei den einzelnen Zahlungsarten nicht anders angegeben, sind die Zahlungsansprüche aus dem geschlossenen Vertrag sofort zur Zahlung fällig."
+
+Clause 174: "Die Mängelhaftung richtet sich nach der Regelung "Gewährleistung" in unseren Allgemeinen Geschäftsbedingungen (Teil I).
+
+Diese AGB und Kundeninformationen wurden von den auf IT-Recht spezialisierten Juristen des Händlerbundes erstellt und werden permanent auf Rechtskonformität geprüft. Die <<NAME>> garantiert für die Rechtssicherheit der Texte und haftet im Falle von Abmahnungen. Nähere Informationen dazu finden Sie unter: https://example.com/agb-service
+
+letzte Aktualisierung: 07.12.2017"
+
+Clause 175: "3.2 Angebote und damit die Möglichkeit zum Vertragsschluss werden ausschließlich in deutscher Sprache angeboten."
+
+Clause 176: "Alle Mitteilungen, die Sie an uns senden, sollten vorzugsweise über unser Webformular an uns übermittelt werden. Vorbehaltlich der Bestimmungen in obiger Klausel 22 und sofern nicht anders festgelegt, können wir Ihnen Mitteilungen entweder per E-Mail oder durch Zustellung an Ihre Postanschrift, die Sie uns bei Aufgabe einer Bestellung übermittelt haben, zukommen lassen."
+
+Clause 177: "Lieferung der Geschenkkarte <<NAME>> liefert die Geschenkkarte bei Bestellung im Online Shop an jede Adresse in Deutschland per Post. Die Lieferzeit beträgt im Normalfall ca. 2-3 Werktage nach dem Eingang der Bestellung. Die e-Geschenkkarte wird Ihnen innerhalb weniger Minuten per E-Mail zugesandt."
+
+Clause 178: "1.2 Verbraucher ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können. Unternehmer ist eine natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt."
+
+Clause 179: "Diese Bedingungen gelten, ebenso wie die weiteren Bestimmungen dieser allgemeinen Geschäftsbedingungen, für Sie, wenn Sie einen Kauf tätigen und den Service „Schnelllieferung“ in Anspruch nehmen konnten."

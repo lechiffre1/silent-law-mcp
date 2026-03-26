@@ -1,0 +1,60 @@
+Clause 255: "(4) Gutscheine gelten nicht für Produkte der Marken Cube, <<NAME>>, Endura, Ghost, Trek, ORBEA, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, <<NAME>>, Haibike, <<NAME>>, Koga, <<NAME>>, <<STADT>>, <<STADT>>, <<STADT>>, <<STADT>>."
+
+Clause 256: "Insbesondere bei Schäden an den von uns gelieferten Produkten und der Abwicklung von Gewährleistungsfällen sind wir bestrebt, friedlich und im vertrauensvollen Zusammenwirken mit Ihnen eine allseits befriedigende Lösung zu finden. Mit den nachstehend darzustellenden Abweichungen halten wir die gesetzlichen Regelungen für gut und ausreichend. Wir bitten Sie, uns offensichtliche Mängel der Ware innerhalb von zwei Wochen nach Empfang schriftlich oder in Textform anzuzeigen. Ihre Gewährleistungsrechte als unser Kunde bleiben davon natürlich unberührt. Für bei uns erworbene Neuwaren räumen wir eine Gewährleistung von zwei Jahren ab Ablieferung der Ware ein. Bei Gebrauchtgeräten beträgt die Haftungsdauer für Gewährleistungsansprüche ein Jahr ab Ablieferung der Ware. Dies gilt nicht, wenn uns grobes Verschulden vorwerfbar ist, im Falle von uns zurechenbaren Körper- und Gesundheitsschäden und bei Verlust des Lebens von Ihnen sowie bei Verletzung einer wesentlichen Vertragspflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Vertragspartner regelmäßig vertrauen darf. Im Übrigen gelten für die Gewährleistung von Gebrauchtgeräten die gesetzlichen Bestimmungen, insbesondere die zweijährige Verjährungsfrist. Eine Nacherfüllung stellt kein Anerkenntnis i. S. d. § 212 BGB dar. "
+
+Clause 257: "13.2 In sonstigen Fällen haften wir – soweit in Nummer 13.3 nicht abweichend geregelt – nur bei Verletzung einer Vertragspflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung Sie als Kunde regelmäßig vertrauen dürfen (so genannte Kardinalpflicht), und zwar beschränkt auf den Ersatz des vorhersehbaren und typischen Schadens. In allen übrigen Fällen ist unsere Haftung vorbehaltlich der Regelung in Nummer 13.3 ausgeschlossen."
+
+Clause 258: "1.4 Der Kunde erklärt mit seiner Bestellung, dass er das 18. Lebensjahr vollendet hat. "
+
+Clause 259: "5.1 Für die Abgabe seines Angebots über das Online-Bestellformular des Verkäufers muss der Kunde folgende technische Schritte durchlaufen:"
+
+Clause 260: "Widerrufsrecht
+
+Sie haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu  widerrufen. Die Widerrufsfrist beträgt 14 Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns
+<<NAME>>. KG
+<<STRASSE>> <<STADT>>
+Telefon: 00 00 12345678
+Telefax: 00 00 12345678
+<<NAME>>-Mail: hello@example.com
+mittels einer eindeutigen <<NAME>>rklärung (z.B. über unser Widerrufsformular zum Ausdrucken, ein mit der Post versandter Brief, Telefax, <<NAME>>- Mail über Ihren <<NAME>>ntschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
+
+Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen 14 Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung <<NAME>>ntgelte berechnet.
+
+Wir können die Rückzahlung verweigern, bis wir die Waren, die normal mit der Post zurückgesandt werden können, wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist. Sie haben die Waren , die normal mit der Post zurückgesandt werden können ,unverzüglich und in jedem Fall spätestens binnen 14 Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn sie die Waren vor Ablauf der Frist von 14 Tagen absenden.
+
+Waren, die nicht normal mit der Post zurückgesandt werden können, holen wir ab.
+
+Wir tragen die Kosten der Rücksendung der Waren.
+
+Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, <<NAME>>igenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist."
+
+Clause 261: "Bist du Unternehmer, dann gilt deutsches Recht unter Ausschluss des UN-Kaufrechts.
+
+Bist du Kaufmann im Sinne des Handelsgesetzbuches, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen, ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus Vertragsverhältnissen zwischen uns und dir unser Geschäftssitz."
+
+Clause 262: "3. Ausschluss des Widerrufsrechts
+Das Widerrufsrecht besteht nicht bei folgenden Verträgen:
+1. Verträge zur Lieferung von Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist oder die eindeutig auf die persönlichen Bedürfnisse des Verbrauchers zugeschnitten sind,
+2. Verträge zur Lieferung versiegelter Waren, die aus Gründen des Gesundheitsschutzes oder der Hygiene nicht zur Rückgabe geeignet sind, wenn ihre Versiegelung nach der Lieferung entfernt wurde,
+3. Verträge zur Lieferung von Ton- oder Videoaufnahmen oder Computersoftware in einer versiegelten Packung, wenn die Versiegelung nach der Lieferung entfernt wurde,
+4. Verträge zur Lieferung von Waren, wenn diese nach der Lieferung auf Grund ihrer Beschaffenheit untrennbar mit anderen Gütern vermischt wurden."
+
+Clause 263: "7.2 Gegenüber Unternehmern behält sich der Verkäufer bis zur vollständigen Begleichung aller Forderungen aus einer laufenden Geschäftsbeziehung das Eigentum an der gelieferten Ware vor."
+
+Clause 264: "17.1
+Diese Plattform soll dem Austausch und der Kommunikation von Radfahrern dienen. Daher erwarten wir von allen Usern einen respektvollen Umgang."
+
+Clause 265: "7. Der Verkäufer behält sich vor, den Umfang der Bestellung zu kürzen, sofern diese handelsübliche Mengen übersteigt. Dies gilt auch für das Bestellen durch mehrere Einzelaufträge oder über verschiedene Konten, welche die gleiche Zahlungsadresse aufweisen. Handelsübliche Mengen sind Mengen, die im Einzelhandel als gewöhnlich betrachtet werden.
+
+Im Rahmen des Erwerbs von Möbeln, muss der Käufer stets einen ebenen, sicheren Stand sowie bestmöglich eine korrekte Wandbefestigung sicherstellen, insbesondere um einer möglichen Kippgefahr vorzubeugen. Es empfiehlt sich, die Montage wandbefestigter Möbel von Fachmonteuren ausführen zu lassen, insbesondere vor dem Hintergrund unterschiedlicher Wandbeschaffenheiten."
+
+Clause 266: "Die folgenden allgemeinen Geschäftsbedingungen (nachfolgend: die „AGB“) finden Anwendung zwischen Ihnen und der <<NAME>>, <<NAME>> (Registernummer: 256444872) (nachfolgend: die <<NAME>>s; bzw. „wir“) und gelten für jede Nutzung der Webseite von <<NAME>>s (example.com) und für hierüber getätigte Bestellungen sowie ferner für Bestellungen über Telefon, E-Mail oder Live Chat mit dem Kundenservice-Team von <<NAME>> (nachfolgend zusammen: die „Website“)."
+
+Clause 267: "Wenn Sie sich im Hinblick auf einen Kauf bei uns (<<NAME>> (GmbH & Co KG)) im Verzug befinden, behalten wir uns vor, für jede Mahnung als Ersatz für den entstandenen Schaden pauschal 1,25 € als Verzugsschaden zu berechnen; Ihnen steht jeweils der Nachweis frei, dass uns kein oder nur ein geringerer Schaden entstanden ist. Im Übrigen können wir Ihnen gesetzliche Verzugszinsen in Höhe von fünf Prozentpunkten über dem Basiszinssatz berechnen."
+
+Clause 268: "Verbrauchern steht das gesetzliche Widerrufsrecht wie in der Widerrufsbelehrung beschrieben zu. Unternehmern wird kein freiwilliges Widerrufsrecht eingeräumt."
+
+Clause 269: "17.3
+Bitte posten Sie keine Inhalte und führen Sie keine Handlungen durch, welche die Rechte einer anderen Person oder das Gesetz verletzen."

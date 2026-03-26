@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "360",
+    "text": "a) Wir behalten uns das Eigentum an der Ware bis zum vollständigen Ausgleich aller Forderungen aus der laufenden Geschäftsbeziehung vor. Vor Übergang des Eigentums an der Vorbehaltsware ist eine Verpfändung oder Sicherheitsübereignung nicht zulässig.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "361",
+    "text": "Die Firma <<NAME>> räumt dem Kunden unabhängig und neben dem Widerrufsrecht aus § 6 und § 7 ein 100-tägiges Rückgaberecht ab Lieferung der Ware ein. Dieses Rückgaberecht besteht nur bei nicht in Gebrauch genommener Ware. Soweit der Kunde eine \"Prüfung der Beschaffenheit, der Eigenschaften und der Funktionsweise\" der Ware nach § 6 und § 7 vorgenommen hat, gilt dies nicht als Ingebrauchnahme. ",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "362",
+    "text": "16.4 Für den per <<NAME>> durchgeführten Kauf gelten die speziellen Bedingungen für den Kauf per <<NAME>> nach den vorliegenden Allgemeinen Verkaufsbedingungen und nach vorliegendem Artikel, und insbesondere die Klauseln zur Bezahlung, Lieferung und zum Widerruf im Fall eines Kaufs per <<NAME>> (nach den folgenden Artikeln 16.5 bis 16.7 und den obigen Artikeln 11.6-bis und 11.6-ter).",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "363",
+    "text": "Elektro- und Elektronikgeräte dürfen nicht über den Hausmüll entsorgt werden. Sie können Ihre Elektro-Altgeräte kostenlos bei einer der kommunalen Sammelstellen abgeben.",
+    "expected_void": 0,
+    "topics": [
+      "disposal"
+    ]
+  },
+  {
+    "clause_id": "364",
+    "text": "4.2 Bei Wahl der Zahlungsart Vorkasse wird der Kaufpreis sofort zur Zahlung fällig. Die Überweisungsdaten erhalten Sie direkt nach Eingang Ihrer Bestellung. Die Lieferzeiten verstehen sich ab Zahlungseingang. Bei Vorkasse können sich die Lieferzeiten daher je nach Verfügbarkeit des bestellten Artikels zum Zeitpunkt der Bezahlung verändern.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "365",
+    "text": "2.6 Ein Anspruch auf dauerhafte Erreichbarkeit der Webseiten oder Zugang zu den Daten oder weiteren angebotenen Services besteht nicht. Wir übernehmen keine Gewähr dafür, dass die Plattform oder Teile der Leistungen ständig zur Verfügung stehen. Uns obliegt keine Verpflichtung, Registrierungen oder Bestellungen von registrierten Kunden anzunehmen.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "366",
+    "text": "(1) Bei gänzlichem Widerruf des Kaufvertrags wird weder der Aktionsgutschein noch dessen Wert erstattet.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "367",
+    "text": "6.2.3 Bei der Zahlungsart Vorkasse hat der Kunde den Rechnungsbetrag innerhalb von zwei Wochen nach Zugang der Auftragsbestätigung auf das in der Rechnung angegebene Konto der <<NAME>> zu bezahlen. Sofern <<NAME>> bis zum Ablauf von zwei Wochen einen Zahlungseingang nicht feststellt, ist <<NAME>> berechtigt vom Vertrag zurückzutreten. <<NAME>> teilt dies dem Kunden mittels Stornierung des Auftrags per Email mit.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "368",
+    "text": "(1) Die nachstehenden Geschäftsbedingungen gelten für Verträge, die Sie mit uns als Anbieter (<<NAME>>) über die Internetseite example.com schließen. Soweit nicht anders vereinbart, wird der Einbeziehung gegebenenfalls von Ihnen verwendeter eigener Bedingungen widersprochen.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "369",
+    "text": "3. Barzahlung bei Abholung ist nicht möglich.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "370",
+    "text": "(2) Der Kunde verpflichtet sich, zur Herstellung der Fotoprodukte kein Bildmaterial hochzuladen, das Rechte Dritter, insbesondere Urheber-, Marken- oder Persönlichkeitsrechte, verletzt oder das gegen geltende Gesetze verstößt, insbesondere pornografische oder rechtsradikale Inhalte aufweist.",
+    "expected_void": 0,
+    "topics": [
+      "intellectualProperty"
+    ]
+  },
+  {
+    "clause_id": "371",
+    "text": "Schließlich kann es sein, dass Sie auf unserer eigenen Website Links zu anderen Websites finden. Unsere Datenschutzregelungen gelten nicht für diese anderen Websites. Wir können weder für den Content anderer Websites noch für die Betriebsweise der Websites von Dritten haftbar gemacht werden.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "372",
+    "text": "(2) Gerichtsstand für alle etwaigen Streitigkeiten und Erfüllungsort ist <<STADT>>, sofern der Kunde Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen ist.\r\n\r\nStand: August 2020",
+    "expected_void": 0,
+    "topics": [
+      "placeOfJurisdiction"
+    ]
+  },
+  {
+    "clause_id": "373",
+    "text": "2.6 Ein Kaufvertrag kommt dann zustande, wenn wir entweder das bestellte Produkt oder eine separate E-Mail über die Annahme Ihres Angebots an Sie versenden. Über Produkte, die nicht in der Versandbestätigung aufgeführt sind, kommt kein Kaufvertrag zustande.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "374",
+    "text": "Unsere Datenschutzhinweise, aus denen hervorgeht, wie wir Ihre Daten nutzen werden, können Sie unter Datenschutzhinweise einsehen. <<NAME>> Online-Shop wird personenbezogene Daten nur im Einklang mit den jeweils geltenden Datenschutzbestimmungen erheben, speichern und nutzen. Sie sichern uns zu, dass die von Ihnen gemachten Angaben richtig sind.\r\n\r\n\r\nWiderspruchsmöglichkeit\r\n\r\nSie können der Nutzung, Verarbeitung bzw. Übermittlung Ihrer Daten zu Marketingzwecken jederzeit durch Mitteilung an die nachfolgend genannten Adressen oder die nachfolgend genannte Telefonnummer widersprechen:\r\n\r\n<<NAME>> (<<NAME>> Online-Shop)\r\n<<STRASSE>> 5-43\r\n000000 <<STADT>> an der <<STADT>>\r\nDeutschland\r\nTelefon: 00 00 12345678 (Zeiten: Mo.-Fr.: 08 - 19 Uhr; zum Ortstarif)\r\nE-Mail: hello@example.com\r\n\r\nMöchten Sie eine Auskunft über Ihre bei uns gespeicherten Daten erhalten, so wenden Sie sich bitte telefonisch, schriftlich oder per E-Mail unter den vorgenannten Kontaktdaten an uns. Gerne beantworten wir Ihre Fragen zu unseren Datenschutzbestimmungen und freuen uns insbesondere, wenn Sie uns Ihre Anregungen zum Datenschutz mitteilen. Bitte verwenden Sie hierfür die nachfolgende E-Mail-Adresse unseres Datenschutzbeauftragten:\r\n\r\nE-Mail Datenschutz: hello@example.com\r\n\r\nWeitere Informationen über Art, Umfang und Zweck der Erhebung, Nutzung und Verarbeitung Ihrer Daten erhalten Sie in unseren Datenschutzbestimmungen.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  }
+]

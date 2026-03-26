@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "450",
+    "text": "Geben Sie bei Ihrer Bestellung die Kreditkartennummer und das Gültigkeitsdatum der Karte an. Wir akzeptieren Ihre Mastercard/Eurocard, VISA Card und American Express.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "451",
+    "text": "(3) Wir nehmen keine Prüfung der übermittelten Daten auf inhaltliche Richtigkeit vor und übernehmen insoweit keine Haftung für Fehler.",
+    "expected_void": 0,
+    "topics": [
+      "description"
+    ]
+  },
+  {
+    "clause_id": "452",
+    "text": "§ 10.1 Sofern eine bestellte Ware nicht lieferbar ist, weil wir von einem Lieferanten ohne unser Verschulden nicht rechtzeitig beliefert werden, obwohl dieser vertraglich dazu verpflichtet war (kongruentes Deckungsgeschäft), werden wir den Kunden unverzüglich über diesen Umstand sowie die voraussichtliche Dauer der Lieferverzögerung unterrichten. Dauert die Lieferverzögerung länger als zwei Wochen an, können beide Parteien vom Vertrag zurücktreten. Im Falle eines Widerrufs werden wir dem Kunden eventuell bereits geleistete Zahlungen unverzüglich erstatten.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "453",
+    "text": "a)  Als Beschaffenheit der Sache gelten nur unsere eigenen Angaben und die Produktbeschreibung des Herstellers als vereinbart, nicht jedoch sonstige Werbung, öffentliche Anpreisungen und Äußerungen des Herstellers.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "454",
+    "text": "§ 5.1\r\nWir weisen darauf hin, dass die Lieferung nur innerhalb Deutschlands mit <<NAME>> erfolgt und aus organisatorischen Gründen eine Erstattung der Umsatzsteuer durch uns nicht möglich ist.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "455",
+    "text": "3.1. Lieferungen aufgrund von Bestellungen aus diesem Onlineshop erfolgen ausschließlich an Adressen innerhalb Deutschlands. Kunden, die außerhalb der Bundesrepublik Deutschland ansässig sind, unterbreiten wir gerne individuelle Angebote unabhängig von dem Angebot dieses Onlineshops.\r\nKontaktieren Sie bitte direkt unser Servicecenter:\r\n\r\n<<NAME>> Online Shop Servicecenter: 00 00 12345678\r\n(zum Ortstarif, Mobilfunk ggf. abweichend)",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "456",
+    "text": "6.2.2 <<NAME>> akzeptiert im Rahmen der Zahlungsart Kreditkarte die Zahlungsdienste der Kreditkartenanbieter Mastercard, Visa und American Express. Der Rechnungsbetrag wird am Tag Ihrer Bestellung auf Ihrer Kreditkarte reserviert und am Tag der Versendung der Ware der Kreditkarte belastet.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "457",
+    "text": "Wesentlicher Bestandteil unserer Geschäftsphilosophie ist der Handel über das Medium Internet. Damit Ihre Bestellung auch reibungslos klappt, wollen wir es wie nachfolgend beschrieben halten: Unsere Darstellung von Waren im Internet bzw. in Printmedien stellt kein Angebot dar, sondern eine unverbindliche Aufforderung an Sie, diese Produkte bei uns zu bestellen. Ihre Bestellung der gewünschten Produkte über unsere Webseite, per E-Mail, Telefax, schriftlich, in Textform oder telefonisch ist ein rechtsverbindliches Angebot zum Abschluss eines Kaufvertrages. Wir werden Ihnen den Zugang Ihrer Bestellung unverzüglich bestätigen. Ein Vertrag kommt bei Vorkassebestellungen mit Zusendung der Bestellbestätigungs-E-Mail durch Cyberport zustande. Im Übrigen kommt ein Vertrag mit Zusendung der Versandbestätigungs-E-Mail zustande. Bitte beachten Sie, dass der Vertragstext bezüglich Ihrer Bestellung bei uns nicht gespeichert wird und nach Vertragsschluss nicht mehr abgerufen werden kann. Die Vertragssprache ist Deutsch. Bestellen Sie neben der Ware auch einen Mobilfunkvertrag, kommt dieser unmittelbar mit dem Mobilfunkbetreiber zustande; Cyberport ist lediglich Vermittler des Mobilfunkvertrags.",
+    "expected_void": 0,
+    "topics": [
+      "textStorage"
+    ]
+  },
+  {
+    "clause_id": "458",
+    "text": "4.    Der <<NAME>> Markt ist nicht bereit und nicht verpflichtet, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
+    "expected_void": 0,
+    "topics": [
+      "arbitration"
+    ]
+  },
+  {
+    "clause_id": "459",
+    "text": "Der Verkäufer hat dem Käufer die Sache frei von Sach- und Rechtsmängeln zu verschaffen. Die Sache ist frei von Sachmängeln, wenn sie bei Gefahrübergang die vereinbarte Beschaffenheit hat. Soweit die Beschaffenheit nicht vereinbart ist, ist die Sache frei von Sachmängeln, 1. wenn sie sich für die nach dem Vertrag vorausgesetzte Verwendung eignet, sonst 2. wenn sie sich für die gewöhnliche Verwendung eignet und eine Beschaffenheit aufweist, die bei Sachen der gleichen Art üblich ist und die der Käufer nach der Art der Sache erwarten kann.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "460",
+    "text": "4. Abweichungen in Struktur, Farbe, Form, Abmessungen, Gewicht sowie technische Änderungen gegenüber den Shopabbildungen und -angaben, ggf. auch zu früheren Lieferungen, sind möglich und bleiben vorbehalten, soweit diese in der Natur der verwendeten Materialien liegen und handelsüblich sind.",
+    "expected_void": 0,
+    "topics": [
+      "description"
+    ]
+  },
+  {
+    "clause_id": "461",
+    "text": "Sofern Sie Verbraucher im Sinne von § 13 BGB sind, steht Ihnen nach § 312g BGB oder § 355 BGB ein gesetzliches Recht zum Widerruf Ihrer Bestellung zu. <<NAME>> gewährt Ihnen das Widerrufsrecht nach § 312g Abs. 1 BGB auch in den in § 312g Abs. 2 BGB genannten Fällen.\r\n\r\nWelches Widerrufsrecht Ihnen zusteht, hängt davon ab ob ihre Bestellung auf ein Entgeltliches Teilzahlungsgeschäft (Ratenzahlung mit Zinsen) oder eine sonstige Bestellung (alle anderen Zahlarten inklusive ist.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "462",
+    "text": "4.2. Bei Lieferungen in Länder außerhalb der Europäischen Union können im Einzelfall weitere Kosten anfallen, die der Verkäufer nicht zu vertreten hat und die vom Kunden zu tragen sind. Hierzu zählen beispielsweise Kosten für die Geldübermittlung durch Kreditinstitute (z.B. Überweisungsgebühren, Wechselkursgebühren) oder einfuhrrechtliche Abgaben bzw. Steuern (z.B. Zölle). Solche Kosten können in Bezug auf die Geldübermittlung auch dann anfallen, wenn die Lieferung nicht in ein Land außerhalb der Europäischen Union erfolgt, der Kunde die Zahlung aber von einem Land außerhalb der Europäischen Union aus vornimmt.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "463",
+    "text": "(3) Für jede Lieferung fällt zusätzlich die dem Kunden vor Abgabe seiner Bestellung im Online-Shop mitgeteilte Versandgebühr an.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "464",
+    "text": "1.8.2 Bitte vermeiden Sie Beschädigungen und Verunreinigungen. Senden Sie die Ware bitte möglichst in Originalverpackung mit sämtlichem Zubehör und mit allen Verpackungsbestandteilen an uns zurück. Verwenden Sie ggf. eine schützende Umverpackung. Wenn Sie die Originalverpackung nicht mehr besitzen, sorgen Sie bitte mit einer geeigneten Verpackung für einen ausreichenden Schutz vor Transportschäden, um Schadenersatzansprüche wegen Beschädigungen infolge mangelhafter Verpackung zu vermeiden.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  }
+]

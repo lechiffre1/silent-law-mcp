@@ -1,0 +1,61 @@
+Clause 135: "Die Geschenkkarte wird Ihnen gesondert per Post zugesandt. Auch der Versand der Geschenkkarte(n) ist für Sie versandkostenfrei. Sie tragen das Transportrisiko. Alternativ zum Postversand können Sie im <<NAME>>, Online-Store auch die e-Geschenkkarte sofort erwerben, diese wird Ihnen nach wenigen Minuten per E-Mail zugesandt."
+
+Clause 136: "Die <<NAME>>. KG ist nicht bereit und verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+
+Clause 137: "Ferner kann die Zahlung auch mit dem Online-Zahlungsservice PayPal erfolgen. Der Käufer benötigt für Zahlungen mit PayPal nur ein kostenloses PayPal-Konto. Bei der Kontoanmeldung auf www.PayPal.de gibt der Käufer nur ein einziges Mal seine Finanzdaten ein - für jeden weiteren Bezahlvorgang braucht er sich dann nur noch in sein PayPal-Konto einloggen. Zahlungen sind für Käufer immer gebührenfrei und erfolgen aus dem Guthaben auf dem PayPal-Konto, per Lastschrift oder per im Konto hinterlegter Kreditkarte."
+
+Clause 138: "8.4 Bei einer Bestellung können auch mehrere Aktionsgutscheine eingelöst werden. Aktionsgutscheine können nicht gleichzeitig mit Geschenkgutscheinen eingelöst werden."
+
+Clause 139: "5. Der Kunde kann eine Ratenzahlungsvereinbarung abschließen. Wir kooperieren mit PayPal Ratenzahlung. bc beauftragt PayPal mit der Bonitätsprüfung und dem Antragsverfahren. Die Bonität des Kunden wird von PayPal in Echtzeit geprüft. Der Ratenzahlungsvertrag wird zwischen dem Kunden und bc abgeschlossen. bc tritt die Zahlungsforderung an PayPal ab und PayPal zieht die Forderung im eigenen Namen ein. Mit Abschluss der Ratenzahlungsvereinbarung wird der Kaufpreis gestundet und in Raten gezahlt. Die Zahlungen sind dem Zahlungsplan zu entnehmen, der dem Kunden im Antragsflow von PayPal aufgezeigt wird. Weitere Informationen zu PayPal Ratenzahlung findet der Kunde hier: www.paypal.de/ratenzahlung"
+
+Clause 140: "1. Ist auf einer Ware das nachfolgende Symbol einer durchgestrichenen Abfalltonne auf Rädern angebracht, ist die entsprechende Ware einer vom unsortierten Siedlungsabfall getrennten Erfassung zuzuführen."
+
+Clause 141: "9.6 Reicht das Guthaben eines Aktionsgutscheins für die Bestellung nicht aus, kann die Differenz mit den angebotenen Zahlungsmöglichkeiten ausgeglichen werden."
+
+Clause 142: "Retoure im Online-Store Im Retourenfall von Ware, die im Online-Shop erworben wurde, erstatten wir, abhängig vom eingesetzten Zahlungsmittel, den Retourenwert bei Rücksendung der Ware. Sofern Sie Waren mit einer Geschenkkarte bezahlt haben und diese Waren retourniert werden, erhalten Sie den zurückzuerstattenden Betrag als e-Geschenkkarte, die Sie per E-Mail erhalten. Diese können Sie ganz nach Wunsch entweder im <<NAME>> Online Shop oder in allen teilnehmenden <<NAME>> Stores (abrufbar unter <<NAME>> <<STADT>> Storefinder) einlösen. Ihre e-Geschenkkarte senden wir schnellstmöglich nach Retoureneingang an die E-Mail-Adresse, die Sie im Bestellauftrag angegeben haben. Wenn Sie beim Kauf zusätzlich zur Geschenkkarte den Rechnungskauf gewählt haben, erfolgt die Rückzahlung vorrangig durch die Entlastung der Rechnung. Wenn Sie beim Kauf zusätzlich zur Geschenkkarte Kreditkarte, Paypal, Vorauskasse oder Sofortüberweisung. gewählt haben, erhalten Sie vorrangig von uns die Rückzahlung in Form einer e-Geschenkkarte. "
+
+Clause 143: "4. Deutsch ist ausschließliche Vertragssprache."
+
+Clause 144: "(2) Zahlung per Rechnung und Finanzierung
+In Zusammenarbeit mit Klarna AB (publ), <<STADT>> 46, 111 34 <<STADT>>, Schweden, bieten wir Kunden in Deutschland zudem den Rechnungskauf und den Ratenkauf als Zahlungsoption an. Bitte beachten Sie, dass Klarna Rechnung und Klarna Ratenkauf nur für Verbraucher im Sinne des § 8 dieser AGB verfügbar sind und dass die Zahlung jeweils an Klarna zu erfolgen hat.
+
+Klarna Rechnung
+Beim Kauf auf Rechnung mit Klarna bekommen Sie immer zuerst die Ware und Sie haben immer eine Zahlungsfrist von 14 Tagen. Die vollständigen AGB zum Rechnungskauf für Lieferungen nach Deutschland finden Sie hier. Der Onlineshop erhebt beim Rechnungskauf mit Klarna eine Gebühr von 0,- € pro Bestellung.
+
+Klarna Ratenkauf
+Mit dem Finanzierungsservice von Klarna können Sie Ihren Einkauf flexibel in monatlichen Raten von mindestens 1/24 des Gesamtbetrages (mindestens jedoch 6,95 €) bezahlen. Weitere Informationen zum Klarna Ratenkauf einschließlich der Allgemeinen Geschäftsbedingungen und der europäischen Standardinformationen für Verbraucherkredite finden Sie hier.
+
+Datenschutzhinweis
+Klarna prüft und bewertet Ihre Datenangaben und pflegt bei berechtigtem Interesse und Anlass einen Datenaustausch mit anderen Unternehmen und Wirtschaftsauskunfteien. Ihre Personenangaben werden in Übereinstimmung mit den geltenden Datenschutzbestimmungen und entsprechend den Angaben in Klarnas Datenschutzbestimmungen für Deutschland behandelt."
+
+Clause 145: "<<NAME>> hat das Recht, die Daten im Falle einer Einstellung des Dienstes <<NAME>> Fitness im Einklang mit den geltenden Datenschutzbestimmungen an <<NAME>> zum Zwecke der Fortführung des Dienstes mit einem anderen Dienstleister zu übergeben."
+
+Clause 146: "Dieses von uns gewährte mangelunabhängige Umtausch- und Rückgaberecht gilt zusätzlich zu Ihren gesetzlichen Gewährleistungsansprüchen."
+
+Clause 147: "11.4 Bei einer Bestellung können auch mehrere Geschenkgutscheine eingelöst werden."
+
+Clause 148: "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+
+– An
+
+<<NAME>>. KG
+<<STRASSE>>
+D-000000 <<STADT>>
+Telefon: 00 00 12345678
+E-Mail: hello@example.com
+
+– Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)
+
+– Bestellt am (*)/erhalten am (*)
+
+– Name des/der Verbraucher(s)
+
+– Anschrift des/der Verbraucher(s)
+
+– Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)
+
+– Datum
+
+(*) Unzutreffendes streichen."
+
+Clause 149: "Richtlinie für Erstbestellungen Aus Sicherheitsgründen behält <<NAME>> sich das Recht vor, erstmalige Bestellungen an die verifizierte Rechnungsanschrift oder Geschäftsanschrift des Karteninhabers zu versenden. Um Verzögerungen beim Erhalt Ihrer Bestellung zu vermeiden, stellen Sie bitte sicher, dass Sie die korrekte, mit Ihrer Kredit-/Debitkarte verbundene Rechnungs- und Versandanschrift angeben, wenn Sie eine Bestellung aufgeben."

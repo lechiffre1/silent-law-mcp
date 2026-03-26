@@ -1,0 +1,102 @@
+{
+  "n": 3759,
+  "ground_truth_void": 174,
+  "ground_truth_valid": 3585,
+  "tp": 4,
+  "fp": 44,
+  "fn": 41,
+  "tn": 575,
+  "deferred": 3095,
+  "precision": 0.083,
+  "recall": 0.089,
+  "f1": 0.086,
+  "dangerous_miss_rate": 0.236,
+  "coverage_non_deferred": 0.177,
+  "overall_void_capture_including_deferred": 0.023,
+  "top_topic_stats": [
+    {
+      "topic": "payment",
+      "n": 641,
+      "void_gt": 38,
+      "pred_void": 2,
+      "deferred": 624
+    },
+    {
+      "topic": "conclusionOfContract",
+      "n": 557,
+      "void_gt": 33,
+      "pred_void": 0,
+      "deferred": 557
+    },
+    {
+      "topic": "withdrawal",
+      "n": 506,
+      "void_gt": 19,
+      "pred_void": 0,
+      "deferred": 506
+    },
+    {
+      "topic": "delivery",
+      "n": 475,
+      "void_gt": 34,
+      "pred_void": 0,
+      "deferred": 471
+    },
+    {
+      "topic": "warranty",
+      "n": 314,
+      "void_gt": 20,
+      "pred_void": 39,
+      "deferred": 0
+    },
+    {
+      "topic": "liability",
+      "n": 211,
+      "void_gt": 19,
+      "pred_void": 8,
+      "deferred": 17
+    },
+    {
+      "topic": "applicability",
+      "n": 148,
+      "void_gt": 3,
+      "pred_void": 0,
+      "deferred": 148
+    },
+    {
+      "topic": "prices",
+      "n": 147,
+      "void_gt": 2,
+      "pred_void": 0,
+      "deferred": 5
+    },
+    {
+      "topic": "retentionOfTitle",
+      "n": 123,
+      "void_gt": 1,
+      "pred_void": 0,
+      "deferred": 122
+    },
+    {
+      "topic": "personalData",
+      "n": 114,
+      "void_gt": 0,
+      "pred_void": 0,
+      "deferred": 114
+    },
+    {
+      "topic": "arbitration",
+      "n": 97,
+      "void_gt": 1,
+      "pred_void": 0,
+      "deferred": 97
+    },
+    {
+      "topic": "applicableLaw",
+      "n": 87,
+      "void_gt": 3,
+      "pred_void": 0,
+      "deferred": 87
+    }
+  ]
+}

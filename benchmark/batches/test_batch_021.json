@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "315",
+    "text": "Sofern der Kunde Unternehmer ist, beträgt die Verjährungsfrist für die Gewährleistungsansprüche ein Jahr und die Firma <<NAME>> // <<NAME>> GmbH hat die Wahl zur Nacherfüllung den Mangel zu beseitigen oder eine mangelfreie Sache zu liefern; off ensichtliche Mängel der Ware oder Leistung der <<NAME>> // <<NAME>> GmbH müssen unverzüglich, spätestens innerhalb von 14 Tagen nach Erhalt der Ware, schriftlich angezeigt werden.\r\nWerden die Mängel nicht rechtzeitig angezeigt, gilt die Ware als genehmigt.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "316",
+    "text": "1.    Die angegebenen Preise stellen die tagesaktuellen Preise des Service „Im Markt reservieren“ dar. Da die Reservierungen systembedingt mitunter erst am nachfolgenden Tag erfolgen können, können die endgültigen Preise von den angegebenen Preisen abweichen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "317",
+    "text": "Wir liefern nur innerhalb der Bundesrepublik Deutschland. Lieferungen ins Ausland sind leider nicht möglich. Die Lieferzeit entnehmen Sie bitte der jeweiligen Produktbeschreibung.\r\nSämtliche Preise sind Gesamtpreise in Euro (€), d.h. sie beinhalten alle prices:vat einschließlich der gesetzlichen Umsatzsteuer.\r\nZusätzlich zu den angegebenen Preisen berechnen wir Liefer- und Montagekosten. Diese sind ebenfalls der jeweiligen Produktbeschreibung zu entnehmen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "318",
+    "text": "4.1 Alle im Onlineshop genannten Preise sind Gesamtpreise. Die Gesamtpreise beinhalten sämtliche prices:vat einschließlich der jeweils gültigen gesetzlichen Umsatzsteuer.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "319",
+    "text": "Der <<NAME>> ist frei, Online-Bestellungen nicht anzunehmen. Ob eine Bestellung angenommen wird, liegt im freien Ermessen des <<NAME>>s. Sofern eine Online-Bestellung von <<NAME>> nicht ausgeführt wird, teilt der <<NAME>> dies dem Besteller unverzüglich mit.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "320",
+    "text": "Der Verkäufer speichert den Vertragstext nach Vertragsabschluss nicht ab und er ist dem Kunden auch nicht zugänglich. Lediglich die Bestelldaten werden durch den Verkäufer gespeichert. Der Kunde erhält jedoch nach Vertragsabschluss eine Bestellbestätigung mit allen Angaben an die von ihm angegebene E-Mail-Adresse, in welcher dem Kunden alle wesentlichen Daten der Bestellung, die AGB und die Widerrufs-/Rückgabebelehrung, soweit erforderlich, mitgeteilt werden.\r\n\r\nDer Kunde hat die Möglichkeit, sowohl die Allgemeinen Geschäftsbedingungen als auch die Bestellung mit allen eingegebenen Daten während des Bestellvorganges selbst auszudrucken. Durch die Druckfunktion des benutzten Browsers hat der Kunde ferner die Möglichkeit, den Vertragstext auszudrucken. Der Kunde kann den Vertragstext auch abspeichern, indem er durch einen Klick auf die rechte Maustaste die Internetseite auf dem eigenen Computer abspeichert. Nach Abschluss der Bestellabwicklung ist dem Kunden der Vertragstext nicht mehr zugänglich. Der Kunde kann jedoch im Onlineshop des Verkäufers die Bestellung mit allen eingegebenen Bestelldaten bei zuvor erfolgter Registrierung nach Aufruf seines persönlichen Kundenkontos jederzeit einsehen und ausdrucken.\r\n\r\n",
+    "expected_void": 0,
+    "topics": [
+      "textStorage"
+    ]
+  },
+  {
+    "clause_id": "321",
+    "text": "(1) Für alle Einkäufe bei example.com gewähren wir allen Verbrauchern im Sinne des § 1 Abs 2 dieser AGB ergänzend zum gesetzlichen Widerrufsrecht freiwillig ein vertragliches Widerrufsrecht unter den nachfolgenden Bedingungen:",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "322",
+    "text": "3.    Die Vorschriften des Produkthaftungsgesetzes bleiben unberührt.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "323",
+    "text": "2. Mitglieder des <<NAME>> erhalten einen Preisnachlass von zehn Prozent auf alle Artikel, sofern es sich nicht um preisreduzierte Ware oder Aktionsartikel handelt. Der Preisnachlass wird nicht auf Liefer- und Versandkosten gewährt.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "324",
+    "text": "(1) Bei Lieferung der Bestellung an einen vom Kunden ausgewählten <<NAME>> zur Abholung wird der Kunde benachrichtigt, wenn die Bestellung zur Abholung bereit steht. Der Kunde ist verpflichtet, die Bestellung innerhalb von 10 Tagen ab Erhalt der Benachrichtigung abzuholen. Zur Abholung muss der Kunde die Rechnung, die Bestellbestätigung oder die Abholbenachrichtigung sowie einen von einer Behörde ausgestellten Ausweis mit Foto (z.B. Pass, Personalausweis oder Führerschein) vorlegen. Holt der Kunde die Bestellung nach Ablauf von 10 Tagen ab Erhalt der ersten Benachrichtigung zur Abholung nicht ab, behält sich <<NAME>> das Recht vor, aus Gründen der Minimierung von Lagerungskosten vom Kaufvertrag zurückzutreten. In diesem Fall erhält der Kunde eine Gutschrift über den bezahlten Kaufpreis in der Form der ursprünglichen Bezahlung.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "325",
+    "text": "Es gelten die gesetzlichen Gewährleistungsregelungen.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "326",
+    "text": "Sie können Ihre Eingaben vor Abgabe der Bestellung jederzeit mit der Löschtaste berichtigen. Wir informieren Sie auf dem Weg durch den Bestellprozess über weitere Korrekturmöglichkeiten. Den Bestellprozess können Sie auch jederzeit durch Schließen des Browser-Fensters komplett beenden.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "327",
+    "text": "(1) Es bestehen die gesetzlichen Mängelhaftungsrechte.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "328",
+    "text": "(i) Die Wahl zwischen Nachlieferung und Nachbesserung obliegt uns.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "329",
+    "text": "2.9 Die Bestellabwicklung und Kontaktaufnahme finden in der Regel per E-Mail und automatisierter Bestellabwicklung statt. Der Kunde hat sicherzustellen, dass die von ihm zur Bestellabwicklung angegebene E-Mail-Adresse zutreffend ist, so dass unter dieser Adresse die vom Verkäufer versandten E-Mails empfangen werden können. Insbesondere hat der Kunde bei dem Einsatz von SPAM-Filtern sicherzustellen, dass alle vom Verkäufer oder von diesem mit der Bestellabwicklung beauftragten Dritten versandten E-Mails zugestellt werden können.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  }
+]

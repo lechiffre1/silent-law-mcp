@@ -1,0 +1,228 @@
+[
+  {
+    "clause_id": "585",
+    "clause_text_truncated": "Es besteht unsererseits keine Verpflichtung, Ihnen irgendein Produkt zu einem fehlerhaften niedrigeren Preis zu verkaufen (auch wenn wir Ihnen bereits",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "586",
+    "clause_text_truncated": "Soweit wir die Abholung der Waren angeboten oder gesondert vereinbart haben, müssen Sie uns die Abholung der Waren in der Zeit zwischen 8 Uhr und 18 U",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "587",
+    "clause_text_truncated": "(6) Hält sich der Kunde an den von uns vorgegebenen Ablauf der Rückgabe von Waren, wie er unter example.com/c/retouren-reklamationen ist, ist die Ware",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "588",
+    "clause_text_truncated": "Cookies werden auf der Website eingesetzt, um Ihr Browsing-Erlebnis zu verbessern. Neben dem Einsatz für statistische Zwecke identifizieren Cookies Ih",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "589",
+    "clause_text_truncated": "Die gelieferten Waren bleiben bis zur vollständigen Bezahlung unser Eigentum. Sie sind verpflichtet, uns Zugriffe Dritter auf die unter Eigentumsvorbe",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "590",
+    "clause_text_truncated": "2.2. Der Kunde kann das Angebot über das in den Online-Shop des Verkäufers integrierte Online-Bestellformular abgeben. Dabei gibt der Kunde, nachdem e",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "591",
+    "clause_text_truncated": "Bei Zahlung auf Rechnung verpflichten Sie sich, den Rechnungsbetrag innerhalb von vierzehn (14) Tagen ab Rechnungsdatum ohne jeglichen Abzug von Skont",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "592",
+    "clause_text_truncated": "Sie können auch telefonisch von Montag bis Freitag (außer an offiziellen französischen Feiertagen) von 10.30 Uhr bis 18.30 Uhr (mitteleuropäischer Zei",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "593",
+    "clause_text_truncated": "FOLGEN DES WIDERRUFS Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferko",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "594",
+    "clause_text_truncated": "12.6 Bei Verlust des Gutscheincodes übernehmen wir keine Haftung. Ebenso übernehmen wir keine Haftung bei Schreibfehlern in der E-Mail-Adresse des Gut",
+    "prerouting_category": "LIABILITY / DAMAGES",
+    "prerouting_reasoning": "The clause allocates liability or damages risk between provider and consumer.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 309 Nr. 7 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.82,
+    "verdict_confidence": 0.4,
+    "checks_performed": [
+      "309_nr_7"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "595",
+    "clause_text_truncated": "2.5 Wir speichern den Vertragstext. Ihre Bestelldaten und diese allgemeinen Geschäftsbedingungen erhalten Sie per E-Mail. Unter \"Mein Konto\" können Si",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "596",
+    "clause_text_truncated": "Sie können uns die Ware auch auf eigene Kosten an folgende Adresse zurücksenden: <<NAME>>, <<NAME>> II ul. Rabowicka 51B 62-020 Swarzędz",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "597",
+    "clause_text_truncated": "Sollten gelieferte Artikel offensichtliche Material- oder Herstellungsfehler aufweisen, wozu auch Transportschäden zählen, so reklamieren Sie bitte so",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "598",
+    "clause_text_truncated": "11.8 Hinweise zu den darüber hinaus anwendbaren Geschäftsbedingungen und der Einlösbarkeit der Gutscheine im Hinblick auf unsere verschiedenen Verkauf",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "599",
+    "clause_text_truncated": "4.1 Sofern sich aus der Produktbeschreibung des Verkäufers nichts anderes ergibt, handelt es sich bei den angegebenen Preisen um Gesamtpreise, die die",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  }
+]

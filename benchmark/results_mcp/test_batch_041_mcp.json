@@ -1,0 +1,224 @@
+[
+  {
+    "clause_id": "615",
+    "clause_text_truncated": "Bis zur vollständigen Bezahlung bleibt die Ware unser Eigentum.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "616",
+    "clause_text_truncated": "Alternative Streitbeilegung gemäß Art. 14 Abs. 1 ODR-VO und § 36 VSBG: Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "617",
+    "clause_text_truncated": "(1) Gegenstand des Vertrages ist der Verkauf von Waren.",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "618",
+    "clause_text_truncated": "2. Bei Zahlung per Kreditkarte oder Paypal erfolgt die Abbuchung zum Zeitpunkt der Annahme des Angebots des Kunden durch den <<NAME>>.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "619",
+    "clause_text_truncated": "Alle zwischen Ihnen und uns abgeschlossenen Verträge unterliegen ausschließlich dem Recht der Bundesrepublik Deutschland unter ausdrücklichem Ausschlu",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "620",
+    "clause_text_truncated": "9.3. Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (<<NAME>> (Deutschland) GmbH, <<STRASSE>> 20, 000000 <<STADT>>, Deutschland, via Brief, Telefon 0",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "621",
+    "clause_text_truncated": "e) Beanstandungen und Mängelhaftungsansprüche können Sie unter der in der Anbieterkennzeichnung angegebenen Adresse vorbringen.",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "622",
+    "clause_text_truncated": "1.4 Verbraucher im Sinne dieser AGB ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "623",
+    "clause_text_truncated": "Weitere Informationen zur Zahlung finden Sie auf: example.com/bezahlung.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "624",
+    "clause_text_truncated": "4.7 Erhalten Sie die Ware mit offensichtlichen Transportschäden, so reklamieren Sie solche Schäden bitte sofort bei dem Zusteller und benachrichtigen ",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "The clause governs logistics/performance handling rather than direct § 309 blacklist conditions.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "625",
+    "clause_text_truncated": "11.2 Die Mülltonne bedeutet: Batterien und Akkus dürfen nicht in den Hausmüll.",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "626",
+    "clause_text_truncated": "Wenn Sie alle gekauften Produkte zurückgegeben haben, die Verfahren eingehalten wurden und die Produkte im unbenutzten Neuzustand sind, erstatten wir ",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "627",
+    "clause_text_truncated": "5.1 Alle von uns gelieferten Waren bleiben bis zur vollständigen Bezahlung der Ware unser Eigentum.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "628",
+    "clause_text_truncated": "(4) Es bleibt uns vorbehalten, eine Teillieferung vorzunehmen, sofern Ihnen dies zumutbar und für eine zügige Abwicklung erforderlich ist.",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "The clause governs logistics/performance handling rather than direct § 309 blacklist conditions.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "629",
+    "clause_text_truncated": "7.1 DER KUNDIN VON <<NAME>> GEBOTENE LIEFERMÖGLICHKEITEN Sämtliche durch unsere Kundinnen aufgegebenen Bestellungen werden an die von der Kundin bei d",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "The clause governs logistics/performance handling rather than direct § 309 blacklist conditions.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  }
+]

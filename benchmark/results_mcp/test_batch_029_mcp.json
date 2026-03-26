@@ -1,0 +1,226 @@
+[
+  {
+    "clause_id": "435",
+    "clause_text_truncated": "(2) Verbraucher im Sinne der nachstehenden Regelungen ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "436",
+    "clause_text_truncated": "5. Für die Zahlung können ausschließlich die bei Abschluss des Bestellprozesses angezeigten Zahlungsarten verwendet werden. Der Verkäufer behält es si",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "437",
+    "clause_text_truncated": "#NAME?",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "438",
+    "clause_text_truncated": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unter",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "439",
+    "clause_text_truncated": "Für den Fall Ihres Widerrufs liegt Ihrem Paket schon bei Lieferung ein Rücksendeaufkleber bei. Sollte dies einmal nicht der Fall sein, so können Sie d",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "440",
+    "clause_text_truncated": "Die Geltung des UN-Kaufrechts wird ausgeschlossen. Es gilt deutsches Recht, allerdings nur insoweit, als Ihnen nicht der Schutz entzogen wird, der Ihn",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "441",
+    "clause_text_truncated": "7.1. Auf Verträge, die auf dieser Website zwischen Ihnen und uns abgeschlossen werden, finden die Gesetze der Bundesrepublik Deutschland Anwendung, oh",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "442",
+    "clause_text_truncated": "(4) Der Aktionsgutschein kann nicht auf Dritte übertragen werden. Mehrere Aktionsgutscheine können nicht miteinander kombiniert werden.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "443",
+    "clause_text_truncated": "Sofern der Kunde Verbraucher im Sinne von § 13 BGB ist (s. auch § 1.2 dieser AGB), hat er das folgende gesetzliche Widerrufsrecht:",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "444",
+    "clause_text_truncated": "1.1.1 Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen, die Sie bei dem Onlineshop des 1. <<NAME>>. An der <<STRASSE>> 261 000000 <",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "445",
+    "clause_text_truncated": "5.4. Die Ihnen zur Verfügung stehenden Zahlungsarten sind unter einer entsprechend bezeichneten Schaltfläche auf unserer Internetpräsenz oder im jewei",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "446",
+    "clause_text_truncated": "3.1 Verbrauchern steht grundsätzlich ein Widerrufsrecht zu.",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "447",
+    "clause_text_truncated": "Sofern nicht anders vereinbart, erfolgt die Lieferung an die von Ihnen angegebene Lieferadresse. Im Einzelfall bietet Ihnen <<NAME>> an, dass ein zunä",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "448",
+    "clause_text_truncated": "(1) Ein Zurückbehaltungsrecht können Sie nur ausüben, soweit es sich um Forderungen aus demselben Vertragsverhältnis handelt.",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "449",
+    "clause_text_truncated": "3.1 Das Liefergebiet umfasst die Bundesrepublik Deutschland.",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "The clause governs logistics/performance handling rather than direct § 309 blacklist conditions.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  }
+]

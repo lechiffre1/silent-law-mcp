@@ -1,0 +1,71 @@
+Clause 345: "Falls wir es zu irgendeinem Zeitpunkt während der Laufzeit des Vertrages versäumen auf die strikte Erfüllung Ihrer Pflichten im Rahmen des Vertrages oder dieser Bedingungen zu bestehen, oder falls wir irgendwelche Rechte oder Rechtsmittel, die uns im Rahmen des Vertrages oder dieser Bedingungen zustehen, nicht ausüben, stellt dies keinen Verzicht auf diese Rechte und Rechtsmittel und keine Einschränkung dieser Rechte oder Rechtsmittel dar und entbindet Sie nicht von deren Erfüllung."
+
+Clause 346: "(4) Muster-Widerrufsformular
+
+(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+
+An
+
+<<NAME>> GmbH
+
+<<STRASSE>>
+
+000000 <<STADT>>
+
+Fax: 00 00 12345678
+
+Mail: hello@example.com
+
+Widerruf
+
+Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*):
+
+___________________________________________________
+
+___________________________________________________
+
+Bestellt am (*)/erhalten am (*): __________________________
+
+Name des/der Verbraucher(s): __________________________
+
+Anschrift des/der Verbraucher(s): ________________________
+
+____________________________________________________
+
+Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)
+
+Datum: _______________________________________
+
+(*) Unzutreffendes streichen."
+
+Clause 347: "Sämtliche aufgegebenen Bestellungen bedürfen unserer Bestätigung. Wir sind berechtigt, Bestellungen jederzeit im Voraus zu bestätigen und/oder Bestellungen ohne Angabe von Gründen und ohne Haftungsübernahme gegenüber Ihnen oder Dritten abzulehnen. Bestätigen wir Ihre Bestellung nicht innerhalb von zehn (10) Arbeitstagen, gilt sie als abgelehnt."
+
+Clause 348: "10.7 Die vorstehenden Haftungsregelungen gelten auch im Hinblick auf die Haftung des Verkäufers für seine Erfüllungsgehilfen und gesetzlichen Vertreter."
+
+Clause 349: "Mit dem DHL Wunschpaket hast du zusätzlich die Möglichkeit, deine Sendung zu einem selbst ausgewählten Wunschdatum und Zeitpunkt an diesem Tag liefern zu lassen."
+
+Clause 350: "5. Bestellungen werden nur ab einem Warenwert von € 9,95 zzgl. Versandkosten ausgeführt.
+
+Bei Bestellungen des Kunden über das Internet oder per E-Mail wird der Vertragstext gespeichert und dem Käufer nebst dieser Allgemeinen Geschäftsbedingungen per E-Mail mit der Auftragsbestätigung zugesandt.
+
+ "
+
+Clause 351: "Sämtliche Lieferungen und Leistungen, die die <<NAME>> im Zusammenhang mit dem Verkauf und der Lieferung von Waren (Fanartikeln) aus dem Onlineshop und dem Fankatalog erbringt, erfolgen ausschließlich auf der Grundlage dieser Allgemeinen Geschäftsbedingungen (AGB)."
+
+Clause 352: "2. Die gesetzlichen Mängelansprüche des Kunden bleiben im Falle des Bestehens einer Garantie für die bestellte Ware unberührt."
+
+Clause 353: "Verfassen Sie eine Kundenrezension, sind wir berechtigt, diesen Text über alle Kanäle, z.B. stationär, Onlineshop, eReader, und Social Media Auftritte der <<NAME>> oder unserer Tochtergesellschaften und rechtlich verbundenen Unternehmen anzuzeigen. Wir behalten uns vor, eine Rezension nicht oder nur für einen begrenzten Zeitraum und, soweit dies aus rechtlichen Gründen geboten ist (z.B. bei Verletzung von Persönlichkeitsrechten), gekürzt anzuzeigen. Kundenrezensionen geben ausschließlich Ihre Meinung wieder und stimmen nicht unbedingt mit unserer Auffassung überein."
+
+Clause 354: "10.2 Zur Ausübung eines Zurückbehaltungsrechts ist der Kunde nur insoweit befugt, als sein Gegenanspruch auf demselben Vertragsverhältnis beruht.
+
+"
+
+Clause 355: "12.2 Einzelne Produkte können von der Gutscheinaktion ausgeschlossen sein, sofern sich eine entsprechende Einschränkung aus dem Inhalt des Aktionsgutscheins ergibt."
+
+Clause 356: "2. Die akzeptierten Zahlungsarten bei Bestellabgabe im Online Shop sind Sofortüberweisung, Kreditkartenzahlung, PayPal, Vorkasse und Finanzierung. In Zusammenarbeit mit <<NAME>> (Unzer), <<STRASSE>>, 000000 <<STADT>>, bieten wir Ihnen den Rechnungskauf als Zahlungsoption an. Bei Speditionslieferung stehen dem Käufer weiter die Zahlarten Barzahlung oder EC-Kartenzahlung/Girocard bei Lieferung zur Verfügung. Bei Selbstabholung stehen dem Käufer zudem die Zahlarten Barzahlung, EC-Kartenzahlung/Girocard und Kreditkarte (Visa/Mastercard) bei Abholung zur Verfügung."
+
+Clause 357: "Der Verkäufer behält sich nach Maßgabe des § 3 der Allgemeinen Geschäftsbedingungen (AGB) des Verkäufers vor, die versprochene Leistung und damit die Lieferung der Ware im Fall ihrer Nichtverfügbarkeit nicht zu erbringen (siehe oben)."
+
+Clause 358: "Der Kaufpreis wird mit Vertragsschluss sofort fällig. Bei Bezahlung per Rechnung enthält die Rechnung das Fälligkeitsdatum. Kommen Sie in Zahlungsverzug, so ist <<NAME>> berechtigt, Verzugszinsen zu berechnen."
+
+Clause 359: "1. Der Kunde trägt die Kosten der Versendung ab dem Ort der Niederlassung der Firma <<NAME>>."

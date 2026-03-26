@@ -1,0 +1,40 @@
+Clause 435: "(2) Verbraucher im Sinne der nachstehenden Regelungen ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden kann. Unternehmer ist jede natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer selbständigen beruflichen oder gewerblichen Tätigkeit handelt."
+
+Clause 436: "5. Für die Zahlung können ausschließlich die bei Abschluss des Bestellprozesses angezeigten Zahlungsarten verwendet werden. Der Verkäufer behält es sich bei jeder Bestellung vor, bestimmte Zahlarten nicht anzubieten oder auf andere Zahlarten zu verweisen."
+
+Clause 437: "#NAME?"
+
+Clause 438: "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden."
+
+Clause 439: "Für den Fall Ihres Widerrufs liegt Ihrem Paket schon bei Lieferung ein Rücksendeaufkleber bei. Sollte dies einmal nicht der Fall sein, so können Sie den Rücksendeaufkleber über unseren Kundenservice anfordern.  Bitte senden Sie bestellte Waren nicht ohne Rücksprache oder unfrei an uns zurück  Für Rückfragen oder sonst in Zweifelsfällen kontaktieren Sie bitte unseren Kundenservice unter  Tel.: 00 00 12345678  Fax: 00 00 12345678  E-Mail: hello@example.com  Bitte beachten Sie die folgenden, ergänzenden Hinweise:  In wenigen Ausnahmefällen kann im Rahmen eines Widerrufs eine Rückerstattung der von Ihnen erhaltenen Zahlungen über dasselbe Zahlungsmittel technisch unmöglich sein. Wir vereinbaren dann im Einzelfall mit Ihnen die Rückerstattung über ein anderes, gängiges Zahlungsmittel. Ihnen entstehen dadurch in keinem Fall zusätzliche Kosten.  Wir tragen die Kosten der Rücksendung der Waren.  Ihr gesetzliches Widerrufsrecht gemäß Ziffer 3.1 bleibt von den Informationen und Hinweisen in dieser Ziffer 3.2 in jedem Falle unberührt."
+
+Clause 440: "Die Geltung des UN-Kaufrechts wird ausgeschlossen. Es gilt deutsches Recht, allerdings nur insoweit, als Ihnen nicht der Schutz entzogen wird, der Ihnen durch zwingende Bestimmungen des Staates gewährt wird, in dem Sie Ihren gewöhnlichen Aufenthalt haben. "
+
+Clause 441: "7.1.     Auf Verträge, die auf dieser Website zwischen Ihnen und uns abgeschlossen werden, finden die Gesetze der Bundesrepublik Deutschland Anwendung, ohne dass deren Kollisionsnormen Anwendung finden und unabhängig vom Ort der physischen Ausführung oder Erfüllung. Die Anwendung des Übereinkommens der Vereinten Nationen über Verträge über den internationalen Warenkauf (CISG) ist ausgeschlossen."
+
+Clause 442: "(4) Der Aktionsgutschein kann nicht auf Dritte übertragen werden. Mehrere Aktionsgutscheine können nicht miteinander kombiniert werden."
+
+Clause 443: "Sofern der Kunde Verbraucher im Sinne von § 13 BGB ist (s. auch § 1.2 dieser AGB), hat er das folgende gesetzliche Widerrufsrecht:"
+
+Clause 444: "1.1.1 Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen, die Sie bei dem Onlineshop des
+
+1. <<NAME>>.
+An der <<STRASSE>> 261
+000000 <<STADT>>
+Tel.: 00 00 12345678
+Fax: 00 00 12345678
+E-Mail: hello@example.com
+
+tätigen."
+
+Clause 445: "5.4. Die Ihnen zur Verfügung stehenden Zahlungsarten sind unter einer entsprechend bezeichneten Schaltfläche auf unserer Internetpräsenz oder im jeweiligen Angebot ausgewiesen."
+
+Clause 446: "3.1 Verbrauchern steht grundsätzlich ein Widerrufsrecht zu."
+
+Clause 447: "Sofern nicht anders vereinbart, erfolgt die Lieferung an die von Ihnen angegebene Lieferadresse.
+
+Im Einzelfall bietet Ihnen <<NAME>> an, dass ein zunächst nicht lieferbares Produkt später bei Verfügbarkeit zugesandt wird (Nachlieferung). Sie zahlen bei der Nachlieferung keine weiteren Versandkosten oder Nachnahmegebühren."
+
+Clause 448: "(1) Ein Zurückbehaltungsrecht können Sie nur ausüben, soweit es sich um Forderungen aus demselben Vertragsverhältnis handelt."
+
+Clause 449: "3.1 Das Liefergebiet umfasst die Bundesrepublik Deutschland."

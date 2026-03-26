@@ -2,6 +2,12 @@
 # Licensed under the Apache License, Version 2.0
 # See LICENSE file for details
 
+# IMPORTANT: All extraction prompts in this module assume temperature=0.
+# The MCP server receives pre-extracted data and cannot enforce temperature settings.
+# The calling client/host is responsible for setting temperature=0 on extraction calls.
+# Without temperature=0, the same clause may produce different extractions across runs,
+# undermining the deterministic guarantee of the validation layer.
+
 """
 LLM extraction prompt templates for § 309 BGB clause analysis.
 

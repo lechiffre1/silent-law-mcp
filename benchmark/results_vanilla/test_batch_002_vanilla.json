@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "30",
+    "clause_text_truncated": "Jede Bestellung gilt als Einwilligung in die Preise laut Paragraph \"Unsere Preise\" und Beschreibung der auf der Website zum Verkauf gebotenen Produkte",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "31",
+    "clause_text_truncated": "2.2. Nach der Bestellung erhalten Sie von uns eine E-Mail mit der Bestätigung, dass wir Ihre Bestellung erhalten haben. Bitte beachten Sie, dass dies ",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "32",
+    "clause_text_truncated": "Geringfügige Farbabweichungen und anderweitige Variationen der Produkte sind möglich und auf Unterschiede bei der Bilderfassung und bei Anzeigetechnol",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "33",
+    "clause_text_truncated": "2.1 Ab dem 15. Februar 2016 stellt die EU-Kommission eine Plattform für außergerichtliche Streitschlichtung bereit. Verbrauchern gibt dies die Möglich",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "34",
+    "clause_text_truncated": "Der Auftraggeber haftet allein, wenn durch die Ausführung seines Auftrags Rechte, insbesondere Urheberrechte Dritter, verletzt werden. Der Auftraggebe",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "35",
+    "clause_text_truncated": "§ 5.4 Bei Auswahl der Zahlung per SOFORT Überweisung erfolgt die Zahlung über das Online-Zahlungssystem der SOFORT AG. Dazu benötigen Sie ein Online-B",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "36",
+    "clause_text_truncated": "5.3 Spezielle Zusatzleistungen (wie z.B. Samstagszustellung, Spätlieferung 18-20 Uhr und Zustellung im Wunschzeitfenster vormittags/nachmittags) sind ",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "37",
+    "clause_text_truncated": "(1) Es bestehen die gesetzlichen Mängelhaftungsrechte.",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "38",
+    "clause_text_truncated": "1.8 Die Seite ermöglicht es jedem Nutzer, in jedem Land zu navigieren und Käufe durchzuführen, mit Ausnahme des Kaufs über die Seite mittels des in de",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "39",
+    "clause_text_truncated": "2.2 Der Kunde kann aus dem Sortiment der Anbieterin Produkte, insbesondere Kleidung, auswählen und diese über den Button „in den Warenkorb“ in einem s",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "40",
+    "clause_text_truncated": "4.2 <<NAME>> akzeptiert lediglich Zahlungen von Konten innerhalb der Europäischen Union (EU). Etwaige Kosten einer Geld-Transaktion sind vom Kunden zu",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "41",
+    "clause_text_truncated": "Wir akzeptieren keine anderen Zahlungsarten als die auf unserer Website aufgeführten.",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "42",
+    "clause_text_truncated": "7. In Fällen einer verschuldensabhängigen Haftung ist die Haftung des Verkäufers auf Vorsatz und grobe Fahrlässigkeit begrenzt. Die Haftungssumme ist ",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "43",
+    "clause_text_truncated": "Für Versand per Nachnahme fallen zusätzliche Kosten an, die Sie unserer Versandkostentabelle entnehmen können.",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "44",
+    "clause_text_truncated": "Das Widerrufsrecht besteht nicht: 1. wenn Sie kein Verbraucher im Sinne von § 13 BGB sind. 2. für Waren, die nicht vorgefertigt sind und für deren Her",
+    "prediction": "VALID",
+    "confidence": 0.65,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific black-list trigger warranting a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

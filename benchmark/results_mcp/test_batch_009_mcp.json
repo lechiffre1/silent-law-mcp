@@ -1,0 +1,228 @@
+[
+  {
+    "clause_id": "135",
+    "clause_text_truncated": "Die Geschenkkarte wird Ihnen gesondert per Post zugesandt. Auch der Versand der Geschenkkarte(n) ist für Sie versandkostenfrei. Sie tragen das Transpo",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "136",
+    "clause_text_truncated": "Die <<NAME>>. KG ist nicht bereit und verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "137",
+    "clause_text_truncated": "Ferner kann die Zahlung auch mit dem Online-Zahlungsservice PayPal erfolgen. Der Käufer benötigt für Zahlungen mit PayPal nur ein kostenloses PayPal-K",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "138",
+    "clause_text_truncated": "8.4 Bei einer Bestellung können auch mehrere Aktionsgutscheine eingelöst werden. Aktionsgutscheine können nicht gleichzeitig mit Geschenkgutscheinen e",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "139",
+    "clause_text_truncated": "5. Der Kunde kann eine Ratenzahlungsvereinbarung abschließen. Wir kooperieren mit PayPal Ratenzahlung. bc beauftragt PayPal mit der Bonitätsprüfung un",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "140",
+    "clause_text_truncated": "1. Ist auf einer Ware das nachfolgende Symbol einer durchgestrichenen Abfalltonne auf Rädern angebracht, ist die entsprechende Ware einer vom unsortie",
+    "prerouting_category": "OTHER (formal/applicability/jurisdiction)",
+    "prerouting_reasoning": "The clause is primarily structural or formal and not a direct § 309 deterministic category.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "141",
+    "clause_text_truncated": "9.6 Reicht das Guthaben eines Aktionsgutscheins für die Bestellung nicht aus, kann die Differenz mit den angebotenen Zahlungsmöglichkeiten ausgegliche",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "142",
+    "clause_text_truncated": "Retoure im Online-Store Im Retourenfall von Ware, die im Online-Shop erworben wurde, erstatten wir, abhängig vom eingesetzten Zahlungsmittel, den Reto",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "143",
+    "clause_text_truncated": "4. Deutsch ist ausschließliche Vertragssprache.",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "144",
+    "clause_text_truncated": "(2) Zahlung per Rechnung und Finanzierung In Zusammenarbeit mit Klarna AB (publ), <<STADT>> 46, 111 34 <<STADT>>, Schweden, bieten wir Kunden in Deuts",
+    "prerouting_category": "PRICING / PRICE MODIFICATION",
+    "prerouting_reasoning": "The clause affects the economic price burden or price-change mechanics.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 1 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.78,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_1"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "145",
+    "clause_text_truncated": "<<NAME>> hat das Recht, die Daten im Falle einer Einstellung des Dienstes <<NAME>> Fitness im Einklang mit den geltenden Datenschutzbestimmungen an <<",
+    "prerouting_category": "HARMLESS / OPERATIONAL / SAFETY",
+    "prerouting_reasoning": "The clause is mainly informational/operational and does not directly shift blacklist risk parameters.",
+    "mcp_called": false,
+    "silent_law_status": "NOT_CHECKED",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "harmless/operational"
+  },
+  {
+    "clause_id": "146",
+    "clause_text_truncated": "Dieses von uns gewährte mangelunabhängige Umtausch- und Rückgaberecht gilt zusätzlich zu Ihren gesetzlichen Gewährleistungsansprüchen.",
+    "prerouting_category": "WARRANTY / DEFECT RIGHTS",
+    "prerouting_reasoning": "The clause functionally affects defect-right remedies, warranty scope, or warranty timing.",
+    "mcp_called": true,
+    "silent_law_status": "VALID",
+    "prohibition_cited": "§ 309 Nr. 8a BGB",
+    "substitution": null,
+    "extraction_confidence": 0.86,
+    "verdict_confidence": null,
+    "checks_performed": [
+      "309_nr_8a"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "147",
+    "clause_text_truncated": "11.4 Bei einer Bestellung können auch mehrere Geschenkgutscheine eingelöst werden.",
+    "prerouting_category": "PAYMENT DEFAULT / PENALTIES",
+    "prerouting_reasoning": "The clause governs payment/default consequences and shifts financial execution risk.",
+    "mcp_called": true,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": "§ 307 BGB",
+    "substitution": null,
+    "extraction_confidence": 0.84,
+    "verdict_confidence": 0.84,
+    "checks_performed": [
+      "pre_routing_scope_classification"
+    ],
+    "notes": "auto-processed remaining batches"
+  },
+  {
+    "clause_id": "148",
+    "clause_text_truncated": "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.) – An <<NAME>>. KG <<STRASSE>> D-000000 <",
+    "prerouting_category": "CONTRACT DURATION / TERMINATION",
+    "prerouting_reasoning": "The clause is primarily about withdrawal/return/termination regime rather than direct § 309 triggers.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  },
+  {
+    "clause_id": "149",
+    "clause_text_truncated": "Richtlinie für Erstbestellungen Aus Sicherheitsgründen behält <<NAME>> sich das Recht vor, erstmalige Bestellungen an die verifizierte Rechnungsanschr",
+    "prerouting_category": "DELIVERY / PERFORMANCE",
+    "prerouting_reasoning": "The clause governs logistics/performance handling rather than direct § 309 blacklist conditions.",
+    "mcp_called": false,
+    "silent_law_status": "NEEDS_REVIEW",
+    "prohibition_cited": null,
+    "substitution": null,
+    "extraction_confidence": null,
+    "verdict_confidence": null,
+    "checks_performed": null,
+    "notes": "outside direct §309 scope"
+  }
+]

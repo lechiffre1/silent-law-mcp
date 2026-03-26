@@ -1,0 +1,33 @@
+Clause 180: "Wir möchten Sie darüber informieren, dass wir unter keinen Umständen (mit Ausnahme von Fällen des gesetzlichen Gewährleistungsrechtes, auf die diese Regelung keine Anwendung findet) verpflichtet sind, Versandkosten an andere Orte als die ursprüngliche Lieferadresse oder Rücksendekosten von außerhalb Deutschlands zu erstatten."
+
+Clause 181: "Es gelten die gesetzlichen Mängelhaftungsrechte. Sollte die gelieferte Ware nach Untersuchung durch Sie oder durch die zum Empfang berechtigte Person offensichtliche Transport-, Material- oder Herstellungsfehler aufweisen, so teilen Sie bitte solche Fehler unverzüglich uns gegenüber oder gegenüber dem Mitarbeiter des Lieferdienstes mit, der die Ware anliefert. Die Versäumung dieser Rüge hat allerdings für die Geltendmachung Ihrer gesetzlichen Ansprüche keine Konsequenzen.
+
+"
+
+Clause 182: "4. Im Rahmen Ihres Bestellvorgangs werden Sie aufgefordert, eine Abholfiliale auszuwählen und Ihre Kontaktdaten anzugeben."
+
+Clause 183: "Nach den gesetzlichen Regelungen zum Fernabsatz und zu Verträgen im elektronischen Geschäftsverkehr sind wir verpflichtet, dem Verbraucher die nachstehenden Informationen im Rahmen des Bestellprozesses mitzuteilen:"
+
+Clause 184: "(1) Auf die vertraglichen Beziehungen zwischen dem Anbieter und dem Kunden findet das Recht der Bundesrepublik Deutschland Anwendung. Von dieser Rechtswahl ausgenommen sind die zwingenden Verbraucherschutzvorschriften des Landes, in dem der Kunde seinen gewöhnlichen Aufenthalt hat. Die Anwendung des UN-Kaufrechts ist ausgeschlossen."
+
+Clause 185: "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen den Vertrag mit uns oder einem anderen Verkäufer auf example.com zu widerrufen."
+
+Clause 186: "10.6
+
+Darüber hinaus können für innerhalb der Bundesrepublik Deutschland gelieferte Produkte auch Ansprüche gegen den Hersteller im Rahmen einer von diesem eingeräumten (vertraglichen) Garantiezusage bestehen, die sich nach den entsprechenden Garantiebedingungen richten. <<NAME>> ist für die Garantieversprechen der Hersteller nicht verantwortlich."
+
+Clause 187: "(3) Wir sind verpflichtet, Sie darüber zu informieren, dass im Hinblick auf die sog. Online-Streitbeilegung seitens der Europäischen Kommission eine entsprechende Online-Plattform bereitgehalten wird. Diese Plattform können Sie unter folgendem Link abrufen: https://ec.europa.eu/consumers/odr. In diesem Zusammenhang sind wir darüber hinaus verpflichtet, Ihnen unsere E-Mail-Adresse mitzuteilen. Diese lautet: hello@example.com"
+
+Clause 188: "5.3 Handelt der Kunde als Unternehmer, geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der verkauften Ware auf den Kunden über, sobald der Verkäufer die Sache dem Spediteur, dem Frachtführer oder der sonst zur Ausführung der Versendung bestimmten Person oder Anstalt ausgeliefert hat. Handelt der Kunde als Verbraucher, geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der verkauften Ware grundsätzlich erst mit Übergabe der Ware an den Kunden oder eine empfangsberechtigte Person über. Abweichend hiervon geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der verkauften Ware auch bei Verbrauchern bereits auf den Kunden über, sobald der Verkäufer die Sache dem Spediteur, dem Frachtführer oder der sonst zur Ausführung der Versendung bestimmten Person oder Anstalt ausgeliefert hat, wenn der Kunde den Spediteur, den Frachtführer oder die sonst zur Ausführung der Versendung bestimmte Person oder Anstalt mit der Ausführung beauftragt und der Verkäufer dem Kunden diese Person oder Anstalt zuvor nicht benannt hat."
+
+Clause 189: "Die Kundin kann eventuell in den Genuss punktueller Sonderangebote gelangen; die Bedingungen dieser Sonderangebote sind in der Rubrik "*Spiele und Angebote" einzusehen."
+
+Clause 190: "2.2 Bei einer telefonischen Bestellung erfolgt durch den Mitarbeiter des <<NAME>> nur eine mündliche Eingangsbestätigung, welcher eine weitere Eingangsbestätigung per E-Mail folgt. Der Vertrag kommt erst durch ein Bestätigungsschreiben per Post oder per E-Mail zu Stande."
+
+Clause 191: "4.2.3. Für die Bestellung steht ausschließlich die deutsche Sprache zur Verfügung."
+
+Clause 192: "Die Bestellungen werden bei uns nach Vertagsschluss gespeichert. Sollten Unterlagen zur Bestellung verloren werden, kann sich der Kunde per eMail/Fax/Telefon an uns wenden. Wir versenden dann gerne eine Kopie der Bestellung an den Kunden."
+
+Clause 193: "5. Der Verbraucher, der Schokoladenerzeugnisse von <<NAME>> kauft, gilt als Endverbraucher. Die Schokoladenerzeugnisse dürfen in keiner Weise weiterverkauft werden."
+
+Clause 194: "1.2.     Das Datum des Inkrafttretens dieser Verkaufsbedingungen ist 06.07.2020."

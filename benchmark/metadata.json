@@ -1,0 +1,29 @@
+{
+  "benchmark_date": "2026-03-08",
+  "dataset": "d4br4/agb-de",
+  "dataset_rows": 3759,
+  "mcp_test": {
+    "model": "gpt-5.3-codex",
+    "tool": "Silent Law MCP local wrapper",
+    "knowledge_base_version": "unknown (from run output not persisted per-file)",
+    "confidence_threshold": 0.75,
+    "temperature": 0,
+    "environment": "Cursor",
+    "run_artifacts": [
+      "benchmarks/agb_de_full_silent_law_benchmark.jsonl",
+      "benchmarks/agb_de_full_silent_law_summary.json",
+      "benchmarks/agb_de_full_silent_law_scores.json"
+    ]
+  },
+  "vanilla_test": {
+    "model": "pending",
+    "tools": "none",
+    "temperature": "default",
+    "status": "not_run_yet"
+  },
+  "baselines": {
+    "best_published": "BERT undersampled, F1=0.54",
+    "gpt35": "P=0.06 R=0.92 F1=0.11",
+    "source": "Braun & Matthes, ACL 2024"
+  }
+}

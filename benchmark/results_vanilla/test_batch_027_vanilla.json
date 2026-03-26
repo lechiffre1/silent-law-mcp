@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "405",
+    "clause_text_truncated": "Die ausgewiesenen Preise enthalten die jeweils geltende gesetzliche Umsatzsteuer.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "406",
+    "clause_text_truncated": "1. Beim Kauf von Waren und Bestellungen von Serviceleistungen im Onlineshop des <<NAME>> gelten die Regelungen aus Teil A und B dieser AGB, soweit nic",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "407",
+    "clause_text_truncated": "3. <<NAME>> ist bemüht, den Zugang zur Website rund um die Uhr zu ermöglichen. Aufgrund der technischen Merkmale des Internets und der IT-Ressourcen s",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "408",
+    "clause_text_truncated": "b. bei Schäden, die dadurch entstanden sind, dass die Produkte beim Kunden schädlichen äußeren Einflüssen ausgesetzt worden sind (insbesondere extreme",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "409",
+    "clause_text_truncated": "5.1 Die Lieferung erfolgt – soweit der bestellte Artikel vorrätig ist – spätestens innerhalb von 10 Arbeitstagen (Montag bis Freitag, gesetzliche Feie",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "410",
+    "clause_text_truncated": "1. Widerrufsrecht: Sie können Ihre Vertragserklärung innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt nach Abschluss des V",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "411",
+    "clause_text_truncated": "2.2 Der Kunde kann die Ware mittels Online-Formular im Internet oder per Telefon bestellen. Im Verlauf des Bestellprozesses mittels Online-Formular wi",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "412",
+    "clause_text_truncated": "a) Rechnung: Der Rechnungsbetrag ist sofort fällig mit Rechnungserhalt und von Ihnen per Überweisung oder an der Kasse in jeder <<NAME>>-Filiale auszu",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "413",
+    "clause_text_truncated": "Zuzüglich zu den angegebenen Produktpreisen kommen noch Versandkosten hinzu. Näheres zur Höhe der Versandkosten erfahren Sie bei den Angeboten. Sie ha",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "414",
+    "clause_text_truncated": "E-Mail: hello@example.com",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "415",
+    "clause_text_truncated": "2.3 Dem Kunden stehen verschiedene Zahlungsmöglichkeiten zur Verfügung, auf die er in diesem Online- Shop hingewiesen wird. Je nachdem über welchen On",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "416",
+    "clause_text_truncated": "4.3 Der Verkäufer ist zu Teillieferungen berechtigt, soweit dies für den Kunden zumutbar ist. Im Fall von Teillieferungen entstehen dem Kunden nur für",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "417",
+    "clause_text_truncated": "Wir bemühen uns stets, einen exzellenten Service anzubieten, sowohl im Internet als auch offline. Integrität, Exzellenz, Service, Teamwork und Communi",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "418",
+    "clause_text_truncated": "18.1 Der Verkäufer hat sich den „EHI Geprüfter Online-Shop“-Qualitätskriterien der <<NAME>> unterworfen, die im Internet unter https://example.com/hae",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "419",
+    "clause_text_truncated": "Wir teilen Ihnen per E-Mail unsere Bankverbindung mit. Geben Sie bei der Überweisung des Rechnungsbetrages als Verwendungszweck bitte Ihren vollständi",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

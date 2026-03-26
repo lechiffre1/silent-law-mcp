@@ -1,0 +1,29 @@
+Clause 300: "1. example.com ist grundsätzlich nicht bereit und verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+
+Clause 301: "3. Abweichende, entgegenstehende oder ergänzende Allgemeine Geschäftsbedingungen werden selbst bei Kenntnis nicht Vertragsbestandteil, es sei denn, ihrer Geltung wird ausdrücklich schriftlich zugestimmt."
+
+Clause 302: "5.2 Sendet das Transportunternehmen die versandte Ware an den Verkäufer zurück, da eine Zustellung beim Kunden nicht möglich war, trägt der Kunde die Kosten für den erfolglosen Versand. Dies gilt nicht, wenn der Kunde den Umstand, der zur Unmöglichkeit der Zustellung geführt hat, nicht zu vertreten hat oder wenn er vorübergehend an der Annahme der angebotenen Leistung verhindert war, es sei denn, dass der Verkäufer ihm die Leistung eine angemessene Zeit vorher angekündigt hatte. Ferner gilt dies im Hinblick auf die Kosten für die Hinsendung nicht, wenn der Kunde sein Widerrufsrecht wirksam ausübt. Für die Rücksendekosten gilt bei wirksamer Ausübung des Widerrufsrechts durch den Kunden die in der Widerrufsbelehrung des Verkäufers hierzu getroffene Regelung."
+
+Clause 303: "5.3 Ein verbindlicher Vertrag über den Kauf der von Ihrer Bestellung umfassten Artikel kommt zustande, wenn Ihre Bestellung angenommen wird. Die Annahme kann durch folgende Umstände erfolgen: (i) Bei Bestellungen mit der Zahlungsart Vorkasse mit unserer Aufforderung an Sie zur Zahlung. (ii) Bei Bestellungen mit der Zahlungsart Paypal oder Kreditkarte mit Abschluss Ihrer Bestellung. (iii) Bei allen anderen Bestellungen mit Zugang einer gesonderten Annahmeerklärung durch uns per E-Mail; für Bestellungen mit der Zahlungsart Ratenkauf haben wir unseren Finanzdienstleister AfterPay bevollmächtigt, die Annahmeerklärung in unserem Namen abzugeben. Nutzen Unternehmer die Möglichkeit, Bestellungen telefonisch oder per E-Mail abzuwickeln, kommt ein verbindlicher Vertrag über den Kauf der von der Bestellung umfassten Artikel zustande, wenn der Unternehmer ein durch <<NAME>> abgegebenes und entsprechend bezeichnetes Angebot durch Erklärung in Textform annimmt."
+
+Clause 304: "4.2 Gegebenenfalls zusätzlich anfallende Liefer- und Versandkosten sowie die Zahlungsmöglichkeiten werden dem Kunden auf der jeweiligen Angebotsseite des Verkäufers bei example.com mitgeteilt."
+
+Clause 305: "9.2.     Die Widerrufsfrist läuft ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, das Produkt bzw. bei Teillieferungen die letzte Lieferung in Besitz genommen hat."
+
+Clause 306: "1.5.3 Akzeptiert werden MasterCard und VISA. Bei Zahlung per Kreditkarte wird der Kaufpreis zum Zeitpunkt der Bestellung auf Ihrer Kreditkarte reserviert („Autorisierung“). Nach der Kreditkarten-Kaufabwicklung und einer Überprüfung der Daten wird die Ware unmittelbar versendet."
+
+Clause 307: "(2) Als Verbraucher werden Sie gebeten, die Sache bei Lieferung umgehend auf Vollständigkeit, offensichtliche Mängel und Transportschäden zu überprüfen und uns sowie dem Spediteur Beanstandungen schnellstmöglich mitzuteilen. Kommen Sie dem nicht nach, hat dies keine Auswirkung auf Ihre gesetzlichen Gewährleistungsansprüche."
+
+Clause 308: "2.1 Unsere Angebote sind stets freibleibend und stellen lediglich eine Aufforderung an unseren Kunden zur Abgabe eines Angebots dar. Erst durch die Bestellung des Kunden kommt ein bindendes Angebot zum Abschluss eines Vertrages zustande."
+
+Clause 309: "2.7?Die Bestellabwicklung und Kontaktaufnahme finden in der Regel per E-Mail und automatisierter Bestellabwicklung statt. Der Kunde hat sicherzustellen, dass die von ihm zur Bestellabwicklung angegebene E-Mail-Adresse zutreffend ist, so dass unter dieser Adresse die vom Verkäufer versandten E-Mails empfangen werden können. Insbesondere hat der Kunde bei dem Einsatz von SPAM-Filtern sicherzustellen, dass alle vom Verkäufer oder von diesem mit der Bestellabwicklung beauftragten Dritten versandten E-Mails zugestellt werden können."
+
+Clause 310: "1.7.2 Die Lieferung erfolgt – soweit der bestellte Artikel vorrätig ist – spätestens innerhalb von 5 Arbeitstagen (Montag bis Freitag, gesetzliche Feiertage ausgenommen) nach Vertragsschluss per Paket. Zusätzlich zum Warenwert fallen folgende Versand- und Verpackungskosten an: Innerhalb Deutschlands EUR 6,95 für Bestellungen im Gesamtwert unter EUR 19,66, bzw. EUR 4,95 für Bestellungen im Gesamtwert zwischen EUR 19,66 und EUR 74,99. Ab einem Mindestbestellwert von EUR 75,00 ist der Versand innerhalb Deutschlands kostenfrei. Sollten beim Versand außerhalb Europas im Einzelfall höhere Versandkosten oder etwaige Zusatzleistungen anfallen (z.B. auf Wunsch des Käufers Luftfracht o.ä.), so wird der Käufer vor Vertragsschluss hierüber informiert. Die Lieferkosten für Sperrgut können abweichen. Abweichende Lieferkosten für Sperrgut werden im Angebot ausdrücklich ausgewiesen. Eine Lieferung in Länder, gegen die internationale Handelssanktionen verhängt sind, ist ausgeschlossen."
+
+Clause 311: "1.8.4 Bitte beachten Sie, dass die in den vorstehenden Absätzen 2 und 3 genannten Modalitäten nicht Voraussetzung für die wirksame Ausübung des Widerrufsrechts sind."
+
+Clause 312: "8.4 Vorstehende Haftungsregelungen gelten auch im Hinblick auf die Haftung des Verkäufers für seine Erfüllungsgehilfen und gesetzlichen Vertreter."
+
+Clause 313: "7.2 Die Versandkosten übernehmen wir für alle Lieferungen innerhalb Deutschlands für Sie. Unsere Lieferungen erfolgen grundsätzlich an Werktagen zwischen 7 und 18 Uhr."
+
+Clause 314: "<<NAME>> haftet nicht für technische Probleme von Zulieferern und Fremd-Ticketsystemen und Programmänderungen des Veranstalters. Auch eine Haftung und Übernahme von Kosten für Anreise oder gebuchte Unterbringungen kann von <<NAME>> nicht übernommen werden. "

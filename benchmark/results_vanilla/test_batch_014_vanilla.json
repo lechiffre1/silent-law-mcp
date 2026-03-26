@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "210",
+    "clause_text_truncated": "6.4. Entstandene Kosten der Geldübermittlung (Überweisungs- oder Wechselkursgebühren der Kreditinstitute) sind von Ihnen in den Fällen zu tragen, in d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "211",
+    "clause_text_truncated": "14.1 Da Elektro- und Elektronikgeräte nicht in den Hausmüll gehören, müssen Altgeräte an einer Erfassungsstelle abgeben werden. Altgeräte aus privaten",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "212",
+    "clause_text_truncated": "7.1 Bis zur vollständigen Bezahlung verbleiben die gelieferten Waren im Eigentum der Anbieterin.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "213",
+    "clause_text_truncated": "(2) Bereits mit dem Einstellen des jeweiligen Produkts auf unserer Internetseite unterbreiten wir Ihnen ein verbindliches Angebot zum Abschluss eines ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "214",
+    "clause_text_truncated": "Seit dem 24. März 2006 dürfen alte Elektrogeräte nicht über den Hausmüll entsorgt werden. Die Regelung betrifft alle elektronischen und elektrischen G",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "215",
+    "clause_text_truncated": "Wenn Sie über diese Website Produkte aus einem anderen EU-Mitgliedstaat außerhalb Deutschlands bestellen möchten, dürfen Sie dies natürlich gerne tun;",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "216",
+    "clause_text_truncated": "Sind wir zu Einleitung von Maßnahmen, insbesondere zur Produktwarnung oder zum Produktrückruf verpflichtet, so wird der Kunde uns mit besten Kräften u",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "217",
+    "clause_text_truncated": "7.2?Der Kunde wird gebeten, angelieferte Waren mit offensichtlichen Transportschäden bei dem Zusteller zu reklamieren und den Verkäufer hiervon in Ken",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "218",
+    "clause_text_truncated": "Während der Laufzeit des Vertrages können wir zu jeder Zeit den Vertrag sowie alle unsere Rechte oder Pflichten im Rahmen des Vertrages übertragen ode",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "219",
+    "clause_text_truncated": "9.6?Reicht der Wert des Aktionsgutscheins zur Deckung der Bestellung nicht aus, kann zur Begleichung des Differenzbetrages eine der übrigen vom Verkäu",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "220",
+    "clause_text_truncated": "Durch die Nutzung von example.com bzw. durch das Aufgeben einer Bestellung erklärst du dich mit den hier aufgeführten Bedingungen (den „Bedingungen“) ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "221",
+    "clause_text_truncated": "12. Bei Auswahl der Zahlungsart „Finanzierung“ kommt der Kaufvertrag erst nach erfolgreichem Abschluss des entsprechenden Darlehensvertrags des Kunden",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "222",
+    "clause_text_truncated": "Die wesentlichen Merkmale der Ware und/oder Dienstleistung finden sich im jeweiligen Angebot.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "223",
+    "clause_text_truncated": "13. Eine vorzeitige Kündigung einer getroffenen Vereinbarung über eine Ratenzahlung ist im Wege vorzeitiger Rückzahlung möglich: Sie haben das Recht, ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "224",
+    "clause_text_truncated": "iii. der Nutzer vor dem Absenden des Bestellformulars eventuelle Eingabefehler der Daten erkennen und korrigieren kann, indem er den Anweisungen auf d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "615",
+    "text": "Bis zur vollständigen Bezahlung bleibt die Ware unser Eigentum.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "616",
+    "text": "Alternative Streitbeilegung gemäß Art. 14 Abs. 1 ODR-VO und § 36 VSBG:\r\n\r\nDie Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit, die Sie unter https://ec.europa.eu/consumers/odr/ finden.\r\n\r\nZur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle ist <<NAME>> nicht verpflichtet und grundsätzlich nicht bereit.",
+    "expected_void": 0,
+    "topics": [
+      "arbitration"
+    ]
+  },
+  {
+    "clause_id": "617",
+    "text": "(1) Gegenstand des Vertrages ist der Verkauf von Waren.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "618",
+    "text": "2. Bei Zahlung per Kreditkarte oder Paypal erfolgt die Abbuchung zum Zeitpunkt der Annahme des Angebots des Kunden durch den <<NAME>>.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "619",
+    "text": "Alle zwischen Ihnen und uns abgeschlossenen Verträge unterliegen ausschließlich dem Recht der Bundesrepublik Deutschland unter ausdrücklichem Ausschluss des UN-Kaufrechts.",
+    "expected_void": 0,
+    "topics": [
+      "applicableLaw"
+    ]
+  },
+  {
+    "clause_id": "620",
+    "text": "9.3.  Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (<<NAME>> (Deutschland) GmbH, <<STRASSE>> 20, 000000 <<STADT>>, Deutschland, via Brief, Telefon 00 00 12345678) oder E-Mail (hello@example.com) Ihre eindeutige Erklärung mitteilen Sie können dafür das hier verfügbare Muster-Widerrufsformular [GL2] verwenden.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "621",
+    "text": "e) Beanstandungen und Mängelhaftungsansprüche können Sie unter der in der Anbieterkennzeichnung angegebenen Adresse vorbringen.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "622",
+    "text": "1.4 Verbraucher im Sinne dieser AGB ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können. Unternehmer im Sinne dieser AGB ist eine natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "623",
+    "text": "Weitere Informationen zur Zahlung finden Sie auf: example.com/bezahlung.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "624",
+    "text": "4.7 Erhalten Sie die Ware mit offensichtlichen Transportschäden, so reklamieren Sie solche Schäden bitte sofort bei dem Zusteller und benachrichtigen Sie uns bitte schnellstmöglich per E-Mail an hello@example.com",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "625",
+    "text": "11.2 Die Mülltonne bedeutet: Batterien und Akkus dürfen nicht in den Hausmüll.",
+    "expected_void": 0,
+    "topics": [
+      "disposal"
+    ]
+  },
+  {
+    "clause_id": "626",
+    "text": "Wenn Sie alle gekauften Produkte zurückgegeben haben, die Verfahren eingehalten wurden und die Produkte im unbenutzten Neuzustand sind, erstatten wir Ihnen den vollen Kaufpreis zuzüglich der Versandkosten innerhalb von 14 Tagen nach Erhalt Ihres Widerrufs zurück.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "627",
+    "text": "5.1 Alle von uns gelieferten Waren bleiben bis zur vollständigen Bezahlung der Ware unser Eigentum.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "628",
+    "text": "(4) Es bleibt uns vorbehalten, eine Teillieferung vorzunehmen, sofern Ihnen dies zumutbar und für eine zügige Abwicklung erforderlich ist.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "629",
+    "text": "7.1 DER KUNDIN VON <<NAME>> GEBOTENE LIEFERMÖGLICHKEITEN Sämtliche durch unsere Kundinnen aufgegebenen Bestellungen werden an die von der Kundin bei der Bestellaufgabe auf der Website genannte Adresse ausgeliefert. Kundinnen, die in Deutschland wohnhaft sind, können aus der untenstehenden Tabelle verschiedene Lieferarten auswählen. Wichtiger Hinweis: Packstationen können nicht beliefert werden.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  }
+]

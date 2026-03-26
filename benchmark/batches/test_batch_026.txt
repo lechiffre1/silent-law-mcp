@@ -1,0 +1,50 @@
+Clause 390: "2.4 Bei Zahlung mittels einer von PayPal angebotenen Zahlungsart erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (im Folgenden: "PayPal"), unter Geltung der PayPalNutzungsbedingungen, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/useragreement-full oder - falls der Kunde nicht über ein PayPal-Konto verfügt – unter Geltung der Bedingungen für Zahlungen ohne PayPal-Konto, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/privacywax-full"
+
+Clause 391: "(2) Der Teilnehmer stellt uns von Ansprüchen Dritter gleich welcher Art frei, die aus der Rechtswidrigkeit von Fotos resultieren, die der Teilnehmer verwendet hat. Die Freistellungsverpflichtung umfasst auch die Verpflichtung, den Veranstalter von Rechtsverteidigungskosten (z. B. Gerichts- und Anwaltskosten) vollständig freizustellen."
+
+Clause 392: "5.2. Sendet das Transportunternehmen die versandte Ware an den Verkäufer zurück, da eine Zustellung beim Kunden nicht möglich war, trägt der Kunde die Kosten für den erfolglosen Versand. Dies gilt nicht, wenn der Kunde den Umstand, der zur Unmöglichkeit der Zustellung geführt hat, nicht zu vertreten hat oder wenn er vorübergehend an der Annahme der angebotenen Leistung verhindert war, es sei denn, dass der Verkäufer ihm die Leistung eine angemessene Zeit vorher angekündigt hatte. Ferner gilt dies im Hinblick auf die Kosten für die Hinsendung nicht, wenn der Kunde sein Widerrufsrecht wirksam ausübt. Für die Rücksendekosten gilt bei wirksamer Ausübung des Widerrufsrechts durch den Kunden die in der Widerrufsbelehrung des Verkäufers hierzu getroffene Regelung."
+
+Clause 393: "Wir sind berechtigt, diese Bedingungen jederzeit zu überarbeiten und zu ändern"
+
+Clause 394: "(3) Mit Teilnahme an dem jeweiligen Gewinnspiel werden diese Teilnahmebedingungen angenommen."
+
+Clause 395: "Wenn Sie sich für eine Abholung durch eine andere Person entschieden haben, hat diese dem Verkäufer folgende Dokumente vorzulegen: - die E-Mail, in der Ihnen mitgeteilt wurde, dass die Bestellung abholbereit ist, die Sie ihm vorher übermittelt haben - und ein Ausweisdokument."
+
+Clause 396: "4.1. Bitte beachten Sie, dass die Bewerbung der Produkte in unserem Onlineshop kein rechtlich bindendes Angebot ist, sondern eine Aufforderung, Bestellungen aufzugeben. Aus diesem Grund kommt ein Kaufvertrag zwischen uns und dem Kunden nicht schon dadurch zustande, dass der Kunde uns eine Bestellung zusendet."
+
+Clause 397: "(3) Die Verjährungsfrist für gesetzliche Mängelansprüche beträgt bei Neuware 2 Jahre und bei gebrauchter Ware ein Jahr, sofern der Kunde Verbraucher ist. "
+
+Clause 398: "(ii) In sonstigen Fällen haftet <<NAME>> vorbehaltlich der nachstehenden Regelung unter Ziff. 12.2 nicht wegen einfacher Fahrlässigkeit."
+
+Clause 399: "8. Ansprüche des Käufers auf Schadensersatz sind ausgeschlossen."
+
+Clause 400: "Sofern wir in Vorleistung treten, z.B. bei Zahlung auf Rechnung oder Lastschrift, werden Ihre Daten zur Wahrung unserer berechtigten Interessen zum Zwecke der Bonitätsprüfung auf der Basis mathematisch-statistischer Verfahren an die SCHUFA Holding AG, Komoranweg 5, 000000 Wiesbaden, weitergegeben. Wir behalten uns das Recht vor, Ihnen im Ergebnis der Bonitätsprüfung die Zahlungsart auf Rechnung oder Lastschrift zu verweigern."
+
+Clause 401: "(5) Für den Vertragsschluss steht die deutsche Sprache zur Verfügung."
+
+Clause 402: "ii. Produkte zum Verkauf anzubieten, die vom Kunden zum Kauf ausgewählt werden können, obwohl sie bei der Aufnahme in den elektronischen Katalog der Seite nicht verfügbar sind (z.B. weil sie nachbestellt werden müssen) („Produkt im Lieferrückstand“)."
+
+Clause 403: "Widerrufsrecht
+
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+
+Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns
+
+<<NAME>>. KG
+Bakenweg 16-20
+D-000000 <<NAME>> Westfalica
+Telefon: 00 00 12345678
+Telefax: 00 00 12345678
+E-Mail: hello@example.com
+
+mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
+
+Sie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per E-Mail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+
+ "
+
+Clause 404: "9.9?Der Aktionsgutschein ist übertragbar. Der Verkäufer kann mit befreiender Wirkung an den jeweiligen Inhaber, der den Aktionsgutschein im Online-Shop des Verkäufers einlöst, leisten. Dies gilt nicht, wenn der Verkäufer Kenntnis oder grob fahrlässige Unkenntnis von der Nichtberechtigung, der Geschäftsunfähigkeit oder der fehlenden Vertretungsberechtigung des jeweiligen Inhabers hat."

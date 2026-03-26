@@ -1,0 +1,151 @@
+Clause 330: "1. Für Lieferungen in die Filiale steht Ihnen kein gesetzliches Widerrufsrecht zu."
+
+Clause 331: "3.6.     Wir können in Zusammenarbeit mit Drittanbietern alternative Lieferoptionen anbieten, die nicht durch die standardmäßigen Liefergebühren abgedeckt sind. Wenn Sie diese Option wählen, werden die zusätzlichen Gebühren im Bestellvorgang und in der Auftragsbestätigung angegeben."
+
+Clause 332: "5.2 Sendet das Transportunternehmen die versandte Ware an den Verkäufer zurück, da eine Zustellung beim Kunden nicht möglich war, trägt der Kunde die Kosten für den erfolglosen Versand. Dies gilt nicht, wenn der Kunde sein Widerrufsrecht wirksam ausübt, wenn er den Umstand, der zur Unmöglichkeit der Zustellung geführt hat, nicht zu vertreten hat oder wenn er vorübergehend an der Annahme der angebotenen Leistung verhindert war, es sei denn, dass der Verkäufer ihm die Leistung eine angemessene Zeit vorher angekündigt hatte."
+
+Clause 333: "9.1 Widerrufsrecht (Allgemein/eCommerce)
+
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+
+Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns, die <<NAME>>, vertreten durch die Geschäftsführer, Herrn <<NAME>> und Herrn <<NAME>>, <<STRASSE>> 28-30, Haus A 4. OG, 000000 <<STADT>>, E-Mail: hello@example.com, Tel 00 00 12345678, Fax 00 00 12345678, www.example.com, mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist."
+
+Clause 334: "Bestellungen über die Plattform sind ausschließlich für Verbraucher, nicht aber für Wiederverkäufer möglich."
+
+Clause 335: "3.1 Die auf den <<NAME>> Domains angebotenen Artikeln stellen die Aufforderung zur Abgabe eines Kaufangebots durch Sie dar. Den Bestellablauf haben wir dabei für Sie so einfach wie möglich gestaltet. Hierzu wählen Sie zunächst unter den Angeboten auf den <<NAME>> Domains einen Artikel aus und bestimmen die gewünschte Anzahl des zu bestellenden Artikels. Sie bereiten die Bestellung des ausgewählten Artikels vor, indem Sie diesen durch einen Klick auf den Button "In den Warenkorb" im Warenkorb speichern. Sie können nun über den Button "Weiter Einkaufen" in die Katalogansicht zurückkehren und weitere Artikel auswählen und wie beschrieben dem Warenkorb hinzufügen. Um die Bestellung der ausgewählten Artikel fortzusetzen, klicken Sie auf den Button "Zum Warenkorb"."
+
+Clause 336: "4.4. Ist Vorauskasse per Banküberweisung vereinbart, ist die Zahlung sofort nach Vertragsabschluss fällig, sofern die Parteien keinen späteren Fälligkeitstermin vereinbart haben."
+
+Clause 337: "Online-Streitbeilegung gemäß Art. 14 Abs. 1 ODR-Verordnung: Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit. Diese findest du hier. Die <<NAME>> ist nicht bereit und verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. "
+
+Clause 338: "2.4 Die Frist zur Annahme des Angebots beginnt am Tag nach der Absendung des Angebots durch den Kunden zu laufen und endet mit dem Ablauf des fünften Tages, welcher auf die Absendung des Angebots folgt. Nimmt der Verkäufer das Angebot des Kunden innerhalb vorgenannter Frist nicht an, so gilt dies als Ablehnung des Angebots mit der Folge, dass der Kunde nicht mehr an seine Willenserklärung gebunden ist."
+
+Clause 339: "Für den Fall, dass wir Ihre Bestellung (ganz oder teilweise) nicht annehmen, sind wir berechtigt, Ihre Bestellung (ganz oder teilweise) zu stornieren, ohne dadurch Ihnen oder Dritten gegenüber zu haften. Nach einer Stornierung erstatten wir Ihnen den von Ihnen an uns gezahlten Betrag für die stornierte Bestellung (bzw. den stornierten Teil davon) selbstverständlich zurück."
+
+Clause 340: "WIDERRUFSBELEHRUNG
+Widerrufsrecht
+Schließen Sie als Verbraucher einen Vertrag ab, steht Ihnen das Recht zu, diesen ohne
+Angabe von Gründen innerhalb der gesetzlichen Widerrufsfrist zu widerrufen.
+Die Widerrufsfrist beträgt 14 Tage ab dem Tag, an dem Sie oder ein von Ihnen
+benannter Dritter, der nicht der Beförderer ist, die Ware in Besitz genommen hat oder
+im Falle von mehreren Artikeln in separat gelieferten Paketen 14 Tage ab dem Tag, an
+dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, das letzte
+Paket in Besitz genommen haben bzw. hat.
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns mittels einer eindeutigen Erklärung
+(z.B. per mit der Post versandtem Brief, Telefon oder E-Mail) über Ihren Entschluss,
+den Vertrag zu widerrufen, auf eine der folgenden Weisen informieren. Optional
+können Sie hierfür auch unser Muster-Widerrufsformular verwenden, das jedoch
+nicht vorgeschrieben ist.
+i. Per Post:
+Kommanditgesellschaft <<NAME>> Deutschland B.V. & Co.
+<<STRASSE>>. 11
+000000 <<STADT>>
+Deutschland
+ii. Per Email:
+hello@example.com
+iii. Per Telefon:
+9
+00 00 12345678
+iv. Per Webformular:
+Webformular
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie Ihre Mitteilung über die
+Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+Das Widerrufsrecht besteht nicht bei:
+i. Verträgen zur Lieferung von Waren, die nicht vorgefertigt sind und für deren
+Herstellung eine individuelle Auswahl oder Bestimmung durch den
+Verbraucher maßgeblich ist oder die eindeutig auf die persönlichen
+Bedürfnisse des Verbrauchers zugeschnitten sind.
+ii. Verträgen zur Lieferung von Ton- und oder Videoaufnahmen oder
+Computersoftware in einer versiegelten Packung, wenn die Versiegelung nach
+der Lieferung entfernt wurde,
+iii. Verträgen zur Lieferung versiegelter Waren, die aus Gründen des
+Gesundheitsschutzes oder der Hygiene nicht zur Rückgabe geeignet sind,
+wenn ihre Versiegelung nach der Lieferung entfernt wurde.
+Folgen des Widerrufs
+Wenn Sie diesen Vertrag widerrufen, werden wir Ihnen alle von Ihnen erhaltenen
+Zahlungen, einschließlich der Versandkosten zum ursprünglichen Lieferort (mit
+Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art
+der Lieferung als die von uns angebotene Standardlieferung gewählt haben),
+unverzüglich und auf jeden Fall spätestens innerhalb von 14 Tagen ab dem Tag
+zurückerstatten, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns
+eingegangen ist. Für diese Rückerstattung verwenden wir dieselbe Zahlungsform,
+welche Sie bei der ursprünglichen Transaktion eingesetzt haben. In keinem Fall
+werden Ihnen wegen dieser Rückerstattung Kosten berechnet. Ungeachtet des
+Vorstehenden können wir die Rückerstattung verweigern, bis wir die Ware wieder
+zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Ware
+zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.
+Sie müssen uns die Ware unverzüglich und in jedem Fall spätestens innerhalb von 14
+Tagen ab dem Tag, an dem Sie uns über Ihren Widerruf des Vertrages informieren,
+zurücksenden bzw. übergeben. Die Frist ist gewahrt, wenn Sie die Ware vor Ablauf der
+Frist von 14 Tagen absenden.
+10
+Die Rücksendung der Waren ist für Sie kostenlos, wenn Sie eine der beiden folgenden
+Optionen nutzen:
+i. Rückgaben in der Filiale:
+Sie können alle Artikel in jeder beliebigen <<NAME>>-Filiale in Deutschland zurückgeben,
+vorausgesetzt, diese verfügt über den gleichen Bereich, zu dem die Ware, die Sie
+zurückgeben möchten, gehört. In diesem Fall bitten wir Sie, in der Filiale neben dem
+zu retournierenden Artikel das e-Ticket vorzuzeigen, welches der für den jeweiligen
+Artikel erhaltenen Versandbestätigungs-E-Mail angehängt wird und zusätzlich in
+Ihrem Konto auf der Website oder der <<NAME>> App gespeichert ist. Das e-Ticket können
+Sie entweder in digitaler Form auf Ihrem Handy oder in ausgedruckter Form vorzeigen.
+ii. Rückgaben in Annahmestellen:
+Des Weiteren können Sie eine Rückgabe in einer Annahmestelle in Deutschland
+(Abgabe bei der Post oder in einer Packstation) beantragen. Nachdem der Antrag
+überprüft wurde, erhalten Sie eine Bestätigungs-Email und den frankierten
+Rücksendeschein zum Ausdrucken und zum Bekleben des Pakets. Zur Beantragung des
+frankierten Rücksendescheins gehen Sie wie folgt vor:
+Bitte loggen Sie sich ein und folgen Sie den Anweisungen in „Mein Konto >
+Rückgaben“. Sollten Sie nicht über ein <<NAME>>.com Kundenkonto verfügen, verwenden
+Sie bitte den Link, welchen Sie in der Bestellbestätigungs- sowie in der
+Versandbestätigungs-E-Mail erhalten haben.
+Bitte beachten Sie, dass Sie Waren, die Sie in einer <<NAME>>-Filiale in Deutschland mit
+Hilfe eines von uns bereitgestellten elektronischen Gerätes gekauft und an der Kasse
+der Filiale bezahlt haben, ausschließlich in <<NAME>>-Filialen in Deutschland kostenlos
+zurückgeben können.
+Andernfalls können Sie die Ware auf eigene Kosten an folgende Adresse
+zurücksenden:
+<<NAME>>.,
+<<STADT>>
+<<STRASSE>>
+<<STRASSE>>
+Wenn Sie sich dafür entscheiden, die Artikel „per Nachnahme“ an uns
+zurückzusenden, beachten Sie, dass wir berechtigt sind, Sie mit den uns evtl.
+entstehenden Kosten zu belasten.
+11
+Sollten Sie sich dazu entscheiden uns die Ware auf eigene Kosten beziehungsweise
+„per Nachnahme“ zurückzusenden, bitten wir Sie das e-Ticket, welches der für den
+jeweiligen Artikel erhaltenen Versandbestätigungs-E-Mail angehängt wird und
+zusätzlich in Ihrem Konto auf der Website oder der <<NAME>> App gespeichert ist, der
+Rücksendung in ausgedruckter Form beizulegen.
+Wir werden die zurückgegebenen Artikel überprüfen und Sie über Ihr Anrecht auf
+Gutschrift der gezahlten Beträge informieren. Die Gutschrift wird so schnell wie
+möglich erfolgen, in jedem Fall innerhalb von 14 Tagen ab dem Datum, an dem uns
+die Mitteilung über Ihren Widerruf zugegangen ist. Ungeachtet des Vorstehenden
+können wir die Rückerstattung verweigern, bis wir die Ware wieder zurückerhalten
+haben oder bis Sie den Nachweis erbracht haben, dass Sie die Ware zurückgesandt
+haben, je nachdem, welches der frühere Zeitpunkt ist. Die Rückerstattung erfolgt stets
+mit demselben Zahlungsmittel, das Sie beim Kauf für die Bezahlung genutzt haben.
+Für einen etwaigen Wertverlust der Ware müssen Sie nur aufkommen, wenn dieser
+Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und
+Funktionsweise der Ware nicht notwendigen Umgang mit dieser zurückzuführen ist.
+ENDE DER WIDERRUFSBELEHRUNG"
+
+Clause 341: "Der Kunde bezahlt seine Eintrittskarte(n) per Kreditkarte (Visa, MasterCard, American Express), durch Überweisung oder durch Barzahlung bei Abholung an den <<NAME>> Shops. Versand und Abgabe der Tickets erfolgt grundsätzlich nach Zahlungseingang. Bei Bezahlung mit Kreditkarte erfolgt die Belastung des Kreditkartenkontos unmittelbar nach der Bestellung. "
+
+Clause 342: "1. Geltungsbereich
+2. Vertragsschluss
+3. Widerrufsrecht
+4. Preise und Zahlungsbedingungen
+5. Liefer- und Versandbedingungen
+6. Eigentumsvorbehalt
+7. Mängelhaftung (Gewährleistung)
+8. Anwendbares Recht
+9. Gerichtsstand
+10. Alternative Streitbeilegung"
+
+Clause 343: "8.2 Ist der Käufer Kaufmann im Sinne des HGB, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen, hat er keinen allgemeinen Gerichtsstand im Inland oder ist sein Wohnsitz oder gewöhnlicher Aufenthaltsort im Zeitpunkt der Klageerhebung nicht bekannt, so ist der ausschließliche Gerichtsstand für alle Auseinandersetzungen aus und im Zusammenhang mit dem Vertragsverhältnis <<STADT>>. "
+
+Clause 344: "Wir bleiben Eigentümer des oder der Produkte, bis Sie das oder die Produkte vollständig bezahlt haben."

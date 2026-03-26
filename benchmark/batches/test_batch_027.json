@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "405",
+    "text": "Die ausgewiesenen Preise enthalten die jeweils geltende gesetzliche Umsatzsteuer.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "406",
+    "text": "1. Beim Kauf von Waren und Bestellungen von Serviceleistungen im Onlineshop des <<NAME>> gelten die Regelungen aus Teil A und B dieser AGB, soweit nicht ausdrücklich etwas anderes vereinbart ist. Bei der Nutzung der Funktion \"JETZT RESERVIEREN\" gelten für die Nutzung dieser Funktion die Regelungen aus Teil A und C dieser AGB, soweit nicht ausdrücklich etwas anderes vereinbart ist.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "407",
+    "text": "3. <<NAME>> ist bemüht, den Zugang zur Website rund um die Uhr zu ermöglichen. Aufgrund der technischen Merkmale des Internets und der IT-Ressourcen sowie der Notwendigkeit, regelmäßig Wartungs-, Update- oder Upgrade-Arbeiten durchzuführen, kann <<NAME>> jedoch keinen ununterbrochenen Zugang zur Website und durchgehende Dienstleistungen garantieren. Bei üblicherweise akzeptablen Unterbrechungen oder Ausfällen des Zugangs wird sich <<NAME>> bemühen, so schnell wie möglich eine Lösung für das Problem zu finden. Solche normalerweise akzeptablen Unterbrechungen oder Fehlfunktionen gelten als typisch für den Verkauf über Internet. Sie können daher nicht als Mangel betrachtet werden und führen nicht zu einer Entschädigung.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "408",
+    "text": "b. bei Schäden, die dadurch entstanden sind, dass die Produkte beim Kunden schädlichen äußeren Einflüssen ausgesetzt worden sind (insbesondere extremen Temperaturen, Feuchtigkeit, außergewöhnlicher physikalischer oder elektrischer Beanspruchung, Spannungsschwankungen, Blitzschlag, statischer Elektrizität, Feuer);",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "409",
+    "text": "5.1 Die Lieferung erfolgt – soweit der bestellte Artikel vorrätig ist – spätestens innerhalb von 10 Arbeitstagen (Montag bis Freitag, gesetzliche Feiertage ausgenommen) nach Vertragsschluss per versichertem Paket mit der DHL. Der Käufer wird über den Versand der Ware per E-Mail informiert. Zusätzlich zum Warenwert fallen folgende Versand- und Verpackungskosten an: Innerhalb Deutschlands EUR 3,95. Bei Zahlung per Nachnahme fallen zusätzlich EUR 3,00 Nachnahmegebühr sowie EUR 2,00 Gebühren von DHL an. Die Gebühr von DHL wird auf der Rechnung nicht ausgewiesen und wird separat von DHL berechnet. Ab einem Mindestbestellwert von EUR 60,00 ist der Versand innerhalb Deutschland kostenfrei, d.h. der Käufer trägt nur die Kosten in Höhe von EUR 2,00 von DHL bei Zahlung per Nachnahme. Die Versand- und Verpackungskosten betragen bei sonstigen Europäischen Ländern EUR 10,00 und bei Nicht-Europäischen Ländern (sonstiges Ausland) EUR 20,00 per Seefracht. Sollten beim Versand außerhalb Europas im Einzelfall höhere Versandkosten oder etwaige Zusatzleistungen anfallen (z.B. auf Wunsch des Käufers Luftfracht o.ä.), so wird der Käufer vor Vertragsschluss hierüber informiert. Die Lieferkosten für Sperrgut können abweichen. Abweichende Lieferkosten für Sperrgut werden im Angebot ausdrücklich ausgewiesen. Eine Lieferung in Länder, gegen die internationale Handelssanktionen verhängt sind, ist ausgeschlossen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "410",
+    "text": "1. Widerrufsrecht:\r\nSie können Ihre Vertragserklärung innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt nach Abschluss des Vertrags, aber erst, nachdem Sie alle Pflichtangaben nach § 492 Abs. 2 BGB (z. B. Angabe zu Art des Darlehens, Angabe zum <<NAME>>darlehensbetrag, Angabe zur Vertragslaufzeit) erhalten haben. Sie haben alle Pflichtangaben erhalten, wenn Sie in der für Sie bestimmten Ausfertigung Ihres Antrags oder in der für Sie bestimmten Ausfertigung der Vertragsurkunde oder in einer für Sie bestimmten Abschrift Ihres Antrags oder der Vertragsurkunde enthalten sind und Ihnen eine solche Unterlage zur Verfügung gestellt worden ist. Über in den Vertragstext nicht aufgenommene Pflichtangaben können Sie nachträglich auf einem dauerhaften Datenträger informiert werden; die Widerrufsfrist beträgt dann einen Monat. Sie sind mit den nachgeholten Pflichtangaben nochmals auf den Beginn der Widerrufsfrist hinzuweisen. Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs, wenn die Erklärung auf einem dauerhaften Datenträger (z. B. Brief, Telefax, E-Mail) erfolgt. Der Widerruf ist zu richten an:\r\n<<NAME>>. KG, <<NAME>>, <<STRASSE>> 12, 000000 <<STADT>>, hello@example.com, Tel: 000000.000000, Fax: 000000.000000\r\n\r\nBesonderheiten bei weiteren Verträgen\r\nWiderrufen Sie diesen Darlehensvertrag, so sind Sie auch an den Warenkaufvertrag (im Folgenden „verbundener Vertrag“) nicht mehr gebunden. Steht Ihnen in Bezug auf den verbundenen Vertrag ein Widerrufsrecht zu, so sind Sie mit dem wirksamen Widerruf des verbundenen Vertrags auch an den Darlehensvertrag nicht mehr gebunden. Für die Rechtsfolgen des Widerrufs sind die in dem verbundenen Vertrag getroffenen Regelungen und die hierfür erteilte Widerrufsbelehrung maßgeblich.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "411",
+    "text": "2.2 Der Kunde kann die Ware mittels Online-Formular im Internet oder per Telefon bestellen. Im Verlauf des Bestellprozesses mittels Online-Formular wird dem Kunden bei der Auswahl der Lieferart die Möglichkeit gegeben, die Lieferart durch Anklicken des Feldes „ändern“ zu ändern. Vor Abgabe seiner Bestellung wird ihm eine Zusammenfassung des Inhalts seiner Bestellung angezeigt, damit er die Richtigkeit der Angaben nochmals kontrollieren kann. Die Angaben zu der Rechnungsadresse, der Lieferadresse, der Zahlungsart und den Kontaktdaten können hier durch Anklicken des jeweils angegebenen Feldes „ändern“ noch geändert werden.\r\n ",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "412",
+    "text": "a) Rechnung: Der Rechnungsbetrag ist sofort fällig mit Rechnungserhalt und von Ihnen per Überweisung oder an der Kasse in jeder <<NAME>>-Filiale auszugleichen.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "413",
+    "text": "Zuzüglich zu den angegebenen Produktpreisen kommen noch Versandkosten hinzu. Näheres zur Höhe der Versandkosten erfahren Sie bei den Angeboten.\r\n\r\nSie haben grundsätzlich die Möglichkeit der Abholung bei <<NAME>>. <<NAME>>, <<STRASSE>> 45 , 000000 <<STADT>>, Deutschland zu den nachfolgend angegebenen Geschäftszeiten: Montag bis Donnerstag von 7.30 Uhr bis 17:00 Freitag 7.30 Uhr bis 14.30 Uhr.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "414",
+    "text": "E-Mail:\r\nhello@example.com",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "415",
+    "text": "2.3 Dem Kunden stehen verschiedene Zahlungsmöglichkeiten zur Verfügung, auf die er in diesem Online- Shop hingewiesen wird. Je nachdem über welchen Online-Shop des Verkäufers der Kunde seine Bestellung tätigt, kann das Angebot der Zahlungsarten variieren.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "416",
+    "text": "4.3 Der Verkäufer ist zu Teillieferungen berechtigt, soweit dies für den Kunden zumutbar ist. Im Fall von Teillieferungen entstehen dem Kunden nur für die erste Teillieferung Versandkosten. Erfolgen die Teillieferungen auf Wunsch des Kunden, berechnet der Verkäufer für jede Teillieferung Versandkosten.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "417",
+    "text": "Wir bemühen uns stets, einen exzellenten Service anzubieten, sowohl im Internet als auch offline. Integrität, Exzellenz, Service, Teamwork und Community sind Teil unserer Grundwerte. Wenn Ihre Erfahrung mit uns nicht der von uns angestrebten Qualität entspricht, lassen Sie uns das bitte wissen. Erzählen Sie uns Ihre Geschichte und vergessen Sie nicht zu erwähnen, mit welchem Geschäft oder welchem Kundendienstmitarbeiter Sie es zu tun hatten.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "418",
+    "text": "18.1 Der Verkäufer hat sich den „EHI Geprüfter Online-Shop“-Qualitätskriterien der <<NAME>> unterworfen, die im Internet unter https://example.com/haendler/kriterien/example.com einsehbar sind.",
+    "expected_void": 0,
+    "topics": [
+      "codeOfConduct"
+    ]
+  },
+  {
+    "clause_id": "419",
+    "text": "Wir teilen Ihnen per E-Mail unsere Bankverbindung mit. Geben Sie bei der Überweisung des Rechnungsbetrages als Verwendungszweck bitte Ihren vollständigen Namen und die Bestellnummer an. Der Rechnungsbetrag ist sofort nach Zugang der Bankverbindung fällig.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  }
+]

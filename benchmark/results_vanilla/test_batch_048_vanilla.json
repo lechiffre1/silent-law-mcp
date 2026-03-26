@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "720",
+    "clause_text_truncated": "3. Bestellabgabe im Online Shop: Die Darstellung des Sortiments im Online-Shop stellt kein bindendes Angebot des Verkäufers dar. Durch das Anklicken d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "721",
+    "clause_text_truncated": "(2) Ein Recht zur Aufrechnung steht Ihnen nur zu, wenn Ihre Gegenansprüche rechtskräftig festgestellt oder von uns unbestritten oder anerkannt sind. A",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "722",
+    "clause_text_truncated": "5.1 Der Kaufpreis für die Waren und ihre Versendung ist bei Vertragsschluss sofort fällig und per Vorkasse, Lastschrifteneinzug, Amazon Payments, Kred",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "723",
+    "clause_text_truncated": "Alle Angebote, Bestellungen, Aufträge und Lieferungen erfolgen ausschließlich gemäß unserer AGB. Jegliche Abweichungen müssen von uns schriftlich best",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "724",
+    "clause_text_truncated": "Im Falle eines wirksamen Wiederrufs sind beiderseits empfangene Leistungen zurück zu gewähren und gegebenenfalls gezogene Nutzungen herauszugeben. Der",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "725",
+    "clause_text_truncated": "Anstelle der unwirksamen Vorschrift gilt eine Regelung, die der mit der unwirksamen Vorschrift verfolgten wirtschaftlichen Zwecksetzung am nächsten ko",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "726",
+    "clause_text_truncated": "Unbeschadet der oben unter Paragraph 9 genannten Bestimmungen verfügt die Kundin bei Reklamationen aller Art bezüglich einer Bestellung (z. B. Nichtli",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "727",
+    "clause_text_truncated": "Die Mietgegenstände sind vor der Übernahme durch den Mieter zu prüfen. Wenn keine Prüfung durch den Mieter erfolgt, erkennt er die Prüfung durch den V",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "728",
+    "clause_text_truncated": "Wir nehmen Ihre Bestellung durch Versand einer Annahmeerklärung in separater E-Mail oder durch Auslieferung der Ware an.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "729",
+    "clause_text_truncated": "Sollten Sie mit Ihrer Zahlung aus von Ihnen zu vertretenden Gründen in Verzug geraten, so behält sich <<NAME>> Online-Shop vor, Ihnen für die erste Ma",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "730",
+    "clause_text_truncated": "Die Rücksendung von Parfum und Schmuck/Uhren, die nach Italien geliefert wurden, erfolgt nach einem speziellen Verfahren. Das System mit vorgefertigte",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "731",
+    "clause_text_truncated": "7.2 <<NAME>> bemüht sich, die Ware schnellstmöglich anzuliefern; Lieferfristen stehen grundsätzlich unter dem Vorbehalt rechtzeitiger und ausreichende",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "732",
+    "clause_text_truncated": "Für praktische Informationen und Anweisungen zur Rückgabe von Standardprodukten verweisen wir auf den Abschnitt „Rücksendung“ unter „Hilfe“ auf der Pl",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "733",
+    "clause_text_truncated": "Bei dieser Zahlart fällt eine Bearbeitungsgebühr von € 10,- an.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "734",
+    "clause_text_truncated": "Beim Empfang der Ware muss die Lieferung auf Verpackungsschäden vom Empfänger geprüft. Offensichtliche Schäden müssen auf den Ablieferbeleg dokumentie",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

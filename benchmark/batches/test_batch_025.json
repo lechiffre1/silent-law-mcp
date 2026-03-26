@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "375",
+    "text": "Die Rückgabe eines Artikels zum Umtausch oder zur Erstattung ist kostenlos. Dazu schicken Sie uns die Artikel innerhalb einer Frist von maximal dreißig (30) Tagen nach Ihrer Widerrufserklärung unter Verwendung unseres vorgefertigten Rücksendeetiketts mit unserem Transportunternehmen zurück. Loggen Sie sich dazu in Ihrem Kundenkonto ein und klicken Sie auf „Artikel zurückgeben oder umtauschen“ im Bereich „Ihre Bestellungen“.  Befolgen Sie die Anweisungen, mit denen Sie: - die Artikel, die Sie zurückschicken möchten, und den Grund für die Rückgabe auswählen können; - Ihre Versandart auswählen können (Abgabe bei La Poste für Bestellungen, die nach Frankreich und Monaco geliefert wurden, oder Paketabholung zu Hause, mit Terminauswahl bei Paketabholung); - Ihr vorgefertigtes Rücksendeetikett herunterladen und ausdrucken können (unter Punkt 11.1.e Über die Website bestellte spezielle Produkte finden Sie die Produkte, für die keine vorgefertigten Rücksendeetiketten zur Verfügung gestellt werden).",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "376",
+    "text": "Sie sollten diese Bedingungen, unsere Cookies-Policy sowie unsere Datenschutzerklärung (nachstehend zusammen „Datenschutzbestimmungen“) vor dem Erwerb von Produkten sorgfältig lesen. Durch die Aufgabe einer Bestellung über diese Website stimmen Sie diesen Bedingungen und unseren Datenschutzbestimmungen zu. Wenn Sie nicht mit den Bedingungen und den Datenschutzbestimmungen einverstanden sind, können Sie diese Website nicht nutzen.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "377",
+    "text": "Speziellen und vorstehend nicht erwähnten Verhaltenskodizes unterliegen wir nicht.",
+    "expected_void": 0,
+    "topics": [
+      "codeOfConduct"
+    ]
+  },
+  {
+    "clause_id": "378",
+    "text": "1.1 Die Vertragsabwicklung und Lieferung erfolgen ausschließlich nach Maßgabe der vorliegenden AGB, die sämtlichen Angeboten von <<NAME>> auf den <<NAME>> Domains zugrunde liegen. Den nachfolgenden Bestimmungen entgegenstehende oder abweichende Allgemeine Geschäftsbedingungen finden keine Anwendung. Diese AGB gelten nicht für den Kauf von durch <<NAME>> vertriebenen Waren auf anderen Online-Marktplätzen.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "379",
+    "text": "2.3 Der Verkäufer kann das Angebot des Kunden innerhalb von fünf Tagen annehmen,\r\n- indem er dem Kunden eine schriftliche Auftragsbestätigung oder eine Auftragsbestätigung in Textform (Fax oder E-Mail) übermittelt, wobei insoweit der Zugang der Auftragsbestätigung beim Kunden maßgeblich ist, oder\r\n- indem er dem Kunden die bestellte Ware liefert, wobei insoweit der Zugang der Ware beim Kunden maßgeblich ist, oder\r\n- indem er den Kunden nach Abgabe von dessen Bestellung zur Zahlung auffordert.\r\nLiegen mehrere der vorgenannten Alternativen vor, kommt der Vertrag in dem Zeitpunkt zustande, in dem eine der vorgenannten Alternativen zuerst eintritt. Die Frist zur Annahme des Angebots beginnt am Tag nach der Absendung des Angebots durch den Kunden zu laufen und endet mit dem Ablauf des fünften Tages, welcher auf die Absendung des Angebots folgt. Nimmt der Verkäufer das Angebot des Kunden innerhalb vorgenannter Frist nicht an, so gilt dies als Ablehnung des Angebots mit der Folge, dass der Kunde nicht mehr an seine Willenserklärung gebunden ist.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "380",
+    "text": "Wir gewähren Ihnen unbeschadet Ihres gesetzlichen Widerrufsrechts ein freiwilliges Rückgaberecht von 100 Tagen ab Zustellung der Waren. Mit diesem freiwilligen Rückgaberecht können Sie sich auch nach Ablauf der 14-tägigen Widerrufsfrist vom Vertrag lösen, indem Sie die Ware innerhalb von 100 Tagen nach deren Zustellung an uns zurücksenden. Die rechtzeitige Absendung reicht zur Fristwahrung aus.\r\n\r\nVoraussetzung für die Ausübung des freiwilligen Rückgaberechts ist jedoch, dass die Ware vollständig, in ihrem ursprünglichen Zustand, unversehrt, ohne Beschädigung der Originalverpackung, mit etwaigem Zubehör und in einer geeigneten Umverpackung zurück geschickt wird. Sind diese Voraussetzungen nicht eingehalten, so kann die Warenrücknahme verweigert werden. Alternativ kann Wertersatz für einen eingetretenen Wertverlust verlangt werden, soweit der Wertverlust auf einen Umgang mit den Waren zurückzuführen ist, der zur Prüfung der Beschaffenheit, der Eigenschaften und der Funktionsweise der Waren nicht notwendig war.\r\n\r\nDas freiwillige Rückgaberecht besteht nicht für den Kauf von Geschenkgutscheinen, Lebensmittel oder Artikeln, die nach Deinen Vorgaben individualisiert wurden.\r\n\r\nBis zum Ablauf der Frist für das gesetzliche Widerrufsrecht gelten ausschließlich die dort aufgeführten gesetzlichen Bedingungen. Das freiwillige Rückgaberecht beschränkt nicht Ihre gesetzlichen Gewährleistungsrechte.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "381",
+    "text": "4.3 Bei Zahlung mittels einer von PayPal angebotenen Zahlungsart erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (im Folgenden: \"PayPal\"), unter Geltung der PayPal-Nutzungsbedingungen, einsehbar unter oder - falls der Kunde nicht über ein PayPal-Konto verfügt – unter Geltung der Bedingungen für Zahlungen ohne PayPal-Konto.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "382",
+    "text": "(3) Als Verbraucher werden Sie gebeten, die Sache bei Lieferung umgehend auf Vollständigkeit, offensichtliche Mängel und Transportschäden zu überprüfen und uns sowie dem Spediteur Beanstandungen schnellstmöglich mitzuteilen. Kommen Sie dem nicht nach, hat dies keine Auswirkung auf Ihre gesetzlichen Gewährleistungsansprüche.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "383",
+    "text": "1. Die Bezahlung der Waren erfolgt per Sofortüberweisung, PayPal oder Kreditkarte. Wir behalten uns das Recht vor, im Einzelfall bestimmte Zahlungsarten zu akzeptieren oder auszuschließen. ",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "384",
+    "text": "10.5.  Verzicht.  Falls wir irgendwann während der Laufzeit des Vertrags mit Ihnen nicht auf die Erfüllung irgendeiner Ihrer vertraglichen Verpflichtungen bestehen, oder falls wir irgendeines der Rechte oder Rechtsmittel nicht ausüben, auf die wir aus dem Vertrag Anspruch haben, stellt dies keinen Verzicht auf diese Rechte oder Rechtsmittel dar und entbindet Sie nicht von der Einhaltung Ihrer Verpflichtungen. Ein Verzicht unsererseits auf die Geltendmachung von Ansprüchen aus einer Nicht- oder Schlechterfüllung gilt nicht als Verzicht auf die Geltendmachung von Ansprüchen aus späteren Nicht- oder Schlechterfüllungen. Ein Verzicht unsererseits auf irgendwelche dieser Rechte ist nur dann wirksam, wenn ausdrücklich angegeben wird, dass es sich um einen Verzicht handelt, und wenn er Ihnen gemäß den obigen Kontaktangaben schriftlich mitgeteilt wird.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "385",
+    "text": "Der Nutzer, der das Produkt in der Zugelassenen Boutique von <<NAME>> zurückgeben möchte, wird gebeten, dem Personal in der Boutique die folgenden Dokumente vorzulegen: (i) die mit der Versandbestätigungsmail erhaltene Rechnung, (ii) die ihm beim Kauf per <<NAME>> im Moment des Erwerbs von der Boutique übergebene Quittung im Sinne des nachfolgenden Art. 16.5 und (iii) das ausgedruckte und vorfrankierte Rücksendeetikett.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "386",
+    "text": "6.1. Jedes Produkt wird von einem Informationsblatt mit den wichtigsten Eigenschaften begleitet („Produktinformationsblatt“). Die Bilder und Beschreibungen auf der Seite geben die Produkteneigenschaften so originalgetreu wie möglich wieder. Die Farben der Produkte können jedoch aufgrund der Einstellungen des Computersystems oder der vom Nutzer zur Darstellung verwendeten Rechner vom Original abweichen. Die Bilder der auf dem Produktenblatt vorhandenen Produkte können zudem auch in der Größe oder im Zusammenhang mit eventuellen zusätzlichen Produkten vom Original abweichen. Diese Bilder sind daher als ungefähre Angabe und mit Nutzungstoleranzen zu verstehen. Maßgeblich für den Kaufvertrag ist die Produktbeschreibung in dem durch den Nutzer übermittelten Bestellformular.",
+    "expected_void": 0,
+    "topics": [
+      "description"
+    ]
+  },
+  {
+    "clause_id": "387",
+    "text": "6. Ansprüche des Käufers wegen Mängeln, die durch natürliche Abnutzung, unsachgemäßen Gebrauch oder unsachgemäße Behandlung entstanden sind, sind ausgeschlossen.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "388",
+    "text": "6.2. Die anfallenden Versandkosten sind nicht im Kaufpreis enthalten. Sie sind über eine entsprechend bezeichnete Schaltfläche auf unserer Internetpräsenz oder im jeweiligen Angebot aufrufbar, werden im Laufe des Bestellvorganges gesondert ausgewiesen und sind von Ihnen zusätzlich zu tragen, soweit nicht die versandkostenfreie Lieferung zugesagt ist.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "389",
+    "text": "2. Ist der Käufer Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag der Geschäftssitz von <<NAME>>. Dasselbe gilt, wenn der Käufer keinen allgemeinen Gerichtsstand in Deutschland hat oder der Wohnsitz oder gewöhnlichen Aufenthalt im Zeitpunkt der Klageerhebung nicht bekannt sind.",
+    "expected_void": 0,
+    "topics": [
+      "placeOfJurisdiction"
+    ]
+  }
+]

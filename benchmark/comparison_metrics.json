@@ -1,0 +1,38 @@
+{
+  "dataset": "d4br4/agb-de",
+  "n_ground_truth": 3759,
+  "mcp": {
+    "tp": 4,
+    "fp": 44,
+    "fn": 41,
+    "tn": 575,
+    "deferred": 3095,
+    "precision": 0.083,
+    "recall": 0.089,
+    "f1": 0.086,
+    "dangerous_miss_rate": 0.236
+  },
+  "vanilla": {
+    "tp": 3,
+    "fp": 39,
+    "fn": 171,
+    "tn": 3546,
+    "deferred": 0,
+    "precision": 0.071,
+    "recall": 0.017,
+    "f1": 0.028,
+    "dangerous_miss_rate": 0.983
+  },
+  "baselines": {
+    "best_published": {
+      "precision": 0.51,
+      "recall": 0.57,
+      "f1": 0.54
+    },
+    "gpt_3_5": {
+      "precision": 0.06,
+      "recall": 0.92,
+      "f1": 0.11
+    }
+  }
+}

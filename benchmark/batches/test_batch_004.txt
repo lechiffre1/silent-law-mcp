@@ -1,0 +1,29 @@
+Clause 60: "9.2 Handelt der Kunde als Kaufmann i.S.d. HGB, trifft ihn die kaufmännische Untersuchungs- und Rügepflicht gemäß § 377 HGB. Unterlässt der Kunde die dort geregelten Anzeigepflichten, gilt die Ware als genehmigt."
+
+Clause 61: "<<NAME>> nutzt Secure Socket Layers (SSL), den Industriestandard bei der Datenübertragung, um Ihre Bestellungen zu bearbeiten. Der Onlineshop von <<NAME>> sichert Kommunikation, indem sämtliche Daten von und zu der Website verschlüsselt werden. Bei Aufgabe einer Bestellung können Sie die Sicherheitsvalidierung direkt überprüfen, indem Sei beim Checkout auf das Thawte Symbol klicken. Aus Sicherheitsgründen speichern wir keine Zahlungsdaten in unserer Datenbank.   "
+
+Clause 62: "10.5 Die Verjährungsfrist für Mängel beträgt vierundzwanzig Monate, gerechnet ab Lieferung."
+
+Clause 63: "2.4 Die Abgabe von Waren erfolgt nur in haushaltsüblichen Mengen."
+
+Clause 64: "Verbraucher können zur Online-Streitbeilegung die von der EU unter dem externen Link http://ec.europa.eu/consumers/odr/ eingerichtete Onlineplattform nutzen. Der <<NAME>> ist nicht verpflichtet, aber grundsätzlich bereit, an einer außergerichtlichen Streitbeilegung teilzunehmen."
+
+Clause 65: "3.2.     Wir können die Preise auf dieser Website jederzeit ändern (gilt nicht für die von uns in einer Auftragsbestätigung bestätigten Preise)."
+
+Clause 66: "Die genauen Liefertermine ergeben sich aus den Lieferzeiten in den Artikelbeschreibungen. Bei Lieferverzögerungen werden wir Sie umgehend informieren."
+
+Clause 67: "Rückgabe von "Collect In-Store"-Bestellungen Wenn Sie sich dafür entschieden haben, Ihre Online-Bestellung im <<NAME>> Store abzuholen, wird/werden der/die Artikel für einen Zeitraum von 14 Tagen ab dem Datum, an dem Sie die Benachrichtigung erhalten haben, dass Ihre Bestellung abholbereit ist, für Sie im Store aufbewahrt. Wenn die Bestellung nicht innerhalb dieser Frist abgeholt wird, erstattet <<NAME>> den gesamten Bestellbetrag an die für den ursprünglichen Kauf verwendete Zahlungsart zurück."
+
+Clause 68: "Bei dem Service „JETZT RESERVIEREN und erst bei Abholung bezahlen“ ist die Online- Bezahlung nicht möglich. Die Bezahlung der Waren kann nur im Geschäft des <<NAME>> mit den dort akzeptierten Zahlungsmitteln bei Abholung der Waren erfolgen."
+
+Clause 69: "8.1 Es gilt ausschließlich deutsches Recht. UN-Kaufrecht findet keine Anwendung. Wenn der Käufer die Bestellung als Verbraucher abgegeben hat und zum Zeitpunkt der Bestellung seinen gewöhnlichen Aufenthalt in einem anderen Land hat, bleibt die Anwendung zwingender Rechtsvorschriften dieses Landes von der in Satz 1 getroffenen Rechtswahl unberührt."
+
+Clause 70: "(1) Dem Kunden werden, abhängig vom Ergebnis einer Bonitätsprüfung, verschiedene Zahlungsarten angeboten (Zahlung auf Rechnung, per Kreditkarte, SofortÜberweisung, PayPal oder Vorauskasse). Im Rahmen der Bonitätsprüfung werden die vom Kunden angegebenen Adressdaten herangezogen. "
+
+Clause 71: "Wir werden die zurückgegebenen Artikel überprüfen und Sie über Ihr Anrecht auf Erstattung der für die zurückgegebenen Artikel gezahlten Beträge informieren. Die Erstattung wird so schnell wie möglich erfolgen, in jedem Fall innerhalb von 14 Tagen ab dem Datum, an dem Sie uns die Ware zurückgegeben haben. Der Kaufpreis wird in derselben Weise wie beim Kauf zurückerstattet. Daher wird bei EC- oder Kreditkartenzahlung die dazugehörige Karte benötigt. Wird ein Geschenkbon vorgelegt, erhalten Sie eine Gutschriftkarte, die ausschließlich in Deutschland für unbestimmte Zeit gültig ist, um Waren in allen <<NAME>> Filialen oder auf example.com zu erwerben. Das Guthaben der Gutschriftkarte kann weder erstattet noch ausgezahlt werden."
+
+Clause 72: "7.1?Ist die Kaufsache mangelhaft, gelten die Vorschriften der gesetzlichen Mängelhaftung."
+
+Clause 73: "4.2 Der Versand der bestellten Ware erfolgt bei Wahl der Versandart „Standardversand“ versandkostenfrei. Bei Wahl anderer Versandarten (z.B. Expressversand) fallen Versandkosten an, die im Rahmen des Bestellvorgangs separat ausgewiesen sind."
+
+Clause 74: "10.7 Die Standard- und Expresslieferungen erfolgen durch die von (CLIENT ONE – PROVIDER) gewählten Paketdienste, die in der jeweiligen Bestellbestätigungsmail genannt werden. Sie erfolgen in jedem Fall von Montag bis Freitag zu den üblichen Geschäftszeiten mit Ausnahme der nationalen Feiertage. <<NAME>> behält sich das Recht vor, sich anderer Paketdienste zu bedienen und/oder von anderen Lieferarten Gebrauch zu machen. In diesem Fall wird die Abweichung auf dem Produktinformationsblatt oder in einer anderen diesbezüglichen Nachricht mitgeteilt. "

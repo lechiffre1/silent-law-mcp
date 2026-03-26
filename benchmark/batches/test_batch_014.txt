@@ -1,0 +1,33 @@
+Clause 210: "6.4. Entstandene Kosten der Geldübermittlung (Überweisungs- oder Wechselkursgebühren der Kreditinstitute) sind von Ihnen in den Fällen zu tragen, in denen die Lieferung in einen EU-Mitgliedsstaat erfolgt, die Zahlung aber außerhalb der Europäischen Union veranlasst wurde."
+
+Clause 211: "14.1
+
+Da Elektro- und Elektronikgeräte nicht in den Hausmüll gehören, müssen Altgeräte an einer Erfassungsstelle abgeben werden. Altgeräte aus privaten Haushalten können bei den Rückgabe- und Sammelstellen der öffentlich-rechtlichen Entsorgungsträger oder bei von Herstellern oder Vertreibern im Sinne des ElektroG eingerichteten Rücknahmestellen abgeben werden. <<NAME>> ist zur Erfüllung der Verpflichtungen nach dem ElektroG bei der <<NAME>> registriert und erfüllt die Verpflichtungen über die <<NAME>>. Auf der Seite von take-e-way können sie die nächste kostenfreie Rücknahmestelle in der Nähe zu finden.
+
+<<NAME>> ist als Vertreiber gem. § 3 Abs. 14 des Gesetzes zur Fortentwicklung der haushaltsnahen Getrennterfassung von wertstoffhaltigen Abfällen – Verpackungsgesetz (VerpackG) verpflichtet, sich einem flächendeckenden System zur Rücknahme von Verkaufsverpackungen nach § 7 VerpackG anzuschließen. Dieser Verpflichtung ist <<NAME>> selbstverständlich nachgekommen. Die von <<NAME>> versendeten Verpackungsmaterialien können durch die Besteller daher selber in einem nach § 13 ff. VerpackG entsprechenden System getrennt entsorgt werden. Es besteht aber auch die Möglichkeit, die verwendeten Materialien an <<NAME>> zurückzugeben, denn <<NAME>> ist im Rahmen der §§ 15 ff. VerpackG verpflichtet, entsprechende Verpackungen zurückzunehmen."
+
+Clause 212: "7.1 Bis zur vollständigen Bezahlung verbleiben die gelieferten Waren im Eigentum der Anbieterin."
+
+Clause 213: "(2) Bereits mit dem Einstellen des jeweiligen Produkts auf unserer Internetseite unterbreiten wir Ihnen ein verbindliches Angebot zum Abschluss eines Vertrages zu den in der Artikelbeschreibung angegebenen Bedingungen. "
+
+Clause 214: "Seit dem 24. März 2006 dürfen alte Elektrogeräte nicht über den Hausmüll entsorgt werden. Die Regelung betrifft alle elektronischen und elektrischen Geräte, von der elektrischen Zahnbürste bis zum Heimsolarium, von der Waschmaschine bis zur Digitalkamera, egal wie alt. Auch Leuchtmittel, Leuchtstoffröhren und Energiesparlampen gehören dazu. Die Geräte werden kostenfrei von Städten und Gemeinden zurückgenommen. Die Rücknahme erfolgt an Sammelstellen oder es wird sogar eine Abholung angeboten. In der Regel werden schon bestehende Sammelsysteme (z. B. Wertstoffhöfe, Sperrmüllabholung) genutzt."
+
+Clause 215: "Wenn Sie über diese Website Produkte aus einem anderen EU-Mitgliedstaat außerhalb Deutschlands bestellen möchten, dürfen Sie dies natürlich gerne tun; die bestellten Produkte können jedoch nur an eine <<NAME>>-Filiale in Deutschland oder eine Lieferadresse innerhalb Deutschlands (mit Ausnahme von Helgoland und <<STADT>>) geliefert werden"
+
+Clause 216: "Sind wir zu Einleitung von Maßnahmen, insbesondere zur Produktwarnung oder zum Produktrückruf verpflichtet, so wird der Kunde uns mit besten Kräften unterstützen."
+
+Clause 217: "7.2?Der Kunde wird gebeten, angelieferte Waren mit offensichtlichen Transportschäden bei dem Zusteller zu reklamieren und den Verkäufer hiervon in Kenntnis zu setzen. Kommt der Kunde dem nicht nach, hat dies keinerlei Auswirkungen auf seine gesetzlichen oder vertraglichen Mängelansprüche."
+
+Clause 218: "Während der Laufzeit des Vertrages können wir zu jeder Zeit den Vertrag sowie alle unsere Rechte oder Pflichten im Rahmen des Vertrages übertragen oder anderweitig darüber verfügen. Sofern es dabei zu einem vollständigen Austausch der Vertragspartei auf unserer Seite oder zumindest einer vollständigen Übertragung aller unserer Pflichten auf einen Dritten kommt, steht Ihnen das Recht zu, sich vom Vertrag zu lösen. Zur Vermeidung etwaiger Missverständnisse wird festgehalten, dass eine solche Übertragung, Abtretung oder sonstige Verfügung Ihre gesetzlichen Rechte als Verbraucherje nach Anwendbarkeit nicht beeinträchtigt und die gesetzlichen Gewährleistungsansprüche oder Ihnen gegenüber ausdrücklich oder stillschweigend abgegebene Gewährleistungen nicht aufzuheben, zu verringern oder auf sonstige Weise einzuschränken vermag."
+
+Clause 219: "9.6?Reicht der Wert des Aktionsgutscheins zur Deckung der Bestellung nicht aus, kann zur Begleichung des Differenzbetrages eine der übrigen vom Verkäufer angebotenen Zahlungsarten gewählt werden."
+
+Clause 220: "Durch die Nutzung von example.com bzw. durch das Aufgeben einer Bestellung erklärst du dich mit den hier aufgeführten Bedingungen (den „Bedingungen“) einverstanden. Bitte stelle sicher, dass du die Nutzungsbedingungen gelesen und verstanden hast, bevor du deine Bestellung aufgibst."
+
+Clause 221: "12. Bei Auswahl der Zahlungsart „Finanzierung“ kommt der Kaufvertrag erst nach erfolgreichem Abschluss des entsprechenden Darlehensvertrags des Kunden mit der <<NAME>>. Niederlassung Deutschland, <<STRASSE>>, 000000 <<STADT>> zustande. Consors Finanz ist ein Produkt der <<NAME>>. N?iederlassung Deutschland. example.com wird bei diesem Darlehensvertrag nicht Vertragspartner des Kunden. Weitere Einzelheiten sind der folgenden Übersicht zu entnehmen: https://example.com/infocenter/section/pay_finanzierung."
+
+Clause 222: "Die wesentlichen Merkmale der Ware und/oder Dienstleistung finden sich im jeweiligen Angebot."
+
+Clause 223: "13. Eine vorzeitige Kündigung einer getroffenen Vereinbarung über eine Ratenzahlung ist im Wege vorzeitiger Rückzahlung möglich: Sie haben das Recht, jederzeit den Kreditbetrag vor Ablauf der bedungenen Zeit zum Teil oder zur Gänze zurückzuzahlen. Die von Ihnen zu zahlenden Zinsen verringern sich bei vorzeitiger Kreditrückzahlung entsprechend dem dadurch verminderten Außenstand und entsprechend der dadurch verkürzten Vertragsdauer; laufzeitabhängige Kosten verringern sich verhältnismäßig."
+
+Clause 224: "iii. der Nutzer vor dem Absenden des Bestellformulars eventuelle Eingabefehler der Daten erkennen und korrigieren kann, indem er den Anweisungen auf der Seite folgt;"

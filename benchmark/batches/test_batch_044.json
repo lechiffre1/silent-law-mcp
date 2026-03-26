@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "660",
+    "text": "Bei einer fahrlässigen Verletzung von Vertragspflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglichen und auf deren Einhaltung Sie als Kunde regelmäßig vertrauen dürfen (sogenannte Kardinalpflichten), beschränkt sich unsere Haftung auf den Ersatz des vorhersehbaren, typischen Schadens.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "661",
+    "text": "Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
+    "expected_void": 0,
+    "topics": [
+      "arbitration"
+    ]
+  },
+  {
+    "clause_id": "662",
+    "text": "Wir behalten uns das Recht vor, Produkte jederzeit von der Website zu nehmen und Materialien oder Inhalte darauf zu entfernen oder zu ändern. Obwohl wir uns stets sehr bemühen, alle bei uns eingegangenen Bestellungen zu bearbeiten, können außergewöhnliche Umstände dazu führen, dass wir die Bearbeitung einer Bestellung nach Zusendung einer Bestellbestätigung ablehnen müssen. Wir behalten uns das Recht vor, dies jederzeit nach unserem Ermessen durchzuführen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "663",
+    "text": "(2) Bereits mit dem Einstellen des jeweiligen Produkts auf unserer Internetseite unterbreiten wir Ihnen ein verbindliches Angebot zum Abschluss eines Vertrages zu den in der Artikelbeschreibung angegebenen Bedingungen. ",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "664",
+    "text": "1.1.5 Die produktbeschreibenden Angaben, insbesondere Abbildungen, Zeichnungen, Beschreibungen, Maß-, Gewichts-, Leistungs- und Verbrauchsdaten sowie Angaben in Bezug auf die Verwendbarkeit von Geräten für neue Technologien sind insofern unverbindlich, als die gelieferte Ware nur unwesentlich (z.B. produktionsbedingt) von diesen Angaben abweicht.",
+    "expected_void": 0,
+    "topics": [
+      "description"
+    ]
+  },
+  {
+    "clause_id": "665",
+    "text": "<<NAME>> lässt bei der Annahme und Bearbeitung von Bestellungen größte Sorgfalt walten und bemüht sich, deine Bestellung gemäß der von dir ausgewählten Lieferoption zu liefern. ",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "666",
+    "text": "Nach einer Bestellung über unsere Website sind wir berechtigt, Ihre personenbezogenen Daten an das die gewünschte Zahlungsart abwickelnde Finanzinstitut oder an einen Zahlungsdienstleister weiterzugeben. Der Zahlungsdienstleister verwendet die Daten nur zur Abwicklung Ihres Zahlungsauftrags.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "667",
+    "text": "8.2 <<NAME>>. KG behält sich vor, bei der Bestellung von individualisierten Produkten eine besondere Prüfung durchzuführen und rassistisch, politisch und individuell diskriminierende Textinhalte und die Produktbestellung entsprechend abzulehnen.",
+    "expected_void": 0,
+    "topics": [
+      "intellectualProperty"
+    ]
+  },
+  {
+    "clause_id": "668",
+    "text": "3.    Sollte eine Bestimmung nichtig sein oder werden, bleiben die übrigen Bestimmungen in vollem Umfang wirksam. An die Stelle der unwirksamen Bestimmung treten – soweit vorhanden – die gesetzlichen Regelungen.",
+    "expected_void": 0,
+    "topics": [
+      "severability"
+    ]
+  },
+  {
+    "clause_id": "669",
+    "text": "Tritt der Verkäufer in Vorleistung, behält er sich bis zur vollständigen Bezahlung des geschuldeten Kaufpreises das Eigentum an der gelieferten Ware vor.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "670",
+    "text": "1.11.1 Unbeschränkte Haftung: Wir haften unbeschränkt für Vorsatz und grobe Fahrlässigkeit sowie nach Maßgabe des Produkthaftungsgesetzes. Für leichte Fahrlässigkeit haften wir bei Schaden aus der Verletzung des Lebens, des Körpers und der Gesundheit von Personen.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "671",
+    "text": "Im Übrigen ist jegliche Schadensersatzhaftung von uns, gleich aus welchem Rechtsgrund, ausgeschlossen.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "672",
+    "text": "Wir bieten folgende Zahlarten an: per Sofortüberweisung (Sofort), per PayPal, per Kreditkarte (VISA, Mastercard) oder per Rechnung (Klarna).\r\n\r\nDie Zahlungsoptionen Rechnung und Sofortüberweisung bieten wir Ihnen in Zusammenarbeit mit der Klarna Bank AB (publ), <<STADT>> 46, 111 34 <<STADT>>, Schweden an. Die Zahlung erfolgt jeweils an Klarna.\r\n\r\nRechnung: Die Zahlungsfrist beträgt [14] Tage ab Versand der Ware. Die vollständigen Rechnungsbedingungen für die Länder in denen diese Zahlart verfügbar ist finden Sie hier.\r\nSofortüberweisung: Verfügbar in Deutschland. Die Belastung Ihres Kontos erfolgt unmittelbar nach Abgabe der Bestellung.\r\n\r\n\r\nDie Nutzung der Zahlungsart Rechnung setzt eine positive Bonitätsprüfung  voraus. Insofern leiten wir Ihre Daten im Rahmen der Kaufanbahnung und Abwicklung des Kaufvertrages an Klarna zum Zwecke der Adress- und Bonitätsprüfung weiter. Bitte haben Sie Verständnis dafür, dass wir Ihnen nur diejenigen Zahlarten anbieten können, die aufgrund der Ergebnisse der Bonitätsprüfung zulässig sind. Weitere Informationen und Klarnas Nutzungsbedingungen finden Sie hier. Allgemeine Informationen zu Klarna erhalten Sie hier. Ihre Personenangaben werden von Klarna in Übereinstimmung mit den geltenden Datenschutzbestimmungen und entsprechend den Angaben in Klarnas Datenschutzbestimmungen behandelt.\r\n\r\nSollten Fragen zu Ihrer Bestellung aufkommen (Kauf auf Rechnung), klicken Sie hier.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "673",
+    "text": "Sämtliche von uns gelieferte Ware bleibt bis zur vollständigen Bezahlung und Ausgleich sämtlicher Ansprüche aus dem Liefervertrag Eigentum von <<NAME>>. Dies gilt auch für bedingte Forderungen.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "674",
+    "text": "Für Ihren Kauf stellt Ihnen der Händler mit Unterstützung der TeamBank AG <<STADT>>, <<STRASSE>>, 000000 <<STADT>> (im folgenden TeamBank AG) den Ratenkauf als weitere Zahlungsmöglichkeit bereit.\r\n\r\nDer Händler behält sich vor, Ihre Bonität zu prüfen. Die näheren Einzelheiten entnehmen Sie bitte dem Ratenkauf-Datenschutzhinweis in der Bestellstrecke. Sollte aufgrund nicht ausreichender Bonität oder des Erreichens der Händler-Umsatzgrenze die Nutzung des Ratenkaufs nicht möglich sein, behält sich der Händler vor, Ihnen eine alternative Abrechnungsmöglichkeit anzubieten.\r\n\r\nDer Vertrag über einen Ratenkauf kommt zwischen Ihnen und dem Händler zustande. Mit dem Ratenkauf entscheiden Sie sich für eine Abzahlung des Kaufpreises in monatlichen Raten. Über eine fest vereinbarte Laufzeit sind dabei monatliche Raten zu zahlen, wobei die Schlussrate unter Umständen von den vorherigen Ratenbeträgen abweicht. Das Eigentum an der Ware bleibt bis zur vollständigen Bezahlung vorbehalten.\r\n\r\nDie bei Nutzung des Ratenkaufs entstandenen Forderungen werden im Rahmen eines laufenden Factoringvertrages vom Händler an die TeamBank AG abgetreten. Zahlungen können mit schuldbefreiender Wirkung ausschließlich an die TeamBank AG geleistet werden.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  }
+]

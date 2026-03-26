@@ -1,0 +1,42 @@
+Clause 510: "Alle Bildrechte und Messdaten liegen bei der <<NAME>> oder ihren Partnern. Eine Verwendung ohne ausdrückliche Zustimmung ist nicht gestattet."
+
+Clause 511: "1. Die Darstellung der Artikel stellt kein rechtlich bindendes Angebot, sondern eine Aufforderung an den Kunden dar, dem <<NAME>> ein verbindliches Angebot zu unterbreiten. Auf der Bestellseite kann der Kunde seine Eingabe noch einmal überprüfen. Durch Anklicken des Buttons „kostenpflichtig bestellen“ schließt der Kunde den Bestellvorgang ab. Damit hat der Kunde eine verbindliche Bestellung abgegeben. Der Vorgang lässt sich jederzeit durch Schließen des Browser-Fensters abbrechen. Auf den einzelnen Seiten erhält der Kunde im Übrigen weitere Informationen, wie beispielsweise zu Korrekturmöglichkeiten. Nach Eingang seiner Bestellung im Online-Shop erhält der Kunde automatisch eine E-Mail, die seine Bestellung dokumentiert. Diese E-Mail bestätigt, dass die Bestellung beim <<NAME>> eingegangen ist; ein Vertrag kommt damit noch nicht zu Stande. Ein wirksamer Vertrag zwischen dem Kunden und dem <<NAME>> kommt erst dann zu Stande, wenn der <<NAME>> das Angebot des Kunden per EMail binnen von drei Werktagen annimmt.  Ein bindender Vertrag kann in Abhängigkeit von der gewählten Zahlungsart bereits vorher wie folgt zustande kommen:
+Bei der Zahlungsart „Kreditkarte“ kommt der Vertrag zum Zeitpunkt der Kreditkartenbelastung zustande; bei der Zahlungsart „Paypal“ zum Zeitpunkt der Bestätigung der Zahlungsanweisung an Paypal und bei der Zahlungsart „Sofort.“ zum Zeitpunkt der Bestätigung der Zahlungsanweisung an die Klarna GmbH."
+
+Clause 512: "2. Widerrufsrecht bei Kaufverträgen über Waren."
+
+Clause 513: "Beim Kauf von Artikeln im Vorverkauf werden diese an die von Ihnen gewählte Adresse zu den auf unserer Website angegebenen Bedingungen geliefert."
+
+Clause 514: "§ 3 Urheberrechte
+Die auf example.com von example.com angebotenen Motive und Designs sind frei von Rechten Dritter.
+
+Alle Bilder aus der Fotodatenbank von example.com sind unter der Creative Commons Zero (CC0) Lizenz veröffentlicht. Das heißt die Bilder dürfen kostenlos für alle legalen Zwecke benutzt werden."
+
+Clause 515: "Die Darstellung unserer Produkte in unserem Internetauftritt beinhaltet lediglich eine Aufforderung an den Kunden zur Abgabe eines Vertragsangebotes.
+Indem der Kunde eine Bestellung absendet, gibt er ein Angebot im Sinne des §145 BGB ab. Der Kunde erhält eine Bestätigung des Empfangs der Bestellung per E-Mail.
+
+"
+
+Clause 516: "12.2 IDENTITÄT DER FÜR DIE VERARBEITUNG VERANTWORTLICHEN PERSON Die persönlichen Daten werden von der Gesellschaft <<NAME>> mit Sitz in 1 rue <<STADT>>, 000000 <<STADT>> – Frankreich, eingetragen im Handelsregister <<STADT>> unter der Nummer 00 00 12345678, in ihrem Namen und auf ihre Rechnung und gegebenenfalls im Namen und auf Rechnung der Gesellschaft <<NAME>>, mit Sitz in 000000 <<STADT>>, Unternehmensnummer HRB 000000, nachsehend genannt “<<NAME>>”."
+
+Clause 517: "Handelt der Kunde als Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen mit Sitz im Hoheitsgebiet der Bundesrepublik Deutschland, ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag der Geschäftssitz des Verkäufers. Hat der Kunde seinen Sitz außerhalb des Hoheitsgebiets der Bundesrepublik Deutschland, so ist der Geschäftssitz des Verkäufers ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag, wenn der Vertrag oder Ansprüche aus dem Vertrag der beruflichen oder gewerblichen Tätigkeit des Kunden zugerechnet werden können. Der Verkäufer ist in den vorstehenden Fällen jedoch in jedem Fall berechtigt, das Gericht am Sitz des Kunden anzurufen."
+
+Clause 518: "1.5.4 Bei der Bezahlung mit PayPal werden Sie im Bestellprozess auf die Webseite des Online-Anbieters PayPal weitergeleitet. Um den Rechnungsbetrag über PayPal bezahlen zu können, müssen Sie dort registriert sein bzw. sich erst registrieren, mit Ihren Zugangsdaten legitimieren und die Zahlungsanweisung an uns bestätigen. Nach Abgabe der Bestellung im Shop fordern wir PayPal zur Einleitung der Zahlungstransaktion auf. Weitere Hinweise erhalten Sie beim Bestellvorgang. Die Zahlungstransaktion wird durch PayPal unmittelbar danach automatisch durchgeführt."
+
+Clause 519: "4. Die Gewährleistung erstreckt sich nicht auf normalen Verschleiß, Abnutzung, äußere Einflüsse oder Bedienungs- und Anwendungsfehler. Die Gewährleistung erlischt, wenn der Kunde die gelieferte Ware verändert, durch Dritte ohne Zustimmung des Verkäufers ändern lässt, unsachgemäß handhabt oder zweckentfremdet benutzt, es sei denn der Kunde führt den Nachweis, dass die zu gewährleistenden Mängel weder insgesamt noch teilweise durch solche Änderungen verursacht worden sind und dass die Mängelbeseitigung durch die Änderung nicht erschwert wird."
+
+Clause 520: "ii. Rückgaben in Annahmestellen: Ebenfalls können Sie eine Rückgabe in einer Annahmestelle in Deutschland (Abgabe bei der Post oder in einer Packstation) beantragen. Nachdem der Antrag überprüft wurde, erhalten Sie eine BestätigungsEmail und den frankierten Rücksendeschein zum Ausdrucken und zum Bekleben des Pakets. Zur Beantragung des frankierten Rücksendescheins gehen Sie wie folgt vor:"
+
+Clause 521: "Um Schnellkauf zu nutzen, müssen Sie sich für ein Kundenkonto anmelden und Ihre Kartendaten speichern. Dies können Sie bei einer Zahlung mit allen von dieser Website akzeptierten Kreditkarten durchführen, indem Sie „Meine Kartendaten speichern“ anklicken. Die folgenden Kartendaten werden dann gespeichert: Kartennummer, Name des Karteninhabers (genau wie auf der Karte angegeben) und Ablaufdatum. Wenn Sie Schnellkauf nutzen, muss die Zahlung per Kreditkarte erfolgen."
+
+Clause 522: "2.9 Der Vertragsschluss kann nur in deutscher Sprache erfolgen."
+
+Clause 523: "Indem Sie die Website nutzen und/oder auf der Website, über Telefon, E-Mail oder Live Chat eine Bestellung aufgeben, bestätigen Sie, dass Sie diese AGB und die Datenschutzerklärung gelesen haben und dass Sie diesen zustimmen. Bitte stellen Sie sicher, dass Sie vor Aufgabe einer Bestellung die Allgemeinen Geschäftsbedingungen gelesen und verstanden haben. Eine Bestellung kann nur dann aufgegeben werden, wenn Sie zuvor bestätigt haben, dass Sie diese AGB akzeptieren."
+
+Clause 524: "Paketzustellungen werden in ca. 1 bis 3 Werktagen ausgeliefert und ca. 10 Werktagen bei Artikeln, die per Spedition geliefert werden. Bitte beachten Sie, dass sich bei dem Zahlungsmittel „Vorkasse“ die angegebene Lieferfrist um 3 Werktage verlängert und die so verlängerte Lieferfrist mit dem Tag der Zahlungsanweisung durch Sie beginnt.
+
+Sofern nichts anderes vereinbart ist, erfolgt die Lieferung an die von Ihnen angegebene Lieferadresse, die per LKW erreichbar sein muss. Die Lieferung erfolgt nur innerhalb Deutschlands. Auslieferungen ins Ausland sind derzeit leider nicht möglich. Durch eine von der Rechnungsadresse abweichende Lieferadresse ändert sich unser Vertragspartner nicht. Die Erfüllung unserer Pflichten, insbesondere bezüglich bestehender Informationspflichten, werden wir daher im Hinblick auf die angegebene Rechnungsadresse sicherstellen. Bei der Zahlungsart Rechnung ist die Eingabe einer abweichenden Lieferanschrift nicht möglich.
+
+Die Lieferung von Pfandartikeln erfolgt wie bei Paketzustellungen und Speditionslieferungen durch die üblichen Dienstleister auf dem Versandweg. Die Rückgabe von Getränkeleergut ist bequem und einfach in einer Filiale von <<NAME>> Marken-Discount möglich. Ihre nächstgelegene <<NAME>>-Filiale finden Sie ganz leicht unter example.com/filialfinder.“
+
+"

@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "345",
+    "text": "Falls wir es zu irgendeinem Zeitpunkt während der Laufzeit des Vertrages versäumen auf die strikte Erfüllung Ihrer Pflichten im Rahmen des Vertrages oder dieser Bedingungen zu bestehen, oder falls wir irgendwelche Rechte oder Rechtsmittel, die uns im Rahmen des Vertrages oder dieser Bedingungen zustehen, nicht ausüben, stellt dies keinen Verzicht auf diese Rechte und Rechtsmittel und keine Einschränkung dieser Rechte oder Rechtsmittel dar und entbindet Sie nicht von deren Erfüllung.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "346",
+    "text": "(4) Muster-Widerrufsformular\r\n\r\n(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)\r\n\r\nAn\r\n\r\n<<NAME>> GmbH\r\n\r\n<<STRASSE>>\r\n\r\n000000 <<STADT>>\r\n\r\nFax: 00 00 12345678\r\n\r\nMail: hello@example.com\r\n\r\nWiderruf\r\n\r\nHiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*):\r\n\r\n___________________________________________________\r\n\r\n___________________________________________________\r\n\r\nBestellt am (*)/erhalten am (*): __________________________\r\n\r\nName des/der Verbraucher(s): __________________________\r\n\r\nAnschrift des/der Verbraucher(s): ________________________\r\n\r\n____________________________________________________\r\n\r\nUnterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)\r\n\r\nDatum: _______________________________________\r\n\r\n(*) Unzutreffendes streichen.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "347",
+    "text": "Sämtliche aufgegebenen Bestellungen bedürfen unserer Bestätigung. Wir sind berechtigt, Bestellungen jederzeit im Voraus zu bestätigen und/oder Bestellungen ohne Angabe von Gründen und ohne Haftungsübernahme gegenüber Ihnen oder Dritten abzulehnen. Bestätigen wir Ihre Bestellung nicht innerhalb von zehn (10) Arbeitstagen, gilt sie als abgelehnt.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "348",
+    "text": "10.7 Die vorstehenden Haftungsregelungen gelten auch im Hinblick auf die Haftung des Verkäufers für seine Erfüllungsgehilfen und gesetzlichen Vertreter.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "349",
+    "text": "Mit dem DHL Wunschpaket hast du zusätzlich die Möglichkeit, deine Sendung zu einem selbst ausgewählten Wunschdatum und Zeitpunkt an diesem Tag liefern zu lassen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "350",
+    "text": "5. Bestellungen werden nur ab einem Warenwert von € 9,95 zzgl. Versandkosten ausgeführt.\r\n\r\nBei Bestellungen des Kunden über das Internet oder per E-Mail wird der Vertragstext gespeichert und dem Käufer nebst dieser Allgemeinen Geschäftsbedingungen per E-Mail mit der Auftragsbestätigung zugesandt.\r\n\r\n ",
+    "expected_void": 0,
+    "topics": [
+      "textStorage"
+    ]
+  },
+  {
+    "clause_id": "351",
+    "text": "Sämtliche Lieferungen und Leistungen, die die <<NAME>> im Zusammenhang mit dem Verkauf und der Lieferung von Waren (Fanartikeln) aus dem Onlineshop und dem Fankatalog erbringt, erfolgen ausschließlich auf der Grundlage dieser Allgemeinen Geschäftsbedingungen (AGB).",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "352",
+    "text": "2. Die gesetzlichen Mängelansprüche des Kunden bleiben im Falle des Bestehens einer Garantie für die bestellte Ware unberührt.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "353",
+    "text": "Verfassen Sie eine Kundenrezension, sind wir berechtigt, diesen Text über alle Kanäle, z.B. stationär, Onlineshop, eReader, und Social Media Auftritte der <<NAME>> oder unserer Tochtergesellschaften und rechtlich verbundenen Unternehmen anzuzeigen. Wir behalten uns vor, eine Rezension nicht oder nur für einen begrenzten Zeitraum und, soweit dies aus rechtlichen Gründen geboten ist (z.B. bei Verletzung von Persönlichkeitsrechten), gekürzt anzuzeigen. Kundenrezensionen geben ausschließlich Ihre Meinung wieder und stimmen nicht unbedingt mit unserer Auffassung überein.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "354",
+    "text": "10.2 Zur Ausübung eines Zurückbehaltungsrechts ist der Kunde nur insoweit befugt, als sein Gegenanspruch auf demselben Vertragsverhältnis beruht.\r\n\r\n",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "355",
+    "text": "12.2 Einzelne Produkte können von der Gutscheinaktion ausgeschlossen sein, sofern sich eine entsprechende Einschränkung aus dem Inhalt des Aktionsgutscheins ergibt.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "356",
+    "text": "2. Die akzeptierten Zahlungsarten bei Bestellabgabe im Online Shop sind Sofortüberweisung, Kreditkartenzahlung, PayPal, Vorkasse und Finanzierung. In Zusammenarbeit mit <<NAME>> (Unzer), <<STRASSE>>, 000000 <<STADT>>, bieten wir Ihnen den Rechnungskauf als Zahlungsoption an. Bei Speditionslieferung stehen dem Käufer weiter die Zahlarten Barzahlung oder EC-Kartenzahlung/Girocard bei Lieferung zur Verfügung. Bei Selbstabholung stehen dem Käufer zudem die Zahlarten Barzahlung, EC-Kartenzahlung/Girocard und Kreditkarte (Visa/Mastercard) bei Abholung zur Verfügung.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "357",
+    "text": "Der Verkäufer behält sich nach Maßgabe des § 3 der Allgemeinen Geschäftsbedingungen (AGB) des Verkäufers vor, die versprochene Leistung und damit die Lieferung der Ware im Fall ihrer Nichtverfügbarkeit nicht zu erbringen (siehe oben).",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "358",
+    "text": "Der Kaufpreis wird mit Vertragsschluss sofort fällig. Bei Bezahlung per Rechnung enthält die Rechnung das Fälligkeitsdatum. Kommen Sie in Zahlungsverzug, so ist <<NAME>> berechtigt, Verzugszinsen zu berechnen.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "359",
+    "text": "1. Der Kunde trägt die Kosten der Versendung ab dem Ort der Niederlassung der Firma <<NAME>>.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  }
+]

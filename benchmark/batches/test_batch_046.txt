@@ -1,0 +1,58 @@
+Clause 690: "2.    Derzeit versendet der <<NAME>> Markt Waren nur innerhalb Deutschlands, daher muss sich die Lieferadresse in Deutschland befinden."
+
+Clause 691: "5. Der Vertragstext wird beim Verkäufer nicht gespeichert und kann nach Abschluss des Bestellvorgangs nicht mehr abgerufen werden. Der Käufer kann zum Ausdrucken des Vertragstextes die Eingangsbestätigung benutzen."
+
+Clause 692: "Die Lieferfristen beginnen mit der Bestellbestätigung, mit Ausnahme von vorbestellten Produkten, für die die Frist mit der Verfügbarkeit der Produkte beginnt."
+
+Clause 693: "7.1?Ist die Kaufsache mangelhaft, gelten die Vorschriften der gesetzlichen Mängelhaftung."
+
+Clause 694: "Für sämtliche Rechtsbeziehungen der Parteien gilt das Recht der Bundesrepublik Deutschland unter Ausschluss der Gesetze über den internationalen Kauf beweglicher Waren. Bei Verbrauchern gilt diese Rechtswahl nur insoweit, als nicht der gewährte Schutz durch zwingende Bestimmungen des Rechts des Staates, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat, entzogen wird."
+
+Clause 695: "SPÄTER ZAHLEN – Kunden in Schweden, Finnland, Norwegen, Dänemark, Deutschland, Österreich, Niederlande und Großbritannien können sofort kaufen und später bezahlen. Diese Option wird dir an der Kasse angezeigt, falls du dazu berechtigt bist. Wenn du nicht berechtigt bist, werden dir weiterhin die „Jetzt bezahlen“-Optionen angezeigt. Du erhältst Informationen darüber, wie und wann du bezahlen musst, sobald deine Bestellung versandt wurde. * Bitte beachte, dass <<NAME>> keine Details darüber bereitstellen kann, warum dir unsere Optionen „Später bezahlen“ oder „Slice It“ nicht zur Verfügung stehen. Bei Fragen zur Zahlung wende dich bitte an den Klarna-Kundendienst."
+
+Clause 696: "Soweit nicht nachstehend ausdrücklich anders vereinbart, gilt das gesetzliche Mängelhaftungsrecht.
+
+Für Verbraucher beträgt die Verjährungsfrist für Mängelansprüche bei gebrauchten Sachen ein Jahr ab Ablieferung der Ware.
+
+Für Unternehmer beträgt die Verjährungsfrist für Mängelansprüche ein Jahr ab Gefahrübergang; die gesetzlichen Verjährungsfristen für den Rückgriffsanspruch nach § 478 BGB bleiben unberührt.
+
+Gegenüber Unternehmern gelten als Vereinbarung über die Beschaffenheit der Ware nur unsere eigenen Angaben und die Produktbeschreibungen des Herstellers, die in den Vertrag einbezogen wurden; für öffentliche Äußerungen des Herstellers oder sonstige Werbeaussagen übernehmen wir keine Haftung.
+
+Ist die gelieferte Sache mangelhaft, leisten wir gegenüber Unternehmern zunächst nach unserer Wahl Gewähr durch Beseitigung des Mangels (Nachbesserung) oder durch Lieferung einer mangelfreien Sache (Ersatzlieferung).
+
+Die vorstehenden Einschränkungen und Fristverkürzungen gelten nicht für Ansprüche aufgrund von Schäden, die durch uns, unsere gesetzlichen Vertreter oder Erfüllungsgehilfen verursacht wurden
+
+bei Verletzung des Lebens, des Körpers oder der Gesundheit
+bei vorsätzlicher oder grob fahrlässiger Pflichtverletzung sowie Arglist
+bei Verletzung wesentlicher Vertragspflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrages überhaupt erst ermöglicht und auf deren Einhaltung der Vertragspartner regelmäßig vertrauen darf (Kardinalpflichten)
+im Rahmen eines Garantieversprechens, soweit vereinbart
+soweit der Anwendungsbereich des Produkthaftungsgesetzes eröffnet ist.
+Informationen zu gegebenenfalls geltenden zusätzlichen Garantien und deren genaue Bedingungen findest du jeweils beim Produkt und auf besonderen Informationsseiten im Onlineshop."
+
+Clause 697: "4.2?Bei Lieferungen in Länder außerhalb der Europäischen Union können im Einzelfall weitere Kosten anfallen, die der Verkäufer nicht zu vertreten hat und die vom Kunden zu tragen sind. Hierzu zählen beispielsweise Kosten für die Geldübermittlung durch Kreditinstitute (z.B. Überweisungsgebühren, Wechselkursgebühren) oder einfuhrrechtliche Abgaben bzw. Steuern (z.B. Zölle). Solche Kosten können in Bezug auf die Geldübermittlung auch dann anfallen, wenn die Lieferung nicht in ein Land außerhalb der Europäischen Union erfolgt, der Kunde die Zahlung aber von einem Land außerhalb der Europäischen Union aus vornimmt."
+
+Clause 698: "Vorbehaltlich des vorstehenden Abschnitts und wenn in diesen Bedingungen nicht anderweitig festgelegt,
+übernehmen wir im Falle von Verträgen mit Unternehmen i.S.d. § 14 BGB insbesondere keine Haftung für
+folgende Verluste:
+i. Verdienst- oder Umsatzverluste
+ii. Geschäftsverluste
+15
+iii. Gewinn- oder Vertragsverluste
+iv. Verluste von erwarteten Einsparungen
+v. Verluste der an uns übermittelten Daten und
+vi. Verluste von Verwaltungs- oder Bürozeiten"
+
+Clause 699: "9.2?Einzelne Produkte können von der Gutscheinaktion ausgeschlossen sein, sofern sich eine entsprechende Einschränkung aus dem Inhalt des Aktionsgutscheins ergibt."
+
+Clause 700: "10.6?Reicht der Wert des Geschenkgutscheins zur Deckung der Bestellung nicht aus, kann zur Begleichung des Differenzbetrages eine der übrigen vom Verkäufer angebotenen Zahlungsarten gewählt werden."
+
+Clause 701: "10.2 Im kaufmännischen Geschäftsverkehr gilt zusätzlich folgendes: Die Ware darf vom Käufer nur im Rahmen des ordentlichen Geschäftsgangs veräußert werden. Wir behalten uns vor, vorstehende Zustimmung zur Weiterveräußerung der unter Eigentumsvorbehalt gelieferten Waren zu widerrufen sowie im Falle Ihres Zahlungsverzuges vom Vertrag zurückzutreten und die Herausgabe der Ware zu verlangen. Forderungen aus der Weiterveräußerung von Waren unter Eigentumsvorbehalt sind uns zur Sicherung unserer Ansprüche abgetreten. Sie haben uns im Falle bei Ihnen vorgenommener Pfändung in vorbehaltsbelastete Ware unverzüglich zu unterrichten. Wir verpflichten uns, die uns zustehenden Sicherheiten auf Ihr Verlangen insoweit freizugeben, als der Wert unserer Sicherheiten die zu sichernde Forderung um mehr als 10% übersteigt."
+
+Clause 702: "2.    Der Vertragsschluss erfolgt ausschließlich in deutscher Sprache."
+
+Clause 703: "Das Widerrufsrecht besteht nicht bei den folgenden Verträgen:
+
+Verträge zur Lieferung von Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist oder die eindeutig auf die persönlichen Bedürfnisse des Verbrauchers zugeschnitten sind
+Verträge zur Lieferung versiegelter Waren, die aus Gründen des Gesundheitsschutzes oder der Hygiene nicht zur Rückgabe geeignet sind, wenn ihre Versiegelung nach der Lieferung entfernt wurde."
+
+Clause 704: "4.3?Die Zahlungsmöglichkeit/en wird/werden dem Kunden im Online-Shop des Verkäufers mitgeteilt."

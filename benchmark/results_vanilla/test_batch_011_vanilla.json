@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "165",
+    "clause_text_truncated": "1.7.3 Die Ware bleibt bis zur vollständigen Zahlung des Kaufpreises unser Eigentum.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "166",
+    "clause_text_truncated": "§ 4.4 Dies gilt insbesondere wenn Medien mit folgenden Inhalten an <<NAME>> übersendet werden: illegale, Gewalt verherrlichende Darstellungen Volksver",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "167",
+    "clause_text_truncated": "12.1 WAS SIND PERSONENBEZOGENE DATEN? DER BEGRIFF \" PERSONENBEZOGENE DATEN\" BEZEICHNET ALLE INFORMATIONEN, DIE ES ERMÖGLICHEN, EINE NATÜRLICHE PERSON ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "168",
+    "clause_text_truncated": "Es ist wichtig, dass Sie folgende Regeln für die Rückgabe von einem oder mehreren Produkten einhalten: 1. Legen Sie das oder die Produkte, das oder di",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "169",
+    "clause_text_truncated": "3. Die in Ziffer 2. genannten Verjährungsfristen gelten nicht für Schadensersatzansprüche im Falle des Vorsatzes oder bei arglistigem Verschweigen ein",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "170",
+    "clause_text_truncated": "5.3 <<NAME>>. KG ist zu Teilleistungen berechtigt, soweit dies dem Käufer zumutbar ist.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "171",
+    "clause_text_truncated": "11.9 Falls der Widerruf nicht im Einklang mit den anwendbaren Vorschriften erfolgt, führt er nicht zur Auflösung des Vertrages und folglich zu keinem ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "172",
+    "clause_text_truncated": "(4) Die gesetzlichen Mängelansprüche des Kunden bleiben im Falle des Bestehens oder Erwerbs einer Garantie für die bestellte Ware unberührt.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "173",
+    "clause_text_truncated": "6.4. Soweit bei den einzelnen Zahlungsarten nicht anders angegeben, sind die Zahlungsansprüche aus dem geschlossenen Vertrag sofort zur Zahlung fällig",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "174",
+    "clause_text_truncated": "Die Mängelhaftung richtet sich nach der Regelung \"Gewährleistung\" in unseren Allgemeinen Geschäftsbedingungen (Teil I). Diese AGB und Kundeninformatio",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "175",
+    "clause_text_truncated": "3.2 Angebote und damit die Möglichkeit zum Vertragsschluss werden ausschließlich in deutscher Sprache angeboten.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "176",
+    "clause_text_truncated": "Alle Mitteilungen, die Sie an uns senden, sollten vorzugsweise über unser Webformular an uns übermittelt werden. Vorbehaltlich der Bestimmungen in obi",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "177",
+    "clause_text_truncated": "Lieferung der Geschenkkarte <<NAME>> liefert die Geschenkkarte bei Bestellung im Online Shop an jede Adresse in Deutschland per Post. Die Lieferzeit b",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "178",
+    "clause_text_truncated": "1.2 Verbraucher ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbstän",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "179",
+    "clause_text_truncated": "Diese Bedingungen gelten, ebenso wie die weiteren Bestimmungen dieser allgemeinen Geschäftsbedingungen, für Sie, wenn Sie einen Kauf tätigen und den S",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

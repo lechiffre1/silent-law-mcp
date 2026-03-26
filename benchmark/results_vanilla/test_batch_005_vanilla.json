@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "75",
+    "clause_text_truncated": "Speditionsversand Der Paketversand für Kleinmöbel und Boutique-Artikel erfolgt durch DHL-Paket. Großmöbel werden durch Speditionen zugestellt. Die Lie",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "76",
+    "clause_text_truncated": "c. Waren, die schnell verderben können oder deren Verfallsdatum schnell überschritten würde;",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "77",
+    "clause_text_truncated": "5.4 Wir sind auf Verlangen des Kunden zur Rückübertragung bzw. Freigabe der Sicherheiten verpflichtet, wenn der Wert der uns gegebenen Sicherheit die ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "78",
+    "clause_text_truncated": "Für Verbraucher gilt: Werden Waren mit offensichtlichen Transportschäden angeliefert, so reklamieren Sie solche Fehler bitte möglichst sofort beim Zus",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "79",
+    "clause_text_truncated": "Von <<NAME>>-Geschäften ausgestellte Einkaufs- oder Geschenkgutscheine gelten nicht für den Kauf von Artikeln über diese Website.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "80",
+    "clause_text_truncated": "Der das Geschenk bestellt hat, eine Erstattung im Rahmen des Widerrufsrechts beantragen (eine Rückerstattung kann ausschließlich auf das für die Beste",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "81",
+    "clause_text_truncated": "1. Soweit der Kunde Waren über die Website example.com oder example.com bestellt, gelten die im Folgenden unter Absatz 2 bis 7, 10 genannten Bestimmun",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "82",
+    "clause_text_truncated": "Soweit nach diesen Bestimmungen unsere Haftung ausgeschlossen ist, gilt dies auch für die Haftung unserer Organe und Erfüllungs- und Verrichtungsgehil",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "83",
+    "clause_text_truncated": "Für einen etwaigen Wertverlust der Produkte müssen Sie nur aufkommen, wenn dieser Wertverlust auf nicht-sachgemäßen Umgang Ihrerseits zurückzuführen i",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "84",
+    "clause_text_truncated": "Widerrufsinformation Widerrufsrecht Sie können Ihre Vertragserklärung innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt nac",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "85",
+    "clause_text_truncated": "7.1 Die Zahlung erfolgt wahlweise per Überweisung, PayPal, Kauf auf Rechnung oder mit sofortüexample.com.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "86",
+    "clause_text_truncated": "Sie können Ihrer Auswahl jederzeit Produkte hinzufügen, indem Sie auf „Ihrem Warenkorb hinzufügen“ klicken oder Ihren Einkauf beenden oder weiter im O",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "87",
+    "clause_text_truncated": "3.9 Gutscheine werden dem Kunden wie folgt überlassen: per E-Mail postalisch",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "88",
+    "clause_text_truncated": "Im Sinne dieser Bedingungen gilt die „Lieferung“ als ausgeführt bzw. die Bestellung als „geliefert“, sobald Sie oder ein von Ihnen benannter Dritter d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "89",
+    "clause_text_truncated": "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit, die Sie hier finden: https://ec.europa.eu/consumers/odr/. Zur",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not reveal a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

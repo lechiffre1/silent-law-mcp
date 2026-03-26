@@ -1,0 +1,11 @@
+{
+  "total_clauses": 3759,
+  "mcp_called_count": 1310,
+  "status_counts": {
+    "NEEDS_REVIEW": 2749,
+    "NOT_CHECKED": 346,
+    "VALID": 616,
+    "VOID": 48
+  },
+  "output_file": "benchmarks\\agb_de_full_silent_law_benchmark.jsonl"
+}

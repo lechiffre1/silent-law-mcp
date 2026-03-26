@@ -39,3 +39,16 @@ uv.lock
 # Distribution
 *.whl
 *.tar.gz
+
+# MCP client config (local)
+.mcp.json
+
+# Windows artifacts
+nul
+
+# Benchmark dataset files (downloadable from HuggingFace)
+benchmark/dataset/
+benchmark/*.parquet
+benchmark/*.jsonl
+benchmark/ground_truth.json
+benchmark/ground_truth_test.json

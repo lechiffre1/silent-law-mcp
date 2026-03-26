@@ -1,0 +1,30 @@
+Clause 525: "2.1.     Ihre Bestellung auf dieser Website stellt ein Angebot zum Kauf unter diesen Verkaufsbedingungen dar."
+
+Clause 526: "e. alkoholische Getränke, deren Preis bei Vertragsschluss vereinbart wurde, die aber frühestens 30 Tage nach Vertragsschluss geliefert werden können und deren aktueller Wert von Schwankungen auf dem Markt abhängt, auf die der Unternehmer keinen Einfluss hat;"
+
+Clause 527: "1. Für Bestellungen im EP:Onlineshop gelten die zum Zeitpunkt der Bestellung im Angebot aufgeführten Preise. Die angegebenen Preise sind Endpreise in Euro, das heißt sie beinhalten alle prices:vat sowie die gesetzliche Umsatzsteuer. Soweit nicht anders vereinbart, ist der Versand bzw. die Lieferung kostenpflichtig. Der <<NAME>> berechnet für die Verwendung der Zahlungsarten keine zusätzlichen Kosten. Weitere Steuern und Kosten fallen nicht an."
+
+Clause 528: "11.1. Die EU-Kommission stellt im Internet unter folgendem Link eine Plattform zur Online-Streitbeilegung bereit: https://ec.europa.eu/consumers/odr. Diese Plattform dient als Anlaufstelle zur außergerichtlichen Beilegung von Streitigkeiten aus Online-Kauf- oder Dienstleistungsverträgen, an denen ein Verbraucher beteiligt ist."
+
+Clause 529: "Für alle Bestellungen aus dem <<NAME>>! OnlineShop gelten ausschließlich die nachstehenden Allgemeinen Geschäftsbedingungen."
+
+Clause 530: "1. Der Käufer erkennt ausdrücklich an, dass alle geistigen Eigentumsrechte an den angezeigten Informationen, Ankündigungen oder sonstigen Aussagen zu den Produkten und/oder der Website bei <<NAME>>, seinen Zulieferern oder anderen Rechtsinhabern liegen."
+
+Clause 531: "14.4 Bei Lieferung von Software, Literatur, Digitale Inhalten gelten über die Bedingungen des Verkäufers hinaus, die besonderen Lizenz- und sonstigen Bedingungen des Herstellers. Mit der Entgegennahme der Software erkennt der Kunde deren Geltung ausdrücklich an."
+
+Clause 532: "Um Ihre Kartendaten zu speichern und um Schnellkauf zu nutzen, müssen Sie die geltende Datenschutzerklärung und Bedingungen akzeptieren"
+
+Clause 533: "Die Veranstaltungsdatenbank von <<NAME>> zeigt immer den Endpreis für Sie an. Je nach Versandart kommen ggf. von Ihnen gewählte Versandkosten hinzu. Im Endpreis enthalten ist eine Vorverkaufsgebühr, die jeweils gültige Mehrwertsteuer, sowie bei einigen Veranstaltungen Zwischengebühren (wie z.B. Systemgebühren, Refundierungsgebühr etc.) seitens Dritter. Diese Gebühren können an den Kunden weitergegeben werden. Für exklusive Veranstaltungen, die nur über dritte Agenturen bezogen werden können, wird eine ggf. erhobene Bearbeitungsgebühr ohne Aufschlag an Sie weiterberechnet. Maßgeblich ist immer der Endpreis von <<NAME>>. Er kann aus o.g. Gründen von dem ursächlich auf das Ticket aufgedruckten Ticketpreis abweichen. Ein Reklamationsanspruch entsteht daraus nicht."
+
+Clause 534: "3.2. Der vollständige Vertragstext wird von uns nicht gespeichert. Vor Absenden der Bestellung über das Online - Warenkorbsystem  können die Vertragsdaten über die Druckfunktion des Browsers ausgedruckt oder elektronisch gesichert werden. Nach Zugang der Bestellung bei uns werden die Bestelldaten, die gesetzlich vorgeschriebenen Informationen bei Fernabsatzverträgen und die Allgemeinen Geschäftsbedingungen nochmals per E-Mail an Sie übersandt.
+"
+
+Clause 535: "(2) Für Schadensersatzansprüche gelten die Haftungsbeschränkungen des § 9."
+
+Clause 536: "2) Alle Artikel, die Sie im Warenkorb abgelegt haben, können Sie einsehen, wenn Sie auf "Warenkorb" klicken. Hier können Sie auch Artikel löschen oder die Anzahl ändern."
+
+Clause 537: "5.4?Bei Selbstabholung informiert der Verkäufer den Kunden zunächst per E-Mail darüber, dass die von ihm bestellte Ware zur Abholung bereit steht. Nach Erhalt dieser E-Mail kann der Kunde die Ware nach Absprache mit dem Verkäufer am Sitz des Verkäufers abholen. In diesem Fall werden keine Versandkosten berechnet."
+
+Clause 538: "4. Für Verbraucher beträgt die Gewährleistungsfrist zwei Jahre ab Ablieferung der Ware. Für Unternehmer beträgt die Gewährleistungsfrist ein Jahr ab Ablieferung der Ware. "
+
+Clause 539: "9.4.1 Rückerstattung Wird das Produkt innerhalb von 14 Tagen nach der Lieferung an die Kundin zurückgesandt, erstattet <<NAME>> dieser die Artikel in Bargeld über denselben Zahlungsweg, der bei der Bestellung gewählt worden ist. <<NAME>> verpflichtet sich zur Erstattung innerhalb von maximal 14 Tagen ab Benachrichtigung über die Ausübung des Widerrufsrechts der Kundin, es sei denn, die Kundin hat die Retourenware nicht zurückgesendet. In diesem Fall behält sich <<NAME>> das Recht vor, die Erstattung der Kundin bis zum Eingang der Güter oder bis zum Nachweis durch die Kundin zu vertagen, dass besagte Güter versandt wurden (der frühere der beiden Termine gilt). Haben Sie von unserem freiwillig gewährten Rücktrittsrecht Gebrauch gemacht, erstatten wir Ihnen den gezahlten Betrag entweder als Gutschein oder erstatten das Geld auf dem von Ihnen getätigten Zahlungsweg spätestens 30 Tage, nachdem Sie uns gegenüber den Rückerstattungswunsch angezeigt haben, soweit Sie unsere unter 9.2 statuierten Rückgabebedingungen eingehalten haben."

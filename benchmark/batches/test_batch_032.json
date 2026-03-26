@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "480",
+    "text": "1.3 Abweichenden oder ergänzenden Geschäftsbedingungen des Kunden wird hiermit ausdrücklich widersprochen.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "481",
+    "text": "6.2.1 Bei der Zahlungsart Rechnung räumt <<NAME>> dem Kunden ein Zahlungsziel von 14 Tagen ab Erhalt der Ware ein. Diese Zahlungsart steht ausschließlich Verbrauchern zur Verfügung und erfordert, dass Rechnungs- und Lieferanschrift identisch sind.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "482",
+    "text": "b) ob und gegebenenfalls in welcher Höhe eine Mindesteinkaufsumme zu erfüllen ist und",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "483",
+    "text": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden. Wir tragen die Kosten der Rücksendung der Waren, wenn Sie den beigefügten Rücksendeaufkleber verwenden. Anderenfalls tragen Sie die unmittelbaren Kosten der Rücksendung. Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "484",
+    "text": "Das nachfolgend aufgeführte Widerrufsrecht steht nur unseren Kunden zu, die Verbraucher im Sinne des § 13 BGB sind.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "485",
+    "text": "(3) Der Vertrag kommt über das Online-Warenkorbsystem wie folgt zustande:\r\nDie zum Kauf beabsichtigten Waren werden im \"Warenkorb\" abgelegt. Über die entsprechende Schaltfläche in der Navigationsleiste können Sie den \"Warenkorb\" aufrufen und dort jederzeit Änderungen vornehmen.\r\nNach Aufrufen der Seite \"Kasse\" und der Eingabe der persönlichen Daten sowie der Zahlungs- und Versandbedingungen werden Ihnen abschließend die Bestelldaten als Bestellübersicht angezeigt.\r\n\r\nSoweit Sie als Zahlungsart ein Sofortzahl-System (z.B. PayPal / PayPal Express, Amazon-Payments, Sofortüberweisung) nutzen, werden Sie entweder auf die Bestellübersichtsseite in unserem Online-Shop geführt oder auf die Internetseite des Anbieters des Sofortzahl-Systems weitergeleitet.\r\nErfolgt eine Weiterleitung zu dem jeweiligen Sofortzahl-System, nehmen Sie dort die entsprechende Auswahl bzw. Eingabe Ihrer Daten vor. Abschließend werden Ihnen auf der Internetseite des Anbieters des Sofortzahl-Systems oder nachdem Sie zurück in unseren Online-Shop geleitet wurden, die Bestelldaten als Bestellübersicht angezeigt.\r\n\r\nVor Absenden der Bestellung haben Sie die Möglichkeit, die Angaben in der Bestellübersicht nochmals zu überprüfen, zu ändern (auch über die Funktion \"zurück\" des Internetbrowsers) bzw. die Bestellung abzubrechen.\r\nMit dem Absenden der Bestellung über die entsprechende Schaltfläche (\"zahlungspflichtig bestellen\" oder ähnliche Bezeichnung) erklären Sie rechtsverbindlich die Annahme des Angebotes, wodurch der Vertrag zustande kommt.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "486",
+    "text": "Wenn Sie das gewünschte Produkt gefunden haben, können Sie dieses unverbindlich durch Anklicken des Buttons [In den Warenkorb] in den Warenkorb legen. Den Inhalt des Warenkorbs können Sie jederzeit durch Anklicken des Buttons [Warenkorb] unverbindlich ansehen. Die Produkte können Sie jederzeit durch Anklicken des Buttons [entfernen] wieder aus dem Warenkorb entfernen. Wenn Sie die Produkte im Warenkorb kaufen wollen, klicken Sie den Button [zur Kasse]. Bitte geben Sie dann Ihre Daten ein. Die Pflichtangaben sind mit einem * gekennzeichnet. Eine Registrierung ist nicht erforderlich. Ihre Daten werden verschlüsselt übertragen. Nach Eingabe Ihrer Daten und Auswahl der Zahlungsart gelangen Sie über den Button [Mit Bestellung fortfahren] zur Bestellseite, auf der Sie Ihre Eingaben nochmals überprüfen können. Durch Anklicken des Buttons [Zahlungspflichtig Bestellen] schließen Sie den Bestellvorgang ab. Der Vorgang lässt sich jederzeit durch Schließen des Browser-Fensters abbrechen. Auf den einzelnen Seiten erhalten Sie weitere Informationen, z.B. zu Korrekturmöglichkeiten.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "487",
+    "text": "Soweit nicht anders vereinbart, sind die Rechnungen der Firma <<NAME>> // <<NAME>> GmbH sofort ohne Abzug fällig.\r\n",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "488",
+    "text": "7.3. Der Kunde wird gebeten, angelieferte Waren mit offensichtlichen Transportschäden bei dem Zusteller zu reklamieren und den Verkäufer hiervon in Kenntnis zu setzen. Kommt der Kunde dem nicht nach, hat dies keinerlei Auswirkungen auf seine gesetzlichen oder vertraglichen Mängelansprüche.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "489",
+    "text": "(4) Ihre Anfragen zur Erstellung eines Angebotes sind für Sie unverbindlich. Wir unterbreiten Ihnen hierzu ein verbindliches Angebot in Textform (z.B. per E-Mail), welches Sie innerhalb von 5 Tagen annehmen können.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "490",
+    "text": "3.2 Ist ein vom Kunden bestelltes, bestimmtes Produkt nur vorübergehend nicht lieferbar, teilt die Anbieterin dem Kunden dies in der Auftragsbestätigung mit. Bei einer Versandverzögerung von mehr als zwei Wochen ab Versendung der Auftragsbestätigung hat der Kunde in diesem Fall das Recht insoweit vom Vertrag zurückzutreten.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "491",
+    "text": "9.5?Der Warenwert muss mindestens dem Betrag des Aktionsgutscheins entsprechen. Etwaiges Restguthaben wird vom Verkäufer nicht erstattet.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "492",
+    "text": "Elektroschrott\r\n\r\nVerbraucher können ihre Elektro-Altgeräte kostenlos bei kommunalen Sammelstellen abgeben. Die Hersteller sind dann für die weitere Entsorgung zuständig. Außerdem dürfen bestimmte gefährliche Stoffe bei der Herstellung von Elektrogeräten nicht mehr verwendet werden. Ihre ausgedienten Geräte geben Sie daher bitte bei einer der kommunalen Sammelstellen ab. Dies ist für Sie kostenlos.",
+    "expected_void": 0,
+    "topics": [
+      "disposal"
+    ]
+  },
+  {
+    "clause_id": "493",
+    "text": "6.1 Viele der auf den <<NAME>> Domains angebotenen Waren werden von uns unmittelbar vorrätig gehalten, wobei sich die jeweilige Vorratsmenge aufgrund der Typenvielfalt nur auf für Verbraucher haushaltsübliche Mengen beschränkt. Wenn Sie als Unternehmen größere Bestellungen aufgeben möchten, klären Sie bitte die Verfügbarkeit zuvor mit unserem Geschäftskundenservice ab.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "494",
+    "text": "Für jedes Produkt, das technisch gesehen repariert werden kann, gibt es einen Kundenservice. Bitte wenden Sie sich für Reparaturen an unseren Kundenservice. In Übereinstimmung mit Artikel 111-3 Absatz 1 des französischen Verbraucherschutzgesetzes bestätigt <<NAME>>, dass kein Zeitraum, während dem für die Nutzung des Produkts zwingend notwendige Einzelteile verfügbar sind, garantiert wird. <<NAME>> wird jedoch im Fall einer Anfrage nach einem oder mehreren Einzelteilen sein Bestes tun, um die Zufriedenheit seiner Kunden zu gewährleisten.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  }
+]

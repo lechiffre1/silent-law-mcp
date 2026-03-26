@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "420",
+    "text": "<<STADT>> Consumer Bank AG\r\nConsumer Financial Services\r\n<<STADT>> Platz 1\r\n000000 <<STADT>>\r\nwww.santander.de",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "421",
+    "text": "Preisänderungen sind jederzeit vorbehalten. Sofern vorstehend nichts anderes bestimmt ist, wirken sich solche Preisänderungen jedoch nicht auf von Ihnen getätigte Bestellungen aus, für die wir Ihnen bereits eine Bestellbestätigung zugestellt haben.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "422",
+    "text": "2.1 Der Kauf von Produkten auf der Seite ist nur Personen erlaubt, die:\r\n\r\n(i) das Alter von 18 Jahren erreicht haben;\r\n\r\n(ii) Verbraucher sind, also natürliche Personen, die in Bezug auf den Kauf der Produkte nicht für die Zwecke einer eventuellen Unternehmens-, Handels-, Erwerbs- oder Handwerkstätigkeit handeln;\r\n\r\n(iii) die nicht unter den Tatbestand nach folgendem Art. 10.11 fallen.",
+    "expected_void": 0,
+    "topics": [
+      "age"
+    ]
+  },
+  {
+    "clause_id": "423",
+    "text": "(2) Bei vertragswidrigem Verhalten des Kunden, insbesondere bei Zahlungsverzug, bei falschen Angaben des Kunden über seine Kreditwürdigkeit oder wenn ein Antrag auf Eröffnung des Insolvenzverfahrens gestellt wird, ist der Verkäufer – gegebenenfalls nach Fristsetzung – berechtigt, vom Vertrag zurückzutreten und die Ware heraus zu verlangen, sofern der Kunde die Gegenleistung noch nicht oder nicht vollständig erbracht hat.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "424",
+    "text": "Bitte überweisen Sie den Gesamtbetrag Ihrer Bestellung unter Angabe Ihrer Kunden- bzw. Rechnungsnummer, des vollständigen Namens des Bestellers und dessen Wohnorts, vorab auf unser Konto (bitte beachten Sie Ihren Versandkostenanteil bei Ihrer Vorabüberweisung):\r\n\r\nDE\r\nStadtsparkasse <<STADT>>\r\nIBAN: DE 00 00 12345678\r\nSwift/BIC: WELADED1BOH\r\nMarkt 8\r\n000000 <<STADT>>\r\nGermany\r\n\r\nWir behalten uns vor, die Lieferung ggf. in einer anderen Zahlungsart als die von Ihnen gewünschte vorzunehmen. In diesem Fall werden Sie vorab von uns benachrichtigt.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "425",
+    "text": "(1) Bei Verbrauchern behält sich der Verkäufer das Eigentum an der Ware bis zur vollständigen Zahlung des Kaufpreises vor. Bei Unternehmern behält sich der Verkäufer das Eigentum an der Ware bis zur vollständigen Begleichung aller Forderungen aus einer laufenden Geschäftsbeziehung vor.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "426",
+    "text": "Wichtig: Bei Option 4 werden die Rückgabekosten nicht erstattet, da wir Ihnen die Möglichkeit zur Rückgabe des oder der Produkte ebenfalls kostenfrei anbieten!",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "427",
+    "text": "Verbrauchern steht ein Widerrufsrecht nach folgender Maßgabe zu, wobei Verbraucher jede natürliche Person ist, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "428",
+    "text": "3. Wir verkaufen unsere Waren ausschließlich an Verbraucher und nur in handelsüblichen Mengen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "429",
+    "text": "Wesentlicher Bestandteil unserer Geschäftsphilosophie ist der Handel über das Medium Internet. Damit Ihre Bestellung auch reibungslos klappt, wollen wir es wie nachfolgend beschrieben halten: Unsere Darstellung von Waren im Internet bzw. in Printmedien stellt kein Angebot dar, sondern eine unverbindliche Aufforderung an Sie, diese Produkte bei uns zu bestellen. Ihre Bestellung der gewünschten Produkte über unsere Webseite, per E-Mail, Telefax, schriftlich, in Textform oder telefonisch ist ein rechtsverbindliches Angebot zum Abschluss eines Kaufvertrages. Wir werden Ihnen den Zugang Ihrer Bestellung unverzüglich bestätigen. Ein Vertrag kommt bei Vorkassebestellungen mit Zusendung der Bestellbestätigungs-E-Mail durch Cyberport zustande. Im Übrigen kommt ein Vertrag mit Zusendung der Versandbestätigungs-E-Mail zustande. Bitte beachten Sie, dass der Vertragstext bezüglich Ihrer Bestellung bei uns nicht gespeichert wird und nach Vertragsschluss nicht mehr abgerufen werden kann. Die Vertragssprache ist Deutsch. Bestellen Sie neben der Ware auch einen Mobilfunkvertrag, kommt dieser unmittelbar mit dem Mobilfunkbetreiber zustande; Cyberport ist lediglich Vermittler des Mobilfunkvertrags.",
+    "expected_void": 0,
+    "topics": [
+      "contractLanguage"
+    ]
+  },
+  {
+    "clause_id": "430",
+    "text": "Lieferungen sind innerhalb von Deutschland, sowie grundsätzlich nach Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Großbritannien, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Schweiz, Slowakei, Slowenien, Spanien, Tschechien, Ungarn und Zypern möglich. Einzelne Produkte können vom Auslandsversand ausgenommen sein. Grundsätzlich erfolgt die Anlieferung durch <<NAME>> oder die von uns beauftragte Speditionsfirma (für Speditionsartikel) in Deutschland bzw. durch DHL oder lokale Postdienstleister in allen übrigen Ländern. Die Abgabe von Artikeln erfolgt nur in haushaltsüblichen Mengen und nur an Endverbraucher. Unsere Preise sind Euro-Preise und enthalten die gesetzliche Mehrwertsteuer. Soweit die angebotenen Waren dem Gesetz über die Preisbindung für Bücher unterliegen, sind unsere Preise gesetzlich gebundene Ladenpreise.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "431",
+    "text": "4.6 Bei Ausübung des gesetzlichen Widerrufsrechts (siehe hierzu § 10 dieser AGB) oder bei einer Rückgabe im Rahmen der freiwilligen Rückgabegarantie gemäß § 11 dieser AGB kann der Kunde die Ware kostenfrei retournieren, wenn er entweder (i) das Paket an einem Service Point abgibt (vgl. Punkt § 10.1 bzw. § 11.1 dieser AGB), oder (ii) den jedem Paket beigefügten Retourenaufkleber verwendet. Neue oder weitere Retourenaufkleber können jederzeit beim Kundenservice der Anbieterin (hello@example.com) angefragt werden.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "432",
+    "text": "12.2 Wir sind bemüht, eventuelle Meinungsverschiedenheiten aus unserem Vertrag einvernehmlich beizulegen. Darüber hinaus sind wir zu einer Teilnahme an einem Schlichtungsverfahren nicht verpflichtet und können Ihnen die Teilnahme an einem solchen Verfahren leider auch nicht anbieten.",
+    "expected_void": 0,
+    "topics": [
+      "arbitration"
+    ]
+  },
+  {
+    "clause_id": "433",
+    "text": "1.8 Bei Auswahl der Zahlungsart „PayPal Express“ erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (im Folgenden: „PayPal“), unter Geltung der PayPal-Nutzungsbedingungen, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/useragreement-full oder - falls der Kunde nicht über ein PayPal-Konto verfügt – unter Geltung der Bedingungen für Zahlungen ohne PayPal-Konto, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/privacywax-full Wählt der Kunde im Rahmen des Online-Bestellvorgangs „PayPal Express“ als Zahlungsart aus, erteilt er durch Klicken des den Bestellvorgang abschließenden Buttons zugleich auch einen Zahlungsauftrag an PayPal. Für diesen Fall erklärt der Verkäufer schon jetzt abweichend von Ziffer 1.7 die Annahme des Angebots des Kunden in dem Zeitpunkt, in dem der Kunde durch Klicken des den Bestellvorgang abschließenden Buttons den Zahlungsvorgang auslöst.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "434",
+    "text": "Die vollständigen Lieferrichtlinien findest du unter example.com. ",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  }
+]

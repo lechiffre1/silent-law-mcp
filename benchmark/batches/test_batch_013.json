@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "195",
+    "text": "10.6 Bei Verlust des Gutscheincodes übernehmen wir keine Haftung. Ebenso übernehmen wir keine Haftung bei Schreibfehlern in der E-Mail Adresse des Gutscheinempfängers.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "196",
+    "text": "11.2 Zur Ausübung des Widerrufsrechts muss der Nutzer vor Ablauf der Widerrufsfrist <<NAME>> von seiner Entscheidung zum Widerruf informieren.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "197",
+    "text": "» Widerrufsbelehrung als PDF herunterladen / drucken",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "198",
+    "text": "4.7 Bitte beachten Sie, dass wir Zahlungen lediglich von Konten innerhalb der Europäischen Union (EU) akzeptieren. In keinem Fall übernehmen wir die Kosten einer Geld-Transaktion.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "199",
+    "text": "2. Unbeschadet etwaiger Schadenersatzansprüche sind im Falle des Teilrücktritts bereits erbrachte Teilleistungen vertragsgemäß abzurechnen und zu bezahlen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "200",
+    "text": "6.3\r\n\r\nZur Ausübung eines Zurückbehaltungsrechts ist der Besteller insoweit befugt, als sein Gegenanspruch auf demselben Vertragsverhältnis beruht.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "201",
+    "text": "1.2    Individuell zwischen <<NAME>> und dem Kunden getroffene Vereinbarungen gehen diesen Allgemeinen Geschäftsbedingungen vor. Entgegenstehenden oder sonstigen Allgemeinen Geschäftsbedingungen des Kunden wird ausdrücklich widersprochen, es sei denn, <<NAME>> stimmt ihrer Geltung ausdrücklich schriftlich zu.",
+    "expected_void": 0,
+    "topics": [
+      "changes"
+    ]
+  },
+  {
+    "clause_id": "202",
+    "text": "Der Internetauftritt example.com ist ein durch die nachfolgend genannten Anbieter \"Trusted Shops\" geprüfter OnlineShop und hat sich zur Einhaltung verschiedener Bedingungen als Grundlage für die Verleihung der geführten Zertifikaten dieser Anbieter verpflichtet. Die Möglichkeit des elektronischen Zugangs zu deren Regelwerken ergibt sich über die folgenden Link:\r\n\r\nTrusted Shops (http://example.com)",
+    "expected_void": 0,
+    "topics": [
+      "codeOfConduct"
+    ]
+  },
+  {
+    "clause_id": "203",
+    "text": "(8) Der Verkäufer wird alle Zahlungen, die er vom Kunden erhalten hat, einschließlich der Lieferkosten, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über die Rückgabe bei dem Verkäufer eingegangen ist. Der Verkäufer kann die Rückzahlung verweigern, bis er die Waren wieder zurückerhalten hat oder bis der Kunde den Nachweis erbracht hat, dass er die Waren zurückgesandt hat, je nachdem, welches der frühere Zeitpunkt ist.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "204",
+    "text": "Die Produkte und Preise gelten wie auf dieser Website angezeigt; die Produkte sind verfügbar solange der Vorrat reicht. In Ausnahmefällen kann es zu Fehlern oder Berichtigungen kommen, insbesondere bei gleichzeitiger Bestellung desselben Produkts durch mehrere Kunden. Das Datum der Verfügbarkeit eines vorbestellten Produkts wird ausdrücklich auf dem Produktblatt angegeben. Im Falle einer Änderung des Verfügbarkeitsdatums werden Sie unverzüglich per E-Mail und/oder über Ihr Kundenkonto informiert. Sollte ein Produkt nach dem Bestellvorgang doch nicht verfügbar sein, so werden Sie so bald wie möglich per E-Mail oder telefonisch benachrichtigt. Sie erhalten dann die Möglichkeit, wahlweise einen anderen Artikel von dieser Website zu bestellen oder Ihre Bestellung zu stornieren.  <<NAME>> haftet nicht für fehlende Lagerbestände oder Nicht-Verfügbarkeit von Produkten, für die die Bestellung noch nicht durch <<NAME>> bestätigt wurde. <<NAME>> behält sich vor, die auf der Website angebotenen Artikel jederzeit und ohne vorherige Ankündigung zu ändern. Wir sind ständig bestrebt, die Qualität unseres Service zu verbessern und unser Produktangebot allen Kunden und Besuchern dieser Website gleichermaßen verfügbar zu machen. Aus diesem Grund und in Übereinstimmung mit den diesbezüglich geltenden Bestimmungen, insbesondere denen unter Artikel L122-1 des französischen Verbraucherschutzgesetzes, behält sich <<NAME>> vor, die Stückzahl zu begrenzen, die ein Besucher von einem Artikel bestellen kann.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "205",
+    "text": "5.3. Erfolgt die Lieferung in Länder außerhalb der Europäischen Union können von uns nicht zu vertretende weitere Kosten anfallen, wie z.B. Zölle, Steuern oder Geldübermittlungsgebühren (Überweisungs- oder Wechselkursgebühren der Kreditinstitute), die von Ihnen zu tragen sind. Entstandene Kosten der Geldübermittlung sind von Ihnen auch in den Fällen zu tragen, in denen die Lieferung in einen EU-Mitgliedsstaat erfolgt, die Zahlung aber außerhalb der Europäischen Union veranlasst wurde.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "206",
+    "text": "1. Der angebotene Preis ist bindend. Alle Preise verstehen sich in Euro sowie bei Nichtausfuhr der Ware aus der EU inklusive gesetzlicher Umsatzsteuer. Beim Versendungskauf versteht sich der Preis zuzüglich einer Versandkostenpauschale entsprechend § 5 der Allgemeinen Geschäftsbedingungen.",
+    "expected_void": 0,
+    "topics": [
+      "prices"
+    ]
+  },
+  {
+    "clause_id": "207",
+    "text": "<<NAME>> Onlineshop c/o <<NAME>> und Co. KG\r\n<<STRASSE>> 9\r\nD-000000 <<STADT>>",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "208",
+    "text": "Die technischen Schritte zum Vertragsschluss, der Vertragsschluss selbst und die Korrekturmöglichkeiten erfolgen nach Maßgabe der Regelungen \"Zustandekommen des Vertrages\" unserer Allgemeinen Geschäftsbedingungen (Teil I.).",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "209",
+    "text": "Sofern Ihre Bestellung Produkte umfasst, deren Verkauf Altersbeschränkungen unterliegt, stellen wir durch den Einsatz eines zuverlässigen Verfahrens unter Einbeziehung einer persönlichen Identitäts- und Altersprüfung sicher, dass der Besteller das erforderliche Mindestalter erreicht hat.",
+    "expected_void": 0,
+    "topics": [
+      "age"
+    ]
+  }
+]

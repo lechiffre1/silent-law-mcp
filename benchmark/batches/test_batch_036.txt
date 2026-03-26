@@ -1,0 +1,49 @@
+Clause 540: "(1) Ein Zurückbehaltungsrecht können Sie nur ausüben, soweit es sich um Forderungen aus demselben Vertragsverhältnis handelt."
+
+Clause 541: "Liefertermin: Die Lieferung der bestellten Waren erfolgt im Falle der Annahme Ihrer Bestellung innerhalb von 2 bis 4 Werktagen."
+
+Clause 542: "Um Ihr Widerrufsrecht auszuüben, können Sie – gleich ob Sie einen Vertrag mit uns oder einem anderen Verkäufer auf example.com haben – uns (<<NAME>>), 000000 <<STADT>>, Tel.: 00 00 12345678, Telefax: 00 00 12345678, E-Mail-Adresse: hello@example.com) mittels einer eindeutigen Erklärung (z.B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, den Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Ihre Anmeldung einer Retoure unter Mein Konto gilt als Widerruf."
+
+Clause 543: "(2) Absatz 1 gilt auch zu Gunsten der gesetzlichen Vertreter und Erfüllungsgehilfen von <<NAME>>, wenn Ansprüche direkt gegen diese geltend gemacht werden."
+
+Clause 544: "4.1 Grundsätzlich stehen Ihnen die Zahlungsarten Vorkasse, Kreditkarte, Rechnung, Ratenzahlung und PayPal zur Verfügung. <<NAME>> behält sich jedoch bei jeder Bestellung vor, bestimmte Zahlungsarten nicht anzubieten und auf andere Zahlungsarten zu verweisen. Ein Anspruch auf eine bestimmte Zahlungsart besteht nicht."
+
+Clause 545: "Unsere Angebote sind hinsichtlich Preis, Menge und Lieferzeit freibleibend. Zwischenverkauf bleibt vorbehalten. Rechtsverbindliche Auftragsannahme erfolgt erst durch unsere schriftliche Bestätigung. Offensichtliche Schreib- und Rechenfehler sind nicht bindend. Angebote gelten nur solange der Vorrat reicht."
+
+Clause 546: "Die Ratenzahlungen werden grundsätzlich zuerst auf die Kosten der Rechtsverfolgung, dann auf den übrigen geschuldeten Betrag und zuletzt auf die Zinsen angerechnet. Sie haben das Recht, Ihre Zahlungsverpflichtung jederzeit ganz oder teilweise zu erfüllen, z.B. in dem Sie den jeweiligen Restgesamtbetrag vermindert um die Zinsen, die auf die Zeit nach der Erfüllung entfallen, mittels einer Zahlung ausgleichen. Eine Vorfälligkeitsentschädigung wird in diesem Fall nicht geschuldet. Sie können jederzeit einen Tilgungsplan verlangen."
+
+Clause 547: "Wenn Sie Ihre Bestellung abholen, wenden Sie sich in dem Geschäft an einen Verkäufer und legen ihm folgende Unterlagen vor: - die E-Mail, in der Ihnen mitgeteilt wurde, dass die Bestellung abholbereit ist (ausgedruckt oder auf Ihrem Smartphone) - und ein Ausweisdokument."
+
+Clause 548: "7.3 Handelt der Kunde als Unternehmer, so ist er zur Weiterveräußerung der Vorbehaltsware im ordnungsgemäßen Geschäftsbetrieb berechtigt. Sämtliche hieraus entstehenden Forderungen gegen Dritte tritt der Kunde in Höhe des jeweiligen Rechnungswertes (einschließlich Umsatzsteuer) im Voraus an den Verkäufer ab. Diese Abtretung gilt unabhängig davon, ob die Vorbehaltsware ohne oder nach Verarbeitung weiterverkauft worden ist. Der Kunde bleibt zur Einziehung der Forderungen auch nach der Abtretung ermächtigt. Die Befugnis des Verkäufers, die Forderungen selbst einzuziehen, bleibt davon unberührt. Der Verkäufer wird jedoch die Forderungen nicht einziehen, solange der Kunde seinen Zahlungsverpflichtungen dem Verkäufer gegenüber nachkommt, nicht in Zahlungsverzug gerät und kein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt ist."
+
+Clause 549: "6.2. Soweit Sie Verbraucher sind ist gesetzlich geregelt, dass die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der verkauften Sache während der Versendung erst mit der Übergabe der Ware an Sie übergeht, unabhängig davon, ob die Versendung versichert oder unversichert erfolgt. Dies gilt nicht, wenn Sie eigenständig ein nicht vom Unternehmer benanntes Transportunternehmen oder eine sonst zur Ausführung der Versendung bestimmte Person beauftragt haben.
+
+Sind Sie Unternehmer, erfolgt die Lieferung und Versendung auf Ihre Gefahr."
+
+Clause 550: "Sofern wir nach unserer Wahl oder gesetzlich verpflichtet sind, Rechnungen auszustellen oder verfügbar zu machen, behalten wir uns das Recht vor, elektronische Rechnungen auszustellen oder verfügbar zu machen, und Sie stimmen dieser Form der Rechnungsstellung zu."
+
+Clause 551: "Widerrufsrecht:
+
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns, (Küchen Quelle GmbH, <<STADT>> 33, 000000 <<STADT>>, Telefon: 00 00 12345678, Telefax: 00 00 12345678, E-Mail: hello@example.com) mittels einer eindeutigen Erklärung (z.B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+
+Folgen des Widerrufs
+
+Folgen des Widerrufs Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+
+Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.
+
+Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.
+
+Wir tragen die Kosten der Rücksendung der Waren.
+
+Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist. ."
+
+Clause 552: "(5) Wir bieten unsere Leistungen und Lieferungen im Internet nur Kunden mit Wohn- oder Geschäftssitz im Bereich der Bundesrepublik Deutschland an. Wir versenden die Waren ausschließlich an Lieferadressen im Bundesgebiet mit Ausnahme der Enklave 000000 <<STADT>>. An Lieferorten mit folgenden Postleitzahlen können wir Ihnen leider kein Montageservice anbieten: 000000 Fährinsel, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 Jugenseeheim <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 Nordseeinsel <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>, 000000 <<STADT>>."
+
+Clause 553: "10.5 Bei einer Bestellung kann auch mehr als ein Geschenkgutschein verwendet werden."
+
+Clause 554: "Bei Zahlungsverzug werden Mahngebühren und Verzugszinsen in Höhe von 5% über dem jeweilgen Basiszins der Deutschen Bundesbank berechnet. Erfolgt auch nach Mahnung nicht innerhalb der darin gesetzten Frist die Bezahlung, werden alle offenen Rechnungen des Kunden sofort zur Zahlung fällig."

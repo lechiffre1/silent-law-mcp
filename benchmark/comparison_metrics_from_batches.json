@@ -1,0 +1,51 @@
+{
+  "dataset": "d4br4/agb-de[test]",
+  "n_ground_truth": 755,
+  "mcp": {
+    "tp": 1,
+    "fp": 8,
+    "fn": 10,
+    "tn": 172,
+    "deferred": 564,
+    "precision": 0.111,
+    "recall": 0.091,
+    "f1": 0.1,
+    "dangerous_miss_rate": 0.27
+  },
+  "vanilla": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 37,
+    "tn": 718,
+    "deferred": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "dangerous_miss_rate": 1.0
+  },
+  "baselines": {
+    "best_published": {
+      "precision": 0.51,
+      "recall": 0.57,
+      "f1": 0.54
+    },
+    "gpt_3_5": {
+      "precision": 0.06,
+      "recall": 0.92,
+      "f1": 0.11
+    }
+  },
+  "artifacts": {
+    "final_report": "benchmark\\final_benchmark_report.md",
+    "error_report": "benchmark\\error_analysis.md",
+    "mcp_merged": "benchmark\\results_mcp\\test_run_mcp_from_batches.json",
+    "vanilla_merged": "benchmark\\results_vanilla\\test_run_vanilla_from_batches.json",
+    "dataset_exports": {
+      "hf_snapshot": "benchmark\\dataset\\local_export\\hf_dataset_snapshot",
+      "train_parquet": "benchmark\\dataset\\local_export\\agb_de_train.parquet",
+      "test_parquet": "benchmark\\dataset\\local_export\\agb_de_test.parquet",
+      "full_parquet": "benchmark\\dataset\\local_export\\agb_de_full.parquet",
+      "full_jsonl": "benchmark\\dataset\\local_export\\agb_de_full.jsonl"
+    }
+  }
+}

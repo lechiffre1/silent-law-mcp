@@ -1,0 +1,43 @@
+Clause 465: "2. Die <<NAME>> haftet unbeschränkt für Schäden, die von der <<NAME>> oder einem gesetzlichen Vertreter oder Erfüllungsgehilfen der <<NAME>> vorsätzlich oder durch grobe Fahrlässigkeit verursacht wurden."
+
+Clause 466: "11.6-bis Der Nutzer, der ein Produkt (nach Maßgabe des untenstehenden Art. 16) per <<NAME>> erworben hat, kann vor Ablauf der Widerrufsfrist:"
+
+Clause 467: "6.2. Die anfallenden Versandkosten sind nicht im Kaufpreis enthalten. Sie sind über eine entsprechend bezeichnete Schaltfläche auf unserer Internetpräsenz oder im jeweiligen Angebot aufrufbar, werden im Laufe des Bestellvorganges gesondert ausgewiesen und sind von Ihnen zusätzlich zu tragen, soweit nicht die versandkostenfreie Lieferung zugesagt ist."
+
+Clause 468: "(1) Bei leicht fahrlässigen Pflichtverletzungen beschränkt sich die Haftung auf den nach Art der Ware vorhersehbaren, vertragstypischen, unmittelbaren Durchschnittsschaden. Dies gilt auch bei leicht fahrlässigen Pflichtverletzungen der gesetzlichen Vertreter oder Verrichtungs- bzw. Erfüllungsgehilfen des Verkäufers. Der Verkäufer haftet nicht bei leicht fahrlässiger Verletzung unwesentlicher Vertragspflichten. Er haftet hingegen für die Verletzung vertragswesentlicher Rechtspositionen des Kunden. Vertragswesentliche Rechtspositionen sind solche, die der Vertrag dem Kunden nach dem Vertragsinhalt und -zweck zu gewähren hat. Der Verkäufer haftet ferner für die Verletzung von Verpflichtungen, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Kunde vertrauen darf.
+"
+
+Clause 469: "Bitte loggen Sie sich ein und folgen Sie den Anweisungen in „Mein Konto > Rückgaben“. Sollten Sie nicht über ein example.com Kundenkonto verfügen, verwenden Sie bitte den Link, welchen Sie in der Bestellbestätigungs- sowie in der Versandbestätigungs-E-Mail erhalten haben."
+
+Clause 470: "Bei der Bestellung von Waren, die nach Kundenspezifikation angefertigt wurden gilt im Hinblick auf die Abnahme der Ware folgendes:
+
+Übernimmt der Kunde die Ware bei Anlieferung per Lkw oder Spedition nicht zum vereinbarten Termin oder kann bei Postversand die Ware dem Kunden nicht zugestellt werden und verweigert der Kunde auch nach Ablauf einer ihm von uns gesetzten angemessenen Nachfrist die Abnahme der Ware oder hat er bereits zuvor ausdrücklich die Abnahme ernsthaft und endgültig verweigert, so sind wir nach unserer Wahl berechtigt, vom Vertrag zurückzutreten und Schadensersatz statt Erfüllung in Höhe von 20 % des Bestellpreises zu verlangen, sofern sich die Ware bereits auf unserem Lager befindet und/oder die Bestellung bei unserem Vorlieferanten nicht mehr rückgängig gemacht werden kann, in allen anderen Fällen in Höhe von 10 % des Bestellpreises. Dem Kunden bleibt der Nachweis offen, dass uns ein Schaden überhaupt nicht oder nur in wesentlich niedrigerer Höhe entstanden ist. Uns bleibt die Geltendmachung eines weitergehenden Schadensersatzes, insbesondere auch bezüglich uns entstandener Lagerkosten sowie eines etwaigen Mindererlöses bei Weiterveräußerung vorbehalten.
+ "
+
+Clause 471: "Weitere Informationen zur Zahlung finden Sie auf unserer Hilfeseite Zahlung."
+
+Clause 472: "Ist das von Ihnen bestellte Produkt bei uns nicht verfügbar, weil wir von unserem zuverlässigen Lieferanten ohne eigenes Verschulden trotz Aufgabe einer deckungsgleichen Bestellung nicht beliefert werden, erhalten Sie unverzüglich eine Mitteilung per E-Mail. Wir werden dadurch von unserer Leistungspflicht frei und können vom Vertrag zurücktreten. Haben Sie bereits Zahlungen geleistet, erstatten wir diese unverzüglich."
+
+Clause 473: "9.7 Um die Sicherheit der Zahlung auf der Webseite zu gewährleisten und eventuellen Betrug zu verhindern, behält sich <<NAME>> das Recht vor, beim Nutzer per E-Mail eine Kopie der Vorder-/Rückseite seines gültigen Personalausweises anzufordern, und, falls der Absender der Bestellung ein anderer als der Inhaber der Kreditkarte oder des PayPal-Kontos ist, auch vom Personalausweis dieser letzteren Person. <<NAME>> kann alternativ oder zusätzlich zu der genannten Anforderung auch den Autorisierungscode für die Transaktion laut der vom Nutzer aufgegeben Bestellung erfragen. In der E-Mail-Anfrage wird die Frist angegeben, innerhalb derer das Dokument per E-Mail bei <<NAME>> eingehen muss. Diese Frist beträgt auf jeden Fall nicht mehr als 5 Arbeitstage ab dem Erhalt der Anfrage beim Nutzer. Während des Wartens auf die Informationen und/oder das angeforderte Dokument wird die Bestellung ausgesetzt. Der Nutzer ist zur Übermittlung der erforderlichen Informationen und/oder angeforderten Dokumente innerhalb der angegebenen Frist verpflichtet. Falls <<NAME>> diese Informationen und/oder Dokumente nicht innerhalb der in der E-Mail-Anfrage angegebenen Frist erhält oder falsche und unvollständige Informationen und/oder abgelaufene oder ungültige Dokumente erhalten sollte, gilt der Vertrag als von Rechts wegen aufgelöst nach Art. 1456 des ital. Zivilgesetzbuchs und die Bestellung wird folglich storniert vorbehaltlich des Rechts von <<NAME>> auf Schadensersatz für jegliche Schäden, die durch das pflichtwidrige Verhalten des Nutzers entstehen können. Die Vertragsauflösung, über die der Nutzer spätestens 5 Tage nach Ablauf der Frist zur Übermittlung der von <<NAME>> angeforderten Informationen und/oder Dokumente per E-Mail unterrichtet wird, führt zur Stornierung der Bestellung und zur Rückerstattung des vom Nutzer eventuell bereits gezahlten Geschuldeten Gesamtbetrags, wobei die Erstattung nach Maßgabe der in Art. 5.4 vorgesehenen Bestimmungen für Rückerstattungen erfolgt, soweit diese einschlägig sind. Falls <<NAME>> die gültigen Informationen und/oder Dokumente innerhalb der angegebenen Frist erhält, beginnen die auf das Produkt anwendbaren Lieferfristen mit dem Eingang dieser Informationen und/oder Dokumente."
+
+Clause 474: "3.5 Bei Auswahl der Zahlungsart "PayPal" erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (nachfolgend „PayPal“), unter Geltung der PayPal-Nutzungsbedingungen, einsehbar unter:
+
+
+
+https://www.paypal.com/de/webapps/mpp/ua/useragreement-full
+
+
+
+Dies setzt u. a. voraus, dass der Kunde ein PayPal-Konto eröffnet bzw. bereits über ein solches Konto verfügt.
+
+ "
+
+Clause 475: "(4) Eine Verpflichtung zur Aufstellung und/oder Montage besteht nur im Falle der gesonderten Bestellung zu den im Online-Shop mitgeteilten Kosten."
+
+Clause 476: "Die Website von <<NAME>> Europe wird in den Niederlanden betrieben und entspricht den niederländischen Datenschutzvorschriften. Die Website ist bei der niederländischen Datenschutzkommission unter Nr. M0000000 registriert."
+
+Clause 477: "5. Als technische Dienstleisterin und Dienstleisterin zur Überprüfung Ihrer Kreditwürdigkeit bei einem Kauf auf Rechnung oder einer Ratenzahlung oder einer Bezahlung mittels SEPA-Basis-Lastschrift fungiert für uns die <<NAME>> (example.com)."
+
+Clause 478: "Wer es noch genauer wissen möchte, der kann weitere Infos in unserer Datenschutzerklärung finden."
+
+Clause 479: "Mit dem Ausfüllen und Absenden des Anmeldeformulars gibst du ein Angebot auf Abschluss eines Teilnahmevertrages bei <<NAME>> Fitness ab. Erst mit der Freischaltung des vollen Leistungsumfanges erklärt die <<NAME>> für Sport und Fitness online die Annahme und damit das Zustandekommen des Teilnahmevertrages für <<NAME>> Fitness."

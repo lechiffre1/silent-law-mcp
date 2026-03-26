@@ -1,0 +1,47 @@
+Clause 270: "7. Bestellt ein Endkunde eine Ware in einer mehr als handelsüblichen Menge, behält sich example.com vor, ein entsprechendes Vertragsangebot nicht anzunehmen und die Lieferung abzulehnen."
+
+Clause 271: "Bei Lieferung per Nachnahme zahlen Sie den Rechnungsbetrag bei Zustellung. Es fallen zusätzliche Versandkosten an."
+
+Clause 272: "14.4 Nach Art. 141-sexies III der Gesetzesverordnung Nr. 206 vom 6. September 2005 (ital. „Verbraucherschutzgesetz“) liefert <<NAME>> dem Nutzer, der Verbraucher i.S.d. Art. 3 I lit. a) des ital. Verbraucherschutzgesetzes ist, dass, falls er direkt bei <<NAME>> eine Reklamation eingereicht hat, die daraus resultierende Rechtsstreitigkeit aber nicht gelöst werden konnte, <<NAME>> alle nötigen Informationen zu der Stelle oder den Stellen für die außergerichtliche, alternative Beilegung von Streitigkeiten über Verpflichtungen aus einem auf Grundlage der vorliegenden Verkaufsbedingungen geschlossenen Vertrag (sog. „AS-Stellen“ i.S.d. Artikel 141-bis ff. des ital. Verbraucherschutzgesetzes), wobei <<NAME>> mitteilt, ob sie den Weg über die entsprechenden AS-Stellen in Anspruch nehmen will, um die Streitigkeit zu lösen. <<NAME>> informiert darüber hinaus den Nutzer, der Verbraucher i.S.d. Art. 3 I lit. a) des ital. Verbraucherschutzgesetzes ist, dass zur Online-Schlichtung von verbraucherrechtlichen Streitigkeiten eine europäische Plattform eingerichtet wurde (im Folgenden „OS-Plattform“). Die OS-Plattform ist unter der folgenden Adresse erreichbar: http://ec.europa.eu/consumers/odr/; über die OS-Plattform kann der Verbraucher die Liste der AS-Stellen abrufen, den Link zur Webseite jeder dieser AS-Stellen finden und ein Online-Schlichtungsverfahren für die Rechtsstreitigkeit einleiten, an welcher er beteiligt ist. Vorbehalten bleiben das Recht des Verbrauchers, sich unabhängig vom Ausgang der außergerichtlichen Streitbeilegung an das für die sich aus den vorliegenden Allgemeinen Verkaufsbedingungen ergebende Rechtsstreitigkeit zuständige, ordentliche Gericht zu wenden, sowie die Möglichkeit, bei Vorliegen der betreffenden Voraussetzungen ein außergerichtliches Schlichtungsverfahren nach Teil V, Titel II-bis des ital. Verbraucherschutzgesetzes einzuleiten.
+
+Der Nutzer, der seinen gewöhnlichen Wohnsitz oder sein Domizil in einem anderen Mitgliedsstaat der europäischen Union als Italien hat, kann zudem für jede Streitigkeit bezüglich der Umsetzung, Anwendung und Auslegung der vorliegenden Allgemeinen Verkaufsbedingungen beim zuständigen Gericht das europäische Verfahren für geringfügige Forderungen laut der Verordnung (EG) Nr. 861/2007 des Rates vom 11. Juli 2007 einleiten, sofern am Tag des Eingangs des Antrags beim zuständigen Gericht der Streitwert ohne Zinsen, Gebühren und Auslagen 5.000,00 Euro nicht übersteigt. Der Text der Verordnung kann auf der Webseite https://eur-lex.europa.eu/eli/reg/2007/861/oj abgerufen werden."
+
+Clause 273: "3. Um eine sichere Zahlung und die Sicherheit der personenbezogenen Daten des Käufers zu gewährleisten, werden die Transaktionsdaten mittels SSL-Technologie verschlüsselt und über das Internet übertragen. Sie benötigen keine spezielle Software, um mit SSL zu bezahlen. Eine sichere SSL-Verbindung erkennen Sie am Schloss-Symbol in der unteren Statusleiste Ihres Browsers."
+
+Clause 274: "Bitte nehmen Sie zur Kenntnis, dass reduzierte Ware nicht umgetauscht werden kann; es ist jedoch möglich, sie gegen volle Erstattung zurückzusenden."
+
+Clause 275: "3. Neben dem Kauf der Ware zusätzlich bestellbare Serviceleistungen des <<NAME>>, wie z.B. die Qualitätslieferung („Lieferservice Basis“, „Lieferservice Komfort“ und „Lieferservice Premium“) sind ausschließlich innerhalb des im Onlineshop angegebenen Liefergebietes möglich."
+
+Clause 276: "Sind Sie der Ansicht, dass der gekaufte Artikel für Sie die falsche Größe hat, können Sie unter der
+Voraussetzung, dass Sie den ursprünglich gekauften Artikel retournieren, eine Größenänderung
+beantragen, ohne dass Sie die Lieferkosten für die Zusendung des neuen Artikels zahlen müssen. Diese
+Möglichkeit besteht unabhängig von Ihrem gesetzlichen Widerrufsrecht und vom vertraglichen
+Rückgaberecht, die auch weiterhin bestehen. Sie können die Größenänderung auf dieser Website unter
+"BESTELLUNGEN UND RÜCKGABEN" in "MEIN KONTO" beantragen. Hierzu müssen Sie die neue Größe des
+Artikels auswählen und eine Größenänderung beantragen, vorausgesetzt, (i) es handelt sich um den
+gleichen Artikel, (ii) der Kaufpreis des Artikels ist gleich oder höher als der Preis, den Sie für den
+ursprünglich erworbenen Artikel gezahlt haben (bitte beachten Sie, dass wir nur in einem solchen Fall die
+Differenz nicht berechnen werden) und (iii) nur die in obiger Klausel 11 aufgeführten Zahlungsmittel sind
+beim Kauf des ursprünglichen Artikels verwendet worden (bitte lesen Sie für weitere Informationen
+Klausel 11). Bitte beachten Sie, dass die Möglichkeit der Größenänderung nur dann angeboten wird, wenn
+alle vorstehenden Voraussetzungen erfüllt sind. "
+
+Clause 277: "Alle Kaufverträge und Lieferungen aufgrund von Bestellungen unserer Kunden über unseren Onlineshop unter example.com/de-de/ („Webshop“) unterliegen diesen Allgemeinen Geschäftsbedingungen in der zum Zeitpunkt der Bestellung gültigen Fassung."
+
+Clause 278: "Bei leicht fahrlässigen Pflichtverletzungen beschränkt sich die Haftung der Firma <<NAME>> sowie die ihrer Erfüllungsgehilfen auf den vorhersehbaren, vertragstypischen, unmittelbaren Durchschnittsschaden.
+Bei leicht fahrlässigen Pflichtverletzungen von nicht vertragswesentlichen Pflichten, durch deren Verletzung die Durchführung des Vertrags nicht gefährdet wird, haften die Firma <<NAME>> sowie ihre Erfüllungsgehilfen nicht.
+Die vorstehenden Haftungsbeschränkungen betreffen nicht Ansprüche des Kunden aus Produkthaftung oder aus Garantie. Weiter gelten die Haftungsbeschränkungen nicht bei der Firma <<NAME>> zurechenbaren Körper- und Gesundheitsschäden oder bei Verlust des Lebens des Kunden."
+
+Clause 279: "Bitte denken Sie daran, dass Sie für den Inhalt des Rückgabepakets verantwortlich sind. Dies gilt auch dann, wenn Sie eine der von <<NAME>> angebotenen Rückgabemöglichkeiten nutzen. Sollten sich in dem Rücksendepaket irrtümlicherweise Artikel befinden, die nicht <<NAME>> zuzuordnen sind, sind wir berechtigt, Ihnen die entsprechenden Kosten der Rücksendung zu belasten, soweit die Rücksendung des Paketes an Sie möglich ist."
+
+Clause 280: "3. Sollten einzelne Bestimmungen des Vertrags mit dem Kunden einschließlich dieser Allgemeinen Geschäftsbedingungen ganz oder teilweise unwirksam sein oder werden, so wird hierdurch die Gültigkeit der übrigen Bestimmungen nicht berührt. "
+
+Clause 281: "In unserem Shop stehen Ihnen grundsätzlich die folgenden Zahlungsarten zur Verfügung:"
+
+Clause 282: "3.1 Unsere Preise sind Festpreise einschließlich der jeweils geltenden gesetzlichen Mehrwertsteuer. Sämtliche zusätzliche Leistungen, insbesondere das Aufstellen und die Montage der Ware sowie Dekorationsarbeiten etc., werden zusätzlich in Rechnung gestellt."
+
+Clause 283: "Wir haften für Vorsatz und grobe Fahrlässigkeit.Ferner haften wir für die fahrlässige Verletzung von Pflichten, deren Erfüllungdie ordnungsgemäße Durchführung des Vertrages überhaupt erst ermöglicht, derenVerletzung die Erreichung des Vertragszwecks gefährdet und auf deren EinhaltungSie als Kunde regelmäßig vertrauen. Im letztgenannten Fall haften jedoch nurfür den vorhersehbaren, vertragstypischen Schaden. Wir haften nicht für dieleicht fahrlässige Verletzung anderer als der in den vorstehenden Sätzengenannten Pflichten. Die vorstehenden Haftungsausschlüsse gelten nicht bei der Verletzung von Leben, Körper und Gesundheit. Die Haftung nachProdukthaftungsgesetz bleibt unberührt.
+
+Alle Angebote gelten solange der Vorrat reicht. Für eventuelle Druckfehler bei der Preisangabe oder bei technischen Daten übernehmen wir keine Haftung. Ansonsten gelten die einschlägigen gesetzlichen Bestimmungen."
+
+Clause 284: "Sollte eine Bestimmung dieser AGB ungültig oder undurchsetzbar sein oder werden, so bleiben die übrigen Bestimmungen dieser AGB hiervon unberührt, es sei denn, dass durch den Wegfall einzelner Klauseln eine Vertragspartei so unzumutbar benachteiligt würde, dass ihr ein Festhalten am Vertrag nicht mehr zugemutet werden kann."

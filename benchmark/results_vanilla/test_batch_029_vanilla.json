@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "435",
+    "clause_text_truncated": "(2) Verbraucher im Sinne der nachstehenden Regelungen ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "436",
+    "clause_text_truncated": "5. Für die Zahlung können ausschließlich die bei Abschluss des Bestellprozesses angezeigten Zahlungsarten verwendet werden. Der Verkäufer behält es si",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "437",
+    "clause_text_truncated": "#NAME?",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "438",
+    "clause_text_truncated": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unter",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "439",
+    "clause_text_truncated": "Für den Fall Ihres Widerrufs liegt Ihrem Paket schon bei Lieferung ein Rücksendeaufkleber bei. Sollte dies einmal nicht der Fall sein, so können Sie d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "440",
+    "clause_text_truncated": "Die Geltung des UN-Kaufrechts wird ausgeschlossen. Es gilt deutsches Recht, allerdings nur insoweit, als Ihnen nicht der Schutz entzogen wird, der Ihn",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "441",
+    "clause_text_truncated": "7.1. Auf Verträge, die auf dieser Website zwischen Ihnen und uns abgeschlossen werden, finden die Gesetze der Bundesrepublik Deutschland Anwendung, oh",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "442",
+    "clause_text_truncated": "(4) Der Aktionsgutschein kann nicht auf Dritte übertragen werden. Mehrere Aktionsgutscheine können nicht miteinander kombiniert werden.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "443",
+    "clause_text_truncated": "Sofern der Kunde Verbraucher im Sinne von § 13 BGB ist (s. auch § 1.2 dieser AGB), hat er das folgende gesetzliche Widerrufsrecht:",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "444",
+    "clause_text_truncated": "1.1.1 Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen, die Sie bei dem Onlineshop des 1. <<NAME>>. An der <<STRASSE>> 261 000000 <",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "445",
+    "clause_text_truncated": "5.4. Die Ihnen zur Verfügung stehenden Zahlungsarten sind unter einer entsprechend bezeichneten Schaltfläche auf unserer Internetpräsenz oder im jewei",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "446",
+    "clause_text_truncated": "3.1 Verbrauchern steht grundsätzlich ein Widerrufsrecht zu.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "447",
+    "clause_text_truncated": "Sofern nicht anders vereinbart, erfolgt die Lieferung an die von Ihnen angegebene Lieferadresse. Im Einzelfall bietet Ihnen <<NAME>> an, dass ein zunä",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "448",
+    "clause_text_truncated": "(1) Ein Zurückbehaltungsrecht können Sie nur ausüben, soweit es sich um Forderungen aus demselben Vertragsverhältnis handelt.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "449",
+    "clause_text_truncated": "3.1 Das Liefergebiet umfasst die Bundesrepublik Deutschland.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

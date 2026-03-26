@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "15",
+    "text": "§ 2.2\r\nWir nehmen die Bestellung automatisch durch das Shopsystem entgegen. In allen Fällen wird der Zugang der Bestellung umgehend bestätigt. Wir weisen darauf hin, dass die meist automatisierte Zugangsbestätigung selbst nicht bereits schon eine Annahme darstellt, sondern lediglich anzeigen soll, dass die Bestellung bei uns eingegangen ist und bearbeitet wird.\r\nWir werden daher die Bestellung separat bestätigen, behält sich aber zur Vereinfachung und Beschleunigung vor, die Annahme mit der Zugangsbestätigung zu verbinden, so dass dem Kunden ggf. beide zusammen zugehen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "16",
+    "text": "14.1 Der über die Seite abgeschlossene Kaufvertrag unterliegt italienischem Recht. ",
+    "expected_void": 0,
+    "topics": [
+      "applicableLaw"
+    ]
+  },
+  {
+    "clause_id": "17",
+    "text": "11.8 Der Nutzer haftet ausschließlich für diejenige Wertminderung der Güter, die durch eine Behandlung und Veränderung des Produktes verursacht wird, welche für die Feststellung der Beschaffenheit des Produkts, seiner Eigenschaften und Funktionsweise nicht erforderlich ist. Das Produkt muss in jedem Fall mit der üblichen Sorgfalt aufbewahrt, behandelt und geprüft werden und vollständig und voll funktionstüchtig mit sämtlichem Zubehör und den Gebrauchsanleitungen und Kennkärtchen sowie etwaigen Etiketten, die noch am Produkt angebracht sowie vollständig und unverändert sein müssen, sowie vollumfänglich für den Gebrauchszweck geeignet und frei von Gebrauchsspuren und Verschmutzungen sein. Der Widerruf bezieht sich im Übrigen auf das komplette Produkt und kann sich daher nicht auf einzelne Teile oder Zubehör des Produkts beziehen.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "18",
+    "text": "4.6 Bei Auswahl der Zahlungsart Kreditkarte via Wirecard erfolgt die Zahlungsabwicklung über die Wirecard Bank AG, Einsteinring 35, 000000 Aschheim (https://www.wirecardbank.com/) an die der Verkäufer seine Zahlungsforderung abtritt. Die Wirecard Bank AG zieht den Rechnungsbetrag vom angegebenen Kreditkartenkonto des Kunden ein. Im Falle der Abtretung kann nur an die Wirecard Bank AG mit schuldbefreiender Wirkung geleistet werden. Die Belastung der Kreditkarte erfolgt umgehend nach Absendung der Kundenbestellung über den Online-Shop des Verkäufers. Der Verkäufer bleibt auch bei Auswahl der Zahlungsart Kreditkarte via Wirecard zuständig für allgemeine Kundenanfragen z. B. zur Ware, Lieferzeit, Versendung, Retouren, Reklamationen, Widerrufserklärungen und -zusendungen oder Gutschriften. Auf die Informationen der Wirecard Bank AG gemäß Artikel 13 DSGVO im Rahmen der Abwicklung von Kreditkarten-Zahlungen unter https://www.wirecardbank.de/DSGVO wird hingewiesen.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "19",
+    "text": "<<NAME>> kann nicht für Nachteile oder Schäden haftbar gemacht werden, die mit der Nutzung des Internet-Netzes einhergehen, welche in keinem Zusammenhang mit der von <<NAME>> wahrgenommenen Sorgfalt und den von ihr getroffenen Sicherheitsvorkehrungen steht. Insbesondere begründen Störungen bei Erbringung des Dienstes, unerwünschter Zugriff durch Eindringlinge oder das Vorliegen von Viren keine Haftung seitens <<NAME>>.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "20",
+    "text": "6.3 Handelt der Kunde als Unternehmer, so ist er zur Weiterveräußerung der Vorbehaltsware im ordnungsgemäßen Geschäftsbetrieb berechtigt. Sämtliche hieraus entstehenden Forderungen gegen Dritte tritt der Kunde in Höhe des jeweiligen Rechnungswertes (einschließlich Umsatzsteuer) im Voraus an den Verkäufer ab. Diese Abtretung gilt unabhängig davon, ob die Vorbehaltsware ohne oder nach Verarbeitung weiterverkauft worden ist. Der Kunde bleibt zur Einziehung der Forderungen auch nach der Abtretung ermächtigt. Die Befugnis des Verkäufers, die Forderungen selbst einzuziehen, bleibt davon unberührt. Der Verkäufer wird jedoch die Forderungen nicht einziehen, solange der Kunde seinen Zahlungsverpflichtungen dem Verkäufer gegenüber nachkommt, nicht in Zahlungsverzug gerät und kein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt ist.\r\n\r\n",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "21",
+    "text": "Tritt der Verkäufer in Vorleistung, behält er sich bis zur vollständigen Bezahlung des geschuldeten Kaufpreises das Eigentum an der gelieferten Ware vor.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "22",
+    "text": "4. Die Auftragsbestätigung wird per E-Mail übermittelt. Ist example.com keine E-Mail-Adresse des Kunden, unter der E-Mails zugestellt werden können, bekannt, wird die Auftragsbestätigung zusammen mit der Ware zugestellt. Sollte example.com das Angebot des Kunden nicht innerhalb von 5 Tagen angenommen haben, gilt das Angebot als abgelehnt. Über Produkte, die nicht in der Auftragsbestätigung aufgeführt sind, kommt kein Kaufvertrag zustande.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "23",
+    "text": "(2)  Die Ware bleibt bis zur vollständigen Zahlung des Kaufpreises unser Eigentum.",
+    "expected_void": 0,
+    "topics": [
+      "retentionOfTitle"
+    ]
+  },
+  {
+    "clause_id": "24",
+    "text": "Im Bestellprozess werden Sie auf die Webseite des Online-Anbieters Amazon noch vor Abschluss des Bestellvorganges in unserem Online-Shop weitergeleitet. Um über Amazon den Bestellprozess abwickeln und den Rechnungsbetrag bezahlen zu können, müssen Sie dort registriert sein bzw. sich erst registrieren und mit Ihren Zugangsdaten legitimieren. Dort können Sie die bei Amazon gespeicherte Lieferadresse und Zahlungsmethode wählen, die Verwendung Ihrer Daten durch Amazon und die Zahlungsanweisung an uns bestätigen. Anschließend werden Sie zu unserem Online-Shop zurückgeleitet, wo Sie den Bestellvorgang abschließen können. Unmittelbar nach Versendung der Ware fordern wir Amazon zur Einleitung der Zahlungstransaktion auf. Die Zahlungstransaktion wird durch Amazon automatisch durchgeführt. Weitere Hinweise erhalten Sie beim Bestellvorgang.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "25",
+    "text": "7.1 Handelt der Kunde als Unternehmer,\r\n- hat der Verkäufer die Wahl der Art der Nacherfüllung;\r\n- beträgt bei neuen Waren die Verjährungsfrist für Mängel ein Jahr ab Gefahrübergang;\r\n- sind bei gebrauchten Waren die Rechte und Ansprüche wegen Mängeln grundsätzlich ausgeschlossen;\r\n- beginnt die Verjährung nicht erneut, wenn im Rahmen der Mängelhaftung eine Ersatzlieferung erfolgt.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "26",
+    "text": "(1) Ist der Kunde eine natürliche Person, die ein Rechtsgeschäft zu einem Zweck abschließt, der überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden kann (Verbraucher), steht dem Kunden ein Widerrufsrecht gemäß § 312g i. V. m. § 355 BGB zu.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "27",
+    "text": "10.5\r\n\r\nDer Rücktritt ist nur im Fall eines nicht unerheblichen Mangels möglich (§ 323 V BGB); Schadensersatzansprüche bestehen – auch für Verbraucher – nur nach Maßgabe des § 13 (§ 475 III BGB).",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "28",
+    "text": "(4) <<NAME>> reserviert die Kundenbestellung bis zu einer endgültigen Kreditzusage der Consors Finanz, längstens jedoch für 15 Tage ab Bestellung. Reicht der Kunde den Finanzierungsvertrag im Original nicht innerhalb dieser Frist bei der Consors Finanz ein, wird <<NAME>> die Bestellung des Kunden nicht bestätigen, so dass kein Vertrag zustande kommt.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "29",
+    "text": "Bei den oben geschilderten Versandmodellen gehen wir davon aus, dass die Aufstellung, Montage und Installation der von uns gelieferten Waren von Ihnen vorgenommen wird und es sich um eine innerdeutsche Warenlieferung handelt. Die Einzelheiten zu unserem Logistikmodell entnehmen Sie bitte unserer Webseite example.com. Die dort ausgewiesenen Kosten werden Ihnen bei jeder Bestellung separat mitgeteilt und ausgewiesen. Sollten Sie eine Teillieferung wünschen, so sind wir berechtigt, die vorgenannten Kosten für jede Teillieferung zu erheben. Wünschen Sie eine Lieferung in das Ausland, so erfragen Sie bitte die genaue Höhe der Kosten für die Lieferung. ",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  }
+]

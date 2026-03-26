@@ -1,0 +1,38 @@
+Clause 105: "3. Erfüllungsort sowie Nacherfüllungsort sind am Sitz des Verkäufers."
+
+Clause 106: "Handelt der Kunde als Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen mit Sitz im Hoheitsgebiet der Bundesrepublik Deutschland, ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag der Geschäftssitz des Verkäufers. Hat der Kunde seinen Sitz außerhalb des Hoheitsgebiets der Bundesrepublik Deutschland, so ist der Geschäftssitz des Verkäufers ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag, wenn der Vertrag oder Ansprüche aus dem Vertrag der beruflichen oder gewerblichen Tätigkeit des Kunden zugerechnet werden können. Der Verkäufer ist in den vorstehenden Fällen jedoch in jedem Fall berechtigt, das Gericht am Sitz des Kunden anzurufen."
+
+Clause 107: "2.4 Bei Auswahl der Zahlungsart „PayPal Express“ erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (im Folgenden: „PayPal“), unter Geltung der PayPal-Nutzungsbedingungen, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/useragreement-full oder - falls der Kunde nicht über ein PayPal-Konto verfügt – unter Geltung der Bedingungen für Zahlungen ohne PayPal-Konto, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/privacywax-full. Wählt der Kunde im Rahmen des Online-Bestellvorgangs „PayPal Express“ als Zahlungsart aus, erteilt er durch Klicken des den Bestellvorgang abschließenden Buttons zugleich auch einen Zahlungsauftrag an PayPal. Für diesen Fall erklärt der Verkäufer schon jetzt die Annahme des Angebots des Kunden in dem Zeitpunkt, in dem der Kunde durch Klicken des den Bestellvorgang abschließenden Buttons den Zahlungsvorgang auslöst."
+
+Clause 108: "8.1
+Für das Warenangebot geltend folgende Lieferbeschränkungen:
+Das Liefergebiet ist die Bundesrepublik Deutschland
+Die Lieferung erfolgt nur in haushaltsüblichen Mengen
+Produkte, die als „Aktionsprodukt“ gekennzeichnet sind, sind in den meisten Fällen auf 1 Stück pro Bestellung limitiert. Auf diesen Umstand wird im Rahmen der Artikelbeschreibung hingewiesen."
+
+Clause 109: "14. Es fallen für verspätete Zahlungen sowohl bei Rechnungskauf als auch bei Ratenkauf als auch bei der Bezahlung mittels SEPA-Basis-Lastschrift Verzugszinsen in vereinbarter Höhe sowie Kosten für zweckentsprechende Mahnungen an. Bei nicht erfolgreichem internem Mahnwesen, kann die Bank die offene Forderung zur Betreibung an ein Inkassobüro übergeben. In diesem Fall können Ihnen Kosten für Rechtsverfolgung durch Inkassobüros und allenfalls für anwaltliche Vertretung entstehen."
+
+Clause 110: "Der Inhalt dieser Website, einschließlich Texte, Grafiken, Fotos, Illustrationen, Bildern, bewegten Bildern, Geräuschen und Software ist urheberrechtlich geschützt. Der Download oder die Verwendung ist nur zur privaten Nutzung zulässig. Die weitere Veröffentlichung, Übermittlung, Reproduktion oder sonstige Nutzung der Bilder ist untersagt"
+
+Clause 111: "Die Lieferzeit der Waren hängt vom jeweiligen Artikel ab und ist dort gesondert angegeben. Sofern bei den einzelnen Waren nichts anderes angegeben ist, versenden wir die Ware spätestens 1-2 Tage nach Auftragsbestätigung und Zahlung (bei Vorkasse).
+In jedem Fall werden wir Sie per E-Mail über aktuelle Lieferzeiten und den Versand der Ware unterrichten.
+Sollten einige Artikel kurzfristig nicht lieferbar sein oder sich die versprochene Lieferzeit verzögern, werden Sie per E-Mail von uns darüber informiert."
+
+Clause 112: "(1) Gegenstand des Vertrages ist der Verkauf von Waren ."
+
+Clause 113: "Für Sie finden die Vorschriften, Bedingungen und die Datenschutzerklärung Anwendung, die zu dem Zeitpunkt der Aufgabe einer Bestellung in Kraft sind, außer wenn es laut Gesetz oder auf regierungsbehördliche Veranlassung notwendig ist, diese Vorschriften, Bedingungen oder Datenschutzerklärung zu ändern. In diesem Falle finden mögliche Änderungen auch auf Bestellungen Anwendung, die vorher von Ihnen aufgegeben wurden."
+
+Clause 114: "Bei Bestellungen aus Deutschland und Österreich ist die Vertragssprache deutsch."
+
+Clause 115: "Die von uns erhobenen Daten über unsere Kunden helfen uns, Ihre Einkaufserfahrung bei uns zu personalisieren und ständig weiter zu verbessern. Wir nutzen diese Daten zur Abwicklung von Bestellungen, zum Versand von Produkten, zur Abwicklung von Zahlungen, für unsere Kommunikation mit Ihnen und zur Vermeidung oder Aufdeckung betrügerischen Handelns."
+
+Clause 116: "5.2. Die anfallenden Versandkosten sind nicht im Kaufpreis enthalten. Sie sind über eine entsprechend bezeichnete Schaltfläche auf unserer Internetpräsenz oder im jeweiligen Angebot aufrufbar, werden im Laufe des Bestellvorganges gesondert ausgewiesen und sind von Ihnen zusätzlich zu tragen, soweit nicht die versandkostenfreie Lieferung zugesagt ist."
+
+Clause 117: "2.3
+
+Eine Bestellung kann auch telefonisch oder per Fax erfolgen. Bei der telefonischen Bestellung wird der Besteller zur Einsichtnahme dieser AGB auf Internetseite von <<NAME>> verwiesen, auf Verlangen werden ihm diese AGB in Textform zugesandt. Bei Bestellungen per Fax, werden dem Besteller die AGB per Fax übermittelt."
+
+Clause 118: "Wir akzeptieren Rücksendungen neuwertiger, unveredelter Ware, wenn unsere Lieferung nicht länger als vier Wochen zurückliegt."
+
+Clause 119: "Die Darstellung der Produkte im Online-Shop stellt kein rechtlich bindendes Angebot, sondern einen unverbindlichen Online-Katalog dar. Durch Anklicken des Buttons „Zahlungspflichtig bestellen“ geben Sie eine verbindliche Bestellung der im Warenkorb enthaltenen Waren ab. Die Bestätigung des Eingangs der Bestellung folgt unmittelbar nach dem Absenden der Bestellung und stellt noch keine Vertragsannahme dar. Wir können Ihre Bestellung durch Versand einer Bestellbestätigung per E-Mail oder durch Auslieferung der Ware innerhalb von fünf Tagen annehmen.
+"

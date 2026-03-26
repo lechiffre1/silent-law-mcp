@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "0",
+    "text": "Die Lieferung der bestellten Waren und Leistungen erfolgt per Postversand oder Lkw durch uns, unsere Erfüllungsgehilfen oder durch eine von uns beauftragte Spedition. Zum Auspacken, Aufstellen oder Montieren sind wir nicht verpflichtet, es sei denn, dies ist gesondert vereinbart. Wir sind berechtigt, Teillieferungen durchzuführen, soweit diese dem Kunden zumutbar sind und ohne dass dem Kunden hierfür zusätzliche Lieferkosten berechnet werden. Wir behalten uns vor, mehrere bestellte Artikel in einer Lieferung zusammenzufassen.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "1",
+    "text": "<<NAME>> behält sich nach dem Ergebnis der Adress- und Bonitätsprüfung vor, nur bestimmte Zahlungsarten zuzulassen. Entscheidest du dich für die Zahlungsart Rechnung, so ist der Rechnungsbetrag 14 Tage nach Erhalt der Ware zur Zahlung fällig. Hast du einzelne Artikel einer Rechnung bereits zurückgesendet, kann der ausgewiesene Rechnungsbetrag um den Preis der zurück gesendeten Artikel gekürzt werden.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "2",
+    "text": "1.3?Verbraucher im Sinne dieser AGB ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können. Unternehmer im Sinne dieser AGB ist eine natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt.",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "3",
+    "text": "Indem Sie unsere Seite besuchen, stimmen Sie der Nutzung von Cookies zu. ",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "4",
+    "text": "Die im Shop angebotene Ware wird nur an Verbraucher und Unternehmer als Endverbraucher verkauft. Die gewerbliche Weiterveräußerung von Ware ist nicht gestattet. <<NAME>> behält sich daher vor, Vertragsangebote, die den Anschein erwecken, zum Zwecke des gewerblichen Weiterverkaufs der Ware abgegeben zu werden, nicht anzunehmen.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "5",
+    "text": "Wenn Sie sich dafür entscheiden, die Artikel „per Nachnahme“ an uns zurückzusenden, beachten Sie, dass wir berechtigt sind, Sie mit den uns eventuell entstehenden Kosten zu belasten.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "6",
+    "text": "7. Wenn Sie als Käufer Verbraucher sind, ist die Rücksendung von paketversandfähigen Waren (Paket und Paket-Sperrgut) im Rahmen der Ausübung des Widerrufsrechts für den Käufer kostenfrei. Dazu kann der Käufer den einer Bestellung beigelegten oder beim Verkäufer anforderbaren Retourenaufkleber verwenden. Damit hilft der Käufer dem Verkäufer unnötige Mehrkosten zu sparen, die durch z.B. unfrei zurückgesandte Waren entstehen. Für Rücksendung von nicht paketversandfähiger Ware bitten wir den Käufer, sich an unseren Kundenservice zu wenden; für die Rücksendung von nicht paketversandfähiger Ware fallen 49,00 € je Abholung an, unabhängig davon, wie viele Speditionsartikel enthalten sind.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "7",
+    "text": "7.1\r\n\r\nDie Lieferung erfolgt an die vom Besteller angegebene Lieferanschrift. Sofern der Besteller Unternehmer ist, geht die Gefahr mit Auslieferung der Sache an den Spediteur oder einer sonst zur Versendung bestimmten Person über (§ 447 BGB); sofern der Besteller Verbraucher ist, geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung mit Auslieferung der Sache an den Spediteur oder einer sonst zur Versendung bestimmten Person über, wenn der Besteller den Spediteur, den Frachtführer oder die sonst zur Ausführung der Versendung bestimmte Person oder Anstalt mit der Ausführung beauftragt hat und <<NAME>> dem Besteller diese Person oder Anstalt nicht zuvor benannt hat, ansonsten erst mit Übergabe der Sache an den Besteller bzw. ab dem Zeitpunkt des Annahmeverzuges über (§ 474 II BGB).",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "8",
+    "text": "Bezahlen Sie ohne Registrierung mit Ihrem Online-Banking Konto. Hierfür benötigen Sie Ihre Zugangsdaten für Ihr Online-Banking bei Ihrer Bank (PIN/TAN).",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "9",
+    "text": "Eine Ticketrückgabe oder ein Umtausch von Tickets durch <<NAME>> ist außer in Fällen der berechtigten Reklamation ausgeschlossen. Gemäß § 312 b Absatz 3 Nr. 6 BGB besteht bei der Bestellung von Tickets kein Rücktrittsrecht/Widerrufsrecht. Besetzungs-oder Programmänderungen berechtigen nicht zur Rückgabe oder zum Umtausch von Tickets gegenüber example.com. Rückgabe oder Umtausch von Tickets aus Besetzungs-oder Programmänderungsgründen sind vom Kunden mit dem jeweiligen Veranstalter, der bei einem Kauf Vertragspartner des Kunden wird, entsprechend der gültigen Rechtslage zu regeln. Einige Veranstalter behalten sich das Recht vor, die Veranstaltung im Rahmen des Zumutbaren örtlich oder zeitlich zu verlegen. Wenn keine andere Anweisung des Veranstalters ergeht, behalten die Tickets ihre Gültigkeit. Bei Veranstaltungsausfall, -verlegung oder -änderung besteht für <<NAME>> keine Informationspflicht. Diese liegt im Verantwortungsbereich des jeweiligen Veranstalters. Eine Ticketrücknahme kann nur stattfinden, wenn die Veranstaltung ausfällt oder verlegt wird. Der Ticketpreis wird nach Freigabe der Ticketeinnahmen durch den Veranstalter an <<NAME>> von uns erstattet. Versandgebühren und Vorverkaufsgebühren können nicht erstattet werden, da die zugrundeliegenden Leistungen erbracht wurden. Die Rücknahme ist innerhalb von 14 Tagen nach der ursächlichen Veranstaltung möglich. Wenn die Vorverkaufsgebühr durch eine Ausfallversicherung abgesichert ist, wird sie ebenfalls erstattet. ",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "10",
+    "text": "Muster-Widerrufsformular  (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)     An: <<NAME>>. 00 00 12345678 Fax: 00 00 12345678 E-Mail: hello@example.com  Hiermit widerrufe(n) ich/wir(*) den von mir/uns(*) abgeschlossenen Vertrag  über den Kauf folgender Waren(*) _________________________________________________________________ / die Erbringung der folgenden Dienstleistung (*) _________________________________________________________________  bestellt am(*)/erhalten am(*): _________________/___________________  Name des/der Verbraucher(s): _____________________________________  Anschrift des/der Verbraucher(s): __________________________________________________________________________  Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier) ______________________________________________________  Datum: ______________________     (*) = unzutreffendes streichen",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "11",
+    "text": "Wir sind berechtigt, zusätzliche Daten bei Ihnen anzufordern, beispielsweise dann, wenn Sie an einem Wettbewerb oder an anderen Werbekampagnen über unsere Website teilnehmen.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "12",
+    "text": "16.2 Im Geschäftsverkehr mit Kaufleuten, Unternehmern, juristischen Personen des öffentlichen Rechts und Privatrechts sowie sonstigen Personen, die nicht Verbraucher sind, wird für alle Rechtsfragen aus oder im Zusammenhang mit diesem Vertrag die Anwendbarkeit des Rechts der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG) vereinbart. In diesem Fall sind die Gerichte in <<STADT>> für sämtliche Rechtsstreitigkeiten aus oder im Zusammenhang mit diesem Vertrag örtlich ausschließlich zuständig, wobei <<NAME>> berechtigt ist, am Sitz des Kunden zu klagen.",
+    "expected_void": 0,
+    "topics": [
+      "placeOfJurisdiction"
+    ]
+  },
+  {
+    "clause_id": "13",
+    "text": "8.2 <<NAME>> versendet die Produkte erst nach Erhalt der Bestätigung der Zahlung des Geschuldeten Gesamtbetrages durch den Nutzer. Das Risiko für den Verlust oder die Beschädigung der Produkte aus Gründen, welche nicht der <<NAME>> zurechenbar sind, gehen auf den Nutzer über, sobald dieser oder ein von ihm bezeichneter Dritter (nicht jedoch der Frachtführer) den physischen Besitz am Produkt erlangt.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "14",
+    "text": "(1) Die Kunden können den Kaufpreis per Vorkasse/Banküberweisung oder per Ratenkauf (Finanzierung durch die Santander Consumer Bank) leisten.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  }
+]

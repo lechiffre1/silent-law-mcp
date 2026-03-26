@@ -1,0 +1,36 @@
+Clause 315: "Sofern der Kunde Unternehmer ist, beträgt die Verjährungsfrist für die Gewährleistungsansprüche ein Jahr und die Firma <<NAME>> // <<NAME>> GmbH hat die Wahl zur Nacherfüllung den Mangel zu beseitigen oder eine mangelfreie Sache zu liefern; off ensichtliche Mängel der Ware oder Leistung der <<NAME>> // <<NAME>> GmbH müssen unverzüglich, spätestens innerhalb von 14 Tagen nach Erhalt der Ware, schriftlich angezeigt werden.
+Werden die Mängel nicht rechtzeitig angezeigt, gilt die Ware als genehmigt."
+
+Clause 316: "1.    Die angegebenen Preise stellen die tagesaktuellen Preise des Service „Im Markt reservieren“ dar. Da die Reservierungen systembedingt mitunter erst am nachfolgenden Tag erfolgen können, können die endgültigen Preise von den angegebenen Preisen abweichen."
+
+Clause 317: "Wir liefern nur innerhalb der Bundesrepublik Deutschland. Lieferungen ins Ausland sind leider nicht möglich. Die Lieferzeit entnehmen Sie bitte der jeweiligen Produktbeschreibung.
+Sämtliche Preise sind Gesamtpreise in Euro (€), d.h. sie beinhalten alle prices:vat einschließlich der gesetzlichen Umsatzsteuer.
+Zusätzlich zu den angegebenen Preisen berechnen wir Liefer- und Montagekosten. Diese sind ebenfalls der jeweiligen Produktbeschreibung zu entnehmen."
+
+Clause 318: "4.1 Alle im Onlineshop genannten Preise sind Gesamtpreise. Die Gesamtpreise beinhalten sämtliche prices:vat einschließlich der jeweils gültigen gesetzlichen Umsatzsteuer."
+
+Clause 319: "Der <<NAME>> ist frei, Online-Bestellungen nicht anzunehmen. Ob eine Bestellung angenommen wird, liegt im freien Ermessen des <<NAME>>s. Sofern eine Online-Bestellung von <<NAME>> nicht ausgeführt wird, teilt der <<NAME>> dies dem Besteller unverzüglich mit."
+
+Clause 320: "Der Verkäufer speichert den Vertragstext nach Vertragsabschluss nicht ab und er ist dem Kunden auch nicht zugänglich. Lediglich die Bestelldaten werden durch den Verkäufer gespeichert. Der Kunde erhält jedoch nach Vertragsabschluss eine Bestellbestätigung mit allen Angaben an die von ihm angegebene E-Mail-Adresse, in welcher dem Kunden alle wesentlichen Daten der Bestellung, die AGB und die Widerrufs-/Rückgabebelehrung, soweit erforderlich, mitgeteilt werden.
+
+Der Kunde hat die Möglichkeit, sowohl die Allgemeinen Geschäftsbedingungen als auch die Bestellung mit allen eingegebenen Daten während des Bestellvorganges selbst auszudrucken. Durch die Druckfunktion des benutzten Browsers hat der Kunde ferner die Möglichkeit, den Vertragstext auszudrucken. Der Kunde kann den Vertragstext auch abspeichern, indem er durch einen Klick auf die rechte Maustaste die Internetseite auf dem eigenen Computer abspeichert. Nach Abschluss der Bestellabwicklung ist dem Kunden der Vertragstext nicht mehr zugänglich. Der Kunde kann jedoch im Onlineshop des Verkäufers die Bestellung mit allen eingegebenen Bestelldaten bei zuvor erfolgter Registrierung nach Aufruf seines persönlichen Kundenkontos jederzeit einsehen und ausdrucken.
+
+"
+
+Clause 321: "(1) Für alle Einkäufe bei example.com gewähren wir allen Verbrauchern im Sinne des § 1 Abs 2 dieser AGB ergänzend zum gesetzlichen Widerrufsrecht freiwillig ein vertragliches Widerrufsrecht unter den nachfolgenden Bedingungen:"
+
+Clause 322: "3.    Die Vorschriften des Produkthaftungsgesetzes bleiben unberührt."
+
+Clause 323: "2. Mitglieder des <<NAME>> erhalten einen Preisnachlass von zehn Prozent auf alle Artikel, sofern es sich nicht um preisreduzierte Ware oder Aktionsartikel handelt. Der Preisnachlass wird nicht auf Liefer- und Versandkosten gewährt."
+
+Clause 324: "(1) Bei Lieferung der Bestellung an einen vom Kunden ausgewählten <<NAME>> zur Abholung wird der Kunde benachrichtigt, wenn die Bestellung zur Abholung bereit steht. Der Kunde ist verpflichtet, die Bestellung innerhalb von 10 Tagen ab Erhalt der Benachrichtigung abzuholen. Zur Abholung muss der Kunde die Rechnung, die Bestellbestätigung oder die Abholbenachrichtigung sowie einen von einer Behörde ausgestellten Ausweis mit Foto (z.B. Pass, Personalausweis oder Führerschein) vorlegen. Holt der Kunde die Bestellung nach Ablauf von 10 Tagen ab Erhalt der ersten Benachrichtigung zur Abholung nicht ab, behält sich <<NAME>> das Recht vor, aus Gründen der Minimierung von Lagerungskosten vom Kaufvertrag zurückzutreten. In diesem Fall erhält der Kunde eine Gutschrift über den bezahlten Kaufpreis in der Form der ursprünglichen Bezahlung."
+
+Clause 325: "Es gelten die gesetzlichen Gewährleistungsregelungen."
+
+Clause 326: "Sie können Ihre Eingaben vor Abgabe der Bestellung jederzeit mit der Löschtaste berichtigen. Wir informieren Sie auf dem Weg durch den Bestellprozess über weitere Korrekturmöglichkeiten. Den Bestellprozess können Sie auch jederzeit durch Schließen des Browser-Fensters komplett beenden."
+
+Clause 327: "(1) Es bestehen die gesetzlichen Mängelhaftungsrechte."
+
+Clause 328: "(i) Die Wahl zwischen Nachlieferung und Nachbesserung obliegt uns."
+
+Clause 329: "2.9 Die Bestellabwicklung und Kontaktaufnahme finden in der Regel per E-Mail und automatisierter Bestellabwicklung statt. Der Kunde hat sicherzustellen, dass die von ihm zur Bestellabwicklung angegebene E-Mail-Adresse zutreffend ist, so dass unter dieser Adresse die vom Verkäufer versandten E-Mails empfangen werden können. Insbesondere hat der Kunde bei dem Einsatz von SPAM-Filtern sicherzustellen, dass alle vom Verkäufer oder von diesem mit der Bestellabwicklung beauftragten Dritten versandten E-Mails zugestellt werden können."

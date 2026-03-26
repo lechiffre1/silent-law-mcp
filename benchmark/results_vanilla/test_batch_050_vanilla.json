@@ -1,0 +1,47 @@
+[
+  {
+    "clause_id": "750",
+    "clause_text_truncated": "5. Der Vertragsschluss erfolgt unter dem Vorbehalt, im Falle nicht richtiger oder nicht ordnungsgemäßer Selbstbelieferung, nicht oder nur teilweise zu",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "751",
+    "clause_text_truncated": "Der Verkäufer (im Hinblick auf die Käufe auf der Seite also <<NAME>>) haftet dem Verbraucher gegenüber für jeden Mangel, der zum Zeitpunkt der Produkt",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "752",
+    "clause_text_truncated": "Wenn Sie mangelhafte Produkte erhalten, so wenden Sie sich bitte unverzüglich an uns. Es gilt die gesetzliche Mangelgewährleistung. Jedoch sind Sie st",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "753",
+    "clause_text_truncated": "5.4 Die Zahlung erfolgt per SEPA-Lastschriftverfahren über Saferpay,Sofortüberweisung, PayPal oder per Kreditkarte (Visa, Eurocard/Mastercard). Bei Za",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "754",
+    "clause_text_truncated": "Die vorliegenden Allgemeinen Geschäftsbedingungen sind nach französischem Recht abgefasst und entsprechend auszulegen. In Übereinstimmung mit der Vors",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

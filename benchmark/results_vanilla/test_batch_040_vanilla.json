@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "600",
+    "clause_text_truncated": "1. Beim Kauf von Waren und Bestellungen von Serviceleistungen im Onlineshop des <<NAME>> Marktes gelten die Regelungen aus Teil A und B dieser AGB, so",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "601",
+    "clause_text_truncated": "6. Wird vom <<NAME>> Markt ein Gratisartikel gewährt, so steht die Eigentumsübertragung hinsichtlich des Gratisartikels unter der aufschiebenden Bedin",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "602",
+    "clause_text_truncated": "2. Der Verkäufer ist zu Teillieferungen berechtigt, sofern dies dem Käufer zumutbar ist.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "603",
+    "clause_text_truncated": "9.2.1 Im Falle einer Onlinezahlung per Kreditkarte (ausgenommen sind Maestro-Zahlungskarten) oder PayPal kann der Nutzer die Option „Zahlungsdaten für",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "604",
+    "clause_text_truncated": "ie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, a",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "605",
+    "clause_text_truncated": "2.1?Die im Online-Shop des Verkäufers enthaltenen Produktbeschreibungen stellen keine verbindlichen Angebote seitens des Verkäufers dar, sondern diene",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "606",
+    "clause_text_truncated": "Sobald Ihre Bestellung im Geschäft abgeholt wurde, gelten die oben aufgeführten Bedingungen für Rücksendungen und Umtausch von Bestellungen, die auf e",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "607",
+    "clause_text_truncated": "Verbrauchern gewähren wir beim Kauf einer BODYGUARD® Matratze über die gesetzliche Widerrufsfrist von 14 Tagen hinaus ein ergänzendes Rückgaberecht. S",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "608",
+    "clause_text_truncated": "<<NAME>> Online Shop <<STRASSE>> 000000 <<STADT>>",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "609",
+    "clause_text_truncated": "9.4 Handelt es sich bei dem Kunden um einen Unternehmer ohne Kaufmannseigenschaft, so hat er offensichtliche Mängel innerhalb von 14 Tage zu rügen. Di",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "610",
+    "clause_text_truncated": "6.3 Bei Zahlung per Vorkasse erteilen Sie Ihrem Zahlungsdienstleister (z.B. Kreditinstitut, PayPal) einen Zahlungsauftrag. Die Lieferfrist beginnt an ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "611",
+    "clause_text_truncated": "(3) Die Rückgabefrist beginnt mit Ablauf der Widerrufsfrist.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "612",
+    "clause_text_truncated": "(5) Die Abtretung von Mängelansprüchen ist ausgeschlossen, es sei denn der Kunde ist Verbraucher.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "613",
+    "clause_text_truncated": "(1) Es gilt deutsches Recht. Bei Verbrauchern gilt diese Rechtswahl nur, soweit hierdurch der durch zwingende Bestimmungen des Rechts des Staates des ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "614",
+    "clause_text_truncated": "2. Der Kunde ist verpflichtet die Ware während des Bestehens des Eigentumsvorbehalts pfleglich zu behandeln. Sofern Wartungs- und Inspektionsarbeiten ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

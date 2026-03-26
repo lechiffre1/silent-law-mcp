@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "105",
+    "clause_text_truncated": "3. Erfüllungsort sowie Nacherfüllungsort sind am Sitz des Verkäufers.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "106",
+    "clause_text_truncated": "Handelt der Kunde als Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen mit Sitz im Hoheitsgebiet der Bu",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "107",
+    "clause_text_truncated": "2.4 Bei Auswahl der Zahlungsart „PayPal Express“ erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "108",
+    "clause_text_truncated": "8.1 Für das Warenangebot geltend folgende Lieferbeschränkungen: Das Liefergebiet ist die Bundesrepublik Deutschland Die Lieferung erfolgt nur in haush",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "109",
+    "clause_text_truncated": "14. Es fallen für verspätete Zahlungen sowohl bei Rechnungskauf als auch bei Ratenkauf als auch bei der Bezahlung mittels SEPA-Basis-Lastschrift Verzu",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "110",
+    "clause_text_truncated": "Der Inhalt dieser Website, einschließlich Texte, Grafiken, Fotos, Illustrationen, Bildern, bewegten Bildern, Geräuschen und Software ist urheberrechtl",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "111",
+    "clause_text_truncated": "Die Lieferzeit der Waren hängt vom jeweiligen Artikel ab und ist dort gesondert angegeben. Sofern bei den einzelnen Waren nichts anderes angegeben ist",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "112",
+    "clause_text_truncated": "(1) Gegenstand des Vertrages ist der Verkauf von Waren .",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "113",
+    "clause_text_truncated": "Für Sie finden die Vorschriften, Bedingungen und die Datenschutzerklärung Anwendung, die zu dem Zeitpunkt der Aufgabe einer Bestellung in Kraft sind, ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "114",
+    "clause_text_truncated": "Bei Bestellungen aus Deutschland und Österreich ist die Vertragssprache deutsch.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "115",
+    "clause_text_truncated": "Die von uns erhobenen Daten über unsere Kunden helfen uns, Ihre Einkaufserfahrung bei uns zu personalisieren und ständig weiter zu verbessern. Wir nut",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "116",
+    "clause_text_truncated": "5.2. Die anfallenden Versandkosten sind nicht im Kaufpreis enthalten. Sie sind über eine entsprechend bezeichnete Schaltfläche auf unserer Internetprä",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "117",
+    "clause_text_truncated": "2.3 Eine Bestellung kann auch telefonisch oder per Fax erfolgen. Bei der telefonischen Bestellung wird der Besteller zur Einsichtnahme dieser AGB auf ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "118",
+    "clause_text_truncated": "Wir akzeptieren Rücksendungen neuwertiger, unveredelter Ware, wenn unsere Lieferung nicht länger als vier Wochen zurückliegt.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "119",
+    "clause_text_truncated": "Die Darstellung der Produkte im Online-Shop stellt kein rechtlich bindendes Angebot, sondern einen unverbindlichen Online-Katalog dar. Durch Anklicken",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]

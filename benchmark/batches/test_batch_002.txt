@@ -1,0 +1,33 @@
+Clause 30: "Jede Bestellung gilt als Einwilligung in die Preise laut Paragraph "Unsere Preise" und Beschreibung der auf der Website zum Verkauf gebotenen Produkte und Artikel."
+
+Clause 31: "2.2.     Nach der Bestellung erhalten Sie von uns eine E-Mail mit der Bestätigung, dass wir Ihre Bestellung erhalten haben. Bitte beachten Sie, dass dies nicht bedeutet, dass Ihre Bestellung angenommen wurde. Bestellungen bedürfen der Annahme durch uns und der Verfügbarkeit der bestellten Produkte und Dienstleistungen."
+
+Clause 32: "Geringfügige Farbabweichungen und anderweitige Variationen der Produkte sind möglich und auf Unterschiede bei der Bilderfassung und bei Anzeigetechnologien sowie auf anderweitige Gründe zurückzuführen. <<NAME>> haftet nicht für solche Abweichungen und Variationen. Aus Schreibfehlern, Produktbeschreibungen oder offensichtlichen Fehlern auf der Plattform können keinerlei Rechte abgeleitet werden."
+
+Clause 33: "2.1 Ab dem 15. Februar 2016 stellt die EU-Kommission eine Plattform für außergerichtliche Streitschlichtung bereit. Verbrauchern gibt dies die Möglichkeit, Streitigkeiten im Zusammenhang mit Ihrer Online-Bestellung zunächst ohne die Einschaltung eines Gerichts zu klären. Die Streitbeilegungs-Plattform ist unter dem externen Link https://ec.europa.eu/consumers/odr/ erreichbar. In diesem Zusammenhang sind wir gesetzlich verpflichtet, Sie auf unsere E-Mail-Adresse hinzuweisen. Diese lautet: hello@example.com"
+
+Clause 34: "Der Auftraggeber haftet allein, wenn durch die Ausführung seines Auftrags Rechte, insbesondere Urheberrechte Dritter, verletzt werden. Der Auftraggeber hat den Auftragnehmer von allen Ansprüchen Dritter wegen solcher Rechtsverletzung freizustellen."
+
+Clause 35: "§ 5.4 Bei Auswahl der Zahlung per SOFORT Überweisung erfolgt die Zahlung über das Online-Zahlungssystem der SOFORT AG. Dazu benötigen Sie ein Online-Banking-fähiges Bankkonto sowie Ihre dazugehörige PIN und TAN. Weitere Informationen über diese Bezahlart finden Sie unter: https://example.com/ger-DE/kaeufer/sofort-ueberweisung/."
+
+Clause 36: "5.3 Spezielle Zusatzleistungen (wie z.B. Samstagszustellung, Spätlieferung 18-20 Uhr und Zustellung im Wunschzeitfenster vormittags/nachmittags) sind bei einigen Artikeln möglich und können gegebenenfalls kostenpflichtig hinzugebucht werden."
+
+Clause 37: "(1) Es bestehen die gesetzlichen Mängelhaftungsrechte."
+
+Clause 38: "1.8 Die Seite ermöglicht es jedem Nutzer, in jedem Land zu navigieren und Käufe durchzuführen, mit Ausnahme des Kaufs über die Seite mittels des in den <<NAME>> -Boutiquen eingerichteten Geräts, welcher im folgenden Art. 16 genauer geregelt wird („Kauf per <<NAME>>“ oder „<<NAME>>“) und nur im jeweiligen Land der gewählten und hierfür zugelassenen <<NAME>> durchgeführt werden kann."
+
+Clause 39: "2.2 Der Kunde kann aus dem Sortiment der Anbieterin Produkte, insbesondere Kleidung, auswählen und diese über den Button „in den Warenkorb“ in einem so genannten Warenkorb sammeln. Über den Button „Jetzt kaufen“ gibt er jeweils einen verbindlichen Antrag zum Kauf jedes einzelnen im Warenkorb befindlichen Produkts ab. Vor Abschicken der Bestellung kann der Kunde die Daten jederzeit ändern und einsehen. Der Antrag kann jedoch nur abgegeben und übermittelt werden, wenn der Kunde diese Allgemeinen Geschäftsbedingungen sowie die Datenschutzerklärung akzeptiert und dadurch in seinen Antrag aufgenommen hat."
+
+Clause 40: "4.2 <<NAME>> akzeptiert lediglich Zahlungen von Konten innerhalb der Europäischen Union (EU). Etwaige Kosten einer Geld-Transaktion sind vom Kunden zu tragen."
+
+Clause 41: "Wir akzeptieren keine anderen Zahlungsarten als die auf unserer Website aufgeführten."
+
+Clause 42: "7. In Fällen einer verschuldensabhängigen Haftung ist die Haftung des Verkäufers auf Vorsatz und grobe Fahrlässigkeit begrenzt. Die Haftungssumme ist auf den Auftragswert begrenzt. Ist der Käufer privater Endverbraucher, bemisst sich der Auftragswert unter Einbeziehung der Umsatzsteuer, andernfalls bleibt diese unberücksichtigt (<<NAME>>preis). Eine Haftung für entgangenen Gewinn und auf Ersatz vergeblicher Aufwendungen ist ausgeschlossen."
+
+Clause 43: "Für Versand per Nachnahme fallen zusätzliche Kosten an, die Sie unserer Versandkostentabelle entnehmen können."
+
+Clause 44: "Das Widerrufsrecht besteht nicht:
+
+1. wenn Sie kein Verbraucher im Sinne von § 13 BGB sind.
+2. für Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch Sie maßgeblich ist oder die eindeutig auf Ihre persönlichen Bedürfnisse zugeschnitten sind.
+3. für Ton- oder Videoaufnahmen oder Computersoftware in einer versiegelten Packung, wenn die Versiegelung nach der Lieferung entfernt wurde."

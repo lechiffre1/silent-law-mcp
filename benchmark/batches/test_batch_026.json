@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "390",
+    "text": "2.4 Bei Zahlung mittels einer von PayPal angebotenen Zahlungsart erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et <<STADT>>, <<STADT>>, 22-24 Boulevard <<STADT>>, L-2449 <<STADT>> (im Folgenden: \"PayPal\"), unter Geltung der PayPalNutzungsbedingungen, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/useragreement-full oder - falls der Kunde nicht über ein PayPal-Konto verfügt – unter Geltung der Bedingungen für Zahlungen ohne PayPal-Konto, einsehbar unter https://www.paypal.com/de/webapps/mpp/ua/privacywax-full",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "391",
+    "text": "(2) Der Teilnehmer stellt uns von Ansprüchen Dritter gleich welcher Art frei, die aus der Rechtswidrigkeit von Fotos resultieren, die der Teilnehmer verwendet hat. Die Freistellungsverpflichtung umfasst auch die Verpflichtung, den Veranstalter von Rechtsverteidigungskosten (z. B. Gerichts- und Anwaltskosten) vollständig freizustellen.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "392",
+    "text": "5.2. Sendet das Transportunternehmen die versandte Ware an den Verkäufer zurück, da eine Zustellung beim Kunden nicht möglich war, trägt der Kunde die Kosten für den erfolglosen Versand. Dies gilt nicht, wenn der Kunde den Umstand, der zur Unmöglichkeit der Zustellung geführt hat, nicht zu vertreten hat oder wenn er vorübergehend an der Annahme der angebotenen Leistung verhindert war, es sei denn, dass der Verkäufer ihm die Leistung eine angemessene Zeit vorher angekündigt hatte. Ferner gilt dies im Hinblick auf die Kosten für die Hinsendung nicht, wenn der Kunde sein Widerrufsrecht wirksam ausübt. Für die Rücksendekosten gilt bei wirksamer Ausübung des Widerrufsrechts durch den Kunden die in der Widerrufsbelehrung des Verkäufers hierzu getroffene Regelung.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "393",
+    "text": "Wir sind berechtigt, diese Bedingungen jederzeit zu überarbeiten und zu ändern",
+    "expected_void": 0,
+    "topics": [
+      "applicability"
+    ]
+  },
+  {
+    "clause_id": "394",
+    "text": "(3) Mit Teilnahme an dem jeweiligen Gewinnspiel werden diese Teilnahmebedingungen angenommen.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "395",
+    "text": "Wenn Sie sich für eine Abholung durch eine andere Person entschieden haben, hat diese dem Verkäufer folgende Dokumente vorzulegen: - die E-Mail, in der Ihnen mitgeteilt wurde, dass die Bestellung abholbereit ist, die Sie ihm vorher übermittelt haben - und ein Ausweisdokument.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "396",
+    "text": "4.1. Bitte beachten Sie, dass die Bewerbung der Produkte in unserem Onlineshop kein rechtlich bindendes Angebot ist, sondern eine Aufforderung, Bestellungen aufzugeben. Aus diesem Grund kommt ein Kaufvertrag zwischen uns und dem Kunden nicht schon dadurch zustande, dass der Kunde uns eine Bestellung zusendet.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "397",
+    "text": "(3) Die Verjährungsfrist für gesetzliche Mängelansprüche beträgt bei Neuware 2 Jahre und bei gebrauchter Ware ein Jahr, sofern der Kunde Verbraucher ist. ",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "398",
+    "text": "(ii) In sonstigen Fällen haftet <<NAME>> vorbehaltlich der nachstehenden Regelung unter Ziff. 12.2 nicht wegen einfacher Fahrlässigkeit.",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  },
+  {
+    "clause_id": "399",
+    "text": "8. Ansprüche des Käufers auf Schadensersatz sind ausgeschlossen.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "400",
+    "text": "Sofern wir in Vorleistung treten, z.B. bei Zahlung auf Rechnung oder Lastschrift, werden Ihre Daten zur Wahrung unserer berechtigten Interessen zum Zwecke der Bonitätsprüfung auf der Basis mathematisch-statistischer Verfahren an die SCHUFA Holding AG, Komoranweg 5, 000000 Wiesbaden, weitergegeben. Wir behalten uns das Recht vor, Ihnen im Ergebnis der Bonitätsprüfung die Zahlungsart auf Rechnung oder Lastschrift zu verweigern.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "401",
+    "text": "(5) Für den Vertragsschluss steht die deutsche Sprache zur Verfügung.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "402",
+    "text": "ii. Produkte zum Verkauf anzubieten, die vom Kunden zum Kauf ausgewählt werden können, obwohl sie bei der Aufnahme in den elektronischen Katalog der Seite nicht verfügbar sind (z.B. weil sie nachbestellt werden müssen) („Produkt im Lieferrückstand“).",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "403",
+    "text": "Widerrufsrecht\r\n\r\nSie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.\r\n\r\nDie Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.\r\n\r\nUm Ihr Widerrufsrecht auszuüben, müssen Sie uns\r\n\r\n<<NAME>>. KG\r\nBakenweg 16-20\r\nD-000000 <<NAME>> Westfalica\r\nTelefon: 00 00 12345678\r\nTelefax: 00 00 12345678\r\nE-Mail: hello@example.com\r\n\r\nmittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.\r\n\r\nSie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per E-Mail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln.\r\n\r\nZur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.\r\n\r\n ",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "404",
+    "text": "9.9?Der Aktionsgutschein ist übertragbar. Der Verkäufer kann mit befreiender Wirkung an den jeweiligen Inhaber, der den Aktionsgutschein im Online-Shop des Verkäufers einlöst, leisten. Dies gilt nicht, wenn der Verkäufer Kenntnis oder grob fahrlässige Unkenntnis von der Nichtberechtigung, der Geschäftsunfähigkeit oder der fehlenden Vertretungsberechtigung des jeweiligen Inhabers hat.",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  }
+]

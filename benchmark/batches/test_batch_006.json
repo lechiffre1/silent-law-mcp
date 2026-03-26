@@ -1,0 +1,122 @@
+[
+  {
+    "clause_id": "90",
+    "text": "2. Sollten einzelne Bestimmungen des Kaufvertrages unwirksam sein oder werden, bleibt die Wirksamkeit des Vertrages im Übrigen unberührt. Käufer und der Verkäufer verpflichten sich, anstelle der unwirksamen Bestimmungen eine dieser Bestimmung möglichst nahe kommende wirksame Regelung zu treffen. Die vorstehenden Bestimmungen gelten entsprechend für den Fall, dass sich der Vertrag als lückenhaft erweist.",
+    "expected_void": 0,
+    "topics": [
+      "applicableLaw"
+    ]
+  },
+  {
+    "clause_id": "91",
+    "text": "Um eine Bestellung aufzugeben, müssen Sie mindestens 18 Jahre alt sein. Wenn Sie nicht 18 Jahre alt sind, bitten wir Sie, die Bestellung von Ihren Eltern oder Erziehungsberechtigten aufgeben zu lassen. Wenn wir feststellen, dass die Bestellung von einem Minderjährigen erteilt wurde, behalten wir uns das Recht vor, die betreffende Bestellung abzulehnen.",
+    "expected_void": 0,
+    "topics": [
+      "age"
+    ]
+  },
+  {
+    "clause_id": "92",
+    "text": "iv. (vorbehaltlich der Bestimmungen des Art. 9.3 und der folgenden Unterabsätze) nach der Registrierung des Bestellformulars und dem Erhalt einer Bestätigung über die Gültigkeit der verwendeten Zahlungsart <<NAME>> dem Nutzer eine Bestellbestätigung an die angegebene E-Mail-Adresse übersendet, welche Folgendes beinhaltet: eine Zusammenfassung der Allgemeinen Verkaufsbedingungen und der auf den Vertrag anwendbaren besonderen Bedingungen, die Informationen über die wesentlichen Eigenschaften der gekauften Produkte, oder im Falle von für den Kunden personalisierten Produkten (siehe folgenden Art. 5) die Informationen zum betreffenden Produkt und zu den vom Nutzer gewählten Personalisierungsoptionen, die detaillierte Angabe des Preises, der verwendeten Zahlungsart, der Versandkosten und der eventuellen zusätzlichen Kosten sowie Informationen zur Ausübung des Widerrufsrechts oder zum Ausschluss des Widerrufsrechts;",
+    "expected_void": 0,
+    "topics": [
+      "conclusionOfContract"
+    ]
+  },
+  {
+    "clause_id": "93",
+    "text": "Ich ermächtige die net-m privatbank 1891 AG, Zahlungen von meinem Konto mittels Lastschrift einzuziehen.\r\nZugleich weise ich mein Kreditinstitut an, die von der net-m privatbank 1891 AG auf mein Konto gezogenen Lastschriften einzulösen.\r\n\r\nHinweis: Ich kann innerhalb von acht Wochen, beginnend mit dem Belastungsdatum, die Erstattung des belasteten Betrages verlangen. Es gelten dabei die mit meinem Kreditinstitut vereinbarten Bedingungen.\r\n\r\nName des Kontoinhabers: wie im Bestellprozess angegeben\r\n\r\nIBAN: wie im Bestellprozess angegeben\r\n\r\nDatum der Erteilung: Datum Ihrer Bestellung",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "94",
+    "text": "§ 8.2 Eine Übertragung des Aktionsgutscheins auf Dritte ist nicht gestattet.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "95",
+    "text": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrages unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden. Sie tragen die unmittelbaren Kosten der Rücksendung der Waren. Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "96",
+    "text": "Wir sind auch berechtigt, Ihre Daten für statistische Zwecke zu nutzen. Die dadurch erzeugten Daten sind allgemeiner Natur und können nicht bis zu Ihnen zurückverfolgt werden.",
+    "expected_void": 0,
+    "topics": [
+      "personalData"
+    ]
+  },
+  {
+    "clause_id": "97",
+    "text": "(3) Zahlung\r\nAlle Zahlungen für die <<NAME>> Gutschein Card und die <<NAME>> Gutschein Card zum Selbstausdrucken erfolgen beim Kauf mit der hinterlegten Zahlungsmethode. Sie können Zahlungen durch Giro Pay oder Klarna Sofortüberweisung leisten. Für den Kauf der <<NAME>> Gutschein Card ist zusätzlich die Zahlung per Vorkasse und der Kreditkarte möglich.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "98",
+    "text": "Verpackungen werden Eigentum des Kunden.",
+    "expected_void": 0,
+    "topics": [
+      "delivery"
+    ]
+  },
+  {
+    "clause_id": "99",
+    "text": "Sollten einzelne Bestimmungen des Vertrages einschließlich dieser Regelungen ganz oder teilweise unwirksam sein oder werden oder sollte der Vertrag eine nicht vorhergesehene Lücke aufweisen, bleibt die Wirksamkeit der übrigen Bestimmungen oder Teile solcher Bestimmungen unberührt. Anstelle der unwirksamen oder fehlenden Bestimmungen treten die jeweiligen gesetzlichen Regelungen.",
+    "expected_void": 0,
+    "topics": [
+      "severability"
+    ]
+  },
+  {
+    "clause_id": "100",
+    "text": "2.7 Für den Vertragsschluss steht ausschließlich die deutsche Sprache zur Verfügung.",
+    "expected_void": 0,
+    "topics": [
+      "contractLanguage"
+    ]
+  },
+  {
+    "clause_id": "101",
+    "text": "Bitte übersenden Sie die erforderlichen Unterlagen an folgende Adresse:\r\n\r\n<<NAME>> Logistik und Dienstleistungen\r\nTerminal 2 Retourenannahme\r\n<<NAME>>\r\n<<STRASSE>> 17\r\nD-000000 <<STADT>>\r\n\r\nBitte haben Sie Verständnis, dass wir eine Übernahme der Kosten im Rahmen dieser Garantie bei unvollständiger Übersendung der Unterlagen ablehnen müssen. Wir behalten uns zudem vor, im Einzelfall den betroffenen Drucker bei Ihnen nebst unserem Verbrauchsmaterial anzufordern und eine Prüfung der Plausibilität der Angaben vorzunehmen. Wir schließen unsere Garantie auch für die Fälle aus, bei der die Mängel dadurch entstanden sind, dass die jeweiligen Gebrauchsanweisungen für unser Verbrauchsmaterial nicht befolgt worden sind. Gleiches gilt für auch für Schäden oder Mängel, die aus einem nicht vorschriftsmäßigen Gebrauch entstanden sind, einer unsachgemäßen und/oder nicht der Bestimmung entsprechenden Handhabung und/oder der mangelnden Beachtung etwaiger Einbauvorschriften resultieren. Ausgeschlossen ist unsere Garantie ebenfalls in dem Fall, dass die Vertragswerkstatt die Eintrocknung der Verbrauchsmaterialien in schriftlicher Form festgestellt hat. Die Druckerzubehör Hersteller Garantie (DHG) bezieht sich auf alle ab dem 15.04.2008 bei uns bestellten und gekauften Patronen.\r\nDie Garantie gilt ab Kaufdatum der Waren bei uns für den Zeitraum von 2 Jahren.\r\nDie gesetzlichen Gewährleistungsansprüche gegenüber dem Verkäufer des Druckers bleibt unabhängig von der Garantie bestehen.",
+    "expected_void": 0,
+    "topics": [
+      "warranty"
+    ]
+  },
+  {
+    "clause_id": "102",
+    "text": "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet. Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.",
+    "expected_void": 0,
+    "topics": [
+      "withdrawal"
+    ]
+  },
+  {
+    "clause_id": "103",
+    "text": "Geschenkgutscheine und das darauf enthaltene Guthaben können nur vor Abschluss des Bestellvorgangs eingelöst werden. Eine nachträgliche Verrechnung ist nicht möglich. Das Guthaben eines Geschenkgutscheins wird weder in Bargeld ausgezahlt noch verzinst.",
+    "expected_void": 0,
+    "topics": [
+      "payment"
+    ]
+  },
+  {
+    "clause_id": "104",
+    "text": "Ansprüche Ihrerseits auf Schadensersatz sind ausgeschlossen. Davon ausgenommen sind:\r\ni. Schäden aus einer Verletzung des Lebens, des Körpers oder der Gesundheit, die auf einer\r\nPflichtverletzung unsererseits oder einer Pflichtverletzung eines unserer gesetzlichen\r\nVertreter oder unserer Erfüllungsgehilfen beruhen und\r\nii. sonstige Schäden, die auf einer vorsätzlichen oder grob fahrlässigen Pflichtverletzung\r\nunsererseits oder eines unserer gesetzlichen Vertreter oder Erfüllungsgehilfen beruhen.\r\n",
+    "expected_void": 0,
+    "topics": [
+      "liability"
+    ]
+  }
+]

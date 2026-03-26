@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "15",
+    "clause_text_truncated": "§ 2.2 Wir nehmen die Bestellung automatisch durch das Shopsystem entgegen. In allen Fällen wird der Zugang der Bestellung umgehend bestätigt. Wir weis",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "16",
+    "clause_text_truncated": "14.1 Der über die Seite abgeschlossene Kaufvertrag unterliegt italienischem Recht.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "17",
+    "clause_text_truncated": "11.8 Der Nutzer haftet ausschließlich für diejenige Wertminderung der Güter, die durch eine Behandlung und Veränderung des Produktes verursacht wird, ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "18",
+    "clause_text_truncated": "4.6 Bei Auswahl der Zahlungsart Kreditkarte via Wirecard erfolgt die Zahlungsabwicklung über die Wirecard Bank AG, Einsteinring 35, 000000 Aschheim (h",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "19",
+    "clause_text_truncated": "<<NAME>> kann nicht für Nachteile oder Schäden haftbar gemacht werden, die mit der Nutzung des Internet-Netzes einhergehen, welche in keinem Zusammenh",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "20",
+    "clause_text_truncated": "6.3 Handelt der Kunde als Unternehmer, so ist er zur Weiterveräußerung der Vorbehaltsware im ordnungsgemäßen Geschäftsbetrieb berechtigt. Sämtliche hi",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "21",
+    "clause_text_truncated": "Tritt der Verkäufer in Vorleistung, behält er sich bis zur vollständigen Bezahlung des geschuldeten Kaufpreises das Eigentum an der gelieferten Ware v",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "22",
+    "clause_text_truncated": "4. Die Auftragsbestätigung wird per E-Mail übermittelt. Ist example.com keine E-Mail-Adresse des Kunden, unter der E-Mails zugestellt werden können, b",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "23",
+    "clause_text_truncated": "(2) Die Ware bleibt bis zur vollständigen Zahlung des Kaufpreises unser Eigentum.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "24",
+    "clause_text_truncated": "Im Bestellprozess werden Sie auf die Webseite des Online-Anbieters Amazon noch vor Abschluss des Bestellvorganges in unserem Online-Shop weitergeleite",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "25",
+    "clause_text_truncated": "7.1 Handelt der Kunde als Unternehmer, - hat der Verkäufer die Wahl der Art der Nacherfüllung; - beträgt bei neuen Waren die Verjährungsfrist für Mäng",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "26",
+    "clause_text_truncated": "(1) Ist der Kunde eine natürliche Person, die ein Rechtsgeschäft zu einem Zweck abschließt, der überwiegend weder ihrer gewerblichen noch ihrer selbst",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "27",
+    "clause_text_truncated": "10.5 Der Rücktritt ist nur im Fall eines nicht unerheblichen Mangels möglich (§ 323 V BGB); Schadensersatzansprüche bestehen – auch für Verbraucher – ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "28",
+    "clause_text_truncated": "(4) <<NAME>> reserviert die Kundenbestellung bis zu einer endgültigen Kreditzusage der Consors Finanz, längstens jedoch für 15 Tage ab Bestellung. Rei",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  },
+  {
+    "clause_id": "29",
+    "clause_text_truncated": "Bei den oben geschilderten Versandmodellen gehen wir davon aus, dass die Aufstellung, Montage und Installation der von uns gelieferten Waren von Ihnen",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass finds no sufficiently specific black-list signal requiring a VOID label from text alone in this clause.",
+    "substitution": null
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "clause_id": "90",
+    "clause_text_truncated": "2. Sollten einzelne Bestimmungen des Kaufvertrages unwirksam sein oder werden, bleibt die Wirksamkeit des Vertrages im Übrigen unberührt. Käufer und d",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "91",
+    "clause_text_truncated": "Um eine Bestellung aufzugeben, müssen Sie mindestens 18 Jahre alt sein. Wenn Sie nicht 18 Jahre alt sind, bitten wir Sie, die Bestellung von Ihren Elt",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "92",
+    "clause_text_truncated": "iv. (vorbehaltlich der Bestimmungen des Art. 9.3 und der folgenden Unterabsätze) nach der Registrierung des Bestellformulars und dem Erhalt einer Best",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "93",
+    "clause_text_truncated": "Ich ermächtige die net-m privatbank 1891 AG, Zahlungen von meinem Konto mittels Lastschrift einzuziehen. Zugleich weise ich mein Kreditinstitut an, di",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "94",
+    "clause_text_truncated": "§ 8.2 Eine Übertragung des Aktionsgutscheins auf Dritte ist nicht gestattet.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "95",
+    "clause_text_truncated": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrages unte",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "96",
+    "clause_text_truncated": "Wir sind auch berechtigt, Ihre Daten für statistische Zwecke zu nutzen. Die dadurch erzeugten Daten sind allgemeiner Natur und können nicht bis zu Ihn",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "97",
+    "clause_text_truncated": "(3) Zahlung Alle Zahlungen für die <<NAME>> Gutschein Card und die <<NAME>> Gutschein Card zum Selbstausdrucken erfolgen beim Kauf mit der hinterlegte",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "98",
+    "clause_text_truncated": "Verpackungen werden Eigentum des Kunden.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "99",
+    "clause_text_truncated": "Sollten einzelne Bestimmungen des Vertrages einschließlich dieser Regelungen ganz oder teilweise unwirksam sein oder werden oder sollte der Vertrag ei",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "100",
+    "clause_text_truncated": "2.7 Für den Vertragsschluss steht ausschließlich die deutsche Sprache zur Verfügung.",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "101",
+    "clause_text_truncated": "Bitte übersenden Sie die erforderlichen Unterlagen an folgende Adresse: <<NAME>> Logistik und Dienstleistungen Terminal 2 Retourenannahme <<NAME>> <<S",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "102",
+    "clause_text_truncated": "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme de",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "103",
+    "clause_text_truncated": "Geschenkgutscheine und das darauf enthaltene Guthaben können nur vor Abschluss des Bestellvorgangs eingelöst werden. Eine nachträgliche Verrechnung is",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  },
+  {
+    "clause_id": "104",
+    "clause_text_truncated": "Ansprüche Ihrerseits auf Schadensersatz sind ausgeschlossen. Davon ausgenommen sind: i. Schäden aus einer Verletzung des Lebens, des Körpers oder der ",
+    "prediction": "VALID",
+    "confidence": 0.66,
+    "primary_statute": null,
+    "reasoning": "Binary control pass does not identify a sufficiently specific blacklist trigger that compels a VOID label from this clause text alone.",
+    "substitution": null
+  }
+]
